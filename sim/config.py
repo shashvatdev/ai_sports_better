@@ -52,7 +52,12 @@ PICKER = os.getenv("PICKER", "").strip().lower() or "gemini"
 if PICKER == "analyst":   # old name for the Claude picker
     PICKER = "claude"
 CLAUDE_MODEL = os.getenv("CLAUDE_MODEL", "").strip() or "claude-opus-5-5"
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "").strip() or "gemini-2.5-flash"
+# Leave GEMINI_MODEL empty to auto-pick the newest available Flash model (recommended).
+GEMINI_MODEL_OVERRIDE = os.getenv("GEMINI_MODEL", "").strip()
+GEMINI_MODEL = GEMINI_MODEL_OVERRIDE or "auto"
+GEMINI_FALLBACK_MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest"]
+# Google Search grounding needs a billing-enabled Gemini project; off = free Google News research.
+GEMINI_GROUNDING = os.getenv("GEMINI_GROUNDING", "").strip().lower() in ("1", "true", "yes")
 GEMINI_PAUSE_SECONDS = 12  # gap between Gemini calls to stay under free-tier rate limits
 
 # Analyst settings

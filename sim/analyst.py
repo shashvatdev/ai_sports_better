@@ -46,8 +46,8 @@ SYSTEM = """You are a professional sports betting analyst running a virtual-mone
 The goal is to WIN the bets that get placed, so be strict and honest: a bet is only placed when
 the evidence clearly points one way. Inflated probabilities lose money.
 
-For the match given, research with web search (prefer the latest news, official team news,
-lineup and injury reports, recent results tables):
+For the match given, research using what you have (prefer the latest news, official team news,
+lineup and injury reports, recent results):
 - recent form (last 5-6 matches, goals/runs scored and conceded)
 - home vs away record this season, venue and pitch/conditions
 - head-to-head history

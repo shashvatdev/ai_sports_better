@@ -197,48 +197,113 @@ class AnalystTests(unittest.TestCase):
             self.assertEqual(up["matches"][0]["analysis"]["pick"], "A")
 
 
-GEMINI_REPLY = {"candidates": [{
-    "content": {"parts": [{"text": "```json\n" + json.dumps({
-        "pick": "A", "win_probability": 0.77, "confidence": "High", "summary": "A are in great form.",
+NEWS = [{"title": "A v B predicted XI: A unchanged", "link": "https://news.test/1", "source": "S", "date": "01 Dec", "snippet": ""},
+        {"title": "B without two centre-backs", "link": "https://news.test/2", "source": "S", "date": "01 Dec", "snippet": ""}]
+
+
+def gem_json(pick="A", p=0.77):
+    return {"candidates": [{"content": {"parts": [{"text": json.dumps({
+        "pick": pick, "win_probability": p, "confidence": "High", "summary": "A are in great form.",
         "factors": {"recent_form": "WWWWD", "home_away": "unbeaten at home", "head_to_head": "5-1",
-        "injuries_suspensions": "B missing 2 defenders", "expected_lineup": "full strength",
-        "key_players": "striker 6 goals in 5", "bench_rotation": "deep bench", "context": "title race"},
-        "risks": ["early red card"]}) + "\n```"}]},
-    "groundingMetadata": {"groundingChunks": [{"web": {"uri": "https://example.com/news", "title": "x"}}]}}]}
+                    "injuries_suspensions": "B missing 2 defenders", "expected_lineup": "full strength",
+                    "key_players": "striker 6 goals in 5", "bench_rotation": "deep bench", "context": "title race"},
+        "risks": ["early red card"], "used_headlines": [2]})}]}}]}
 
 
 class GeminiTests(unittest.TestCase):
-    def test_parse_reply(self):
-        from sim import gemini_analyst
-        c = AnalystTests().cand()
-        with mock.patch.object(gemini_analyst, "_post", lambda k, b: GEMINI_REPLY):
-            a = gemini_analyst.analyse(c, "key")
-        self.assertEqual(a["pick"], "A")
-        self.assertEqual(a["sources"], ["https://example.com/news"])
-        self.assertEqual(a["factors"]["recent_form"], "WWWWD")
+    def setUp(self):
+        from sim import gemini_analyst as g
+        self.g = g
+        g._models, g._dead = None, set()
+        self.p = [mock.patch.object(g, "match_news", lambda h, a, s: NEWS), mock.patch.object(g.time, "sleep", lambda s: None)]
+        for x in self.p: x.start()
 
-    def test_bad_reply(self):
-        from sim import gemini_analyst
-        with mock.patch.object(gemini_analyst, "_post", lambda k, b: {"candidates": [{"content": {"parts": [{"text": "no json"}]}}]}):
-            self.assertIsNone(gemini_analyst.analyse(AnalystTests().cand(), "key"))
+    def tearDown(self):
+        for x in self.p: x.stop()
+        self.g._models, self.g._dead = None, set()
+
+    def test_news_mode_uses_headlines_and_json(self):
+        bodies = []
+        def post(key, model, body):
+            bodies.append((model, body)); return gem_json()
+        with mock.patch.object(self.g, "candidate_models", lambda k: ["gemini-9-flash"]), mock.patch.object(self.g, "_post", post):
+            a = self.g.analyse(AnalystTests().cand(), "key")
+        self.assertEqual(a["pick"], "A")
+        self.assertEqual(a["sources"], ["https://news.test/2"])
+        self.assertEqual(a["model"], "gemini-9-flash")
+        self.assertEqual(len(bodies), 1)
+        self.assertNotIn("tools", bodies[0][1])
+        self.assertIn("B without two centre-backs", bodies[0][1]["contents"][0]["parts"][0]["text"])
+
+    def test_retired_model_falls_through_to_next(self):
+        import io, urllib.error
+        calls = []
+        def post(key, model, body):
+            calls.append(model)
+            if model == "old-flash":
+                raise urllib.error.HTTPError("u", 404, "x", {}, io.BytesIO(b'{"error":{"message":"no longer available to new users"}}'))
+            return gem_json()
+        self.g._models = ["old-flash", "new-flash"]
+        with mock.patch.object(self.g, "_post", post):
+            a = self.g.analyse(AnalystTests().cand(), "key")
+            self.assertEqual(a["model"], "new-flash")
+            self.g.analyse(AnalystTests().cand(), "key")
+        self.assertEqual(calls, ["old-flash", "new-flash", "new-flash"])   # dead model not retried
+
+    def test_zero_quota_treated_as_unavailable(self):
+        import io, urllib.error
+        def post(key, model, body):
+            if model == "a":
+                raise urllib.error.HTTPError("u", 429, "x", {}, io.BytesIO(b'{"error":{"message":"Quota exceeded, limit: 0"}}'))
+            return gem_json()
+        self.g._models = ["a", "b"]
+        with mock.patch.object(self.g, "_post", post):
+            self.assertEqual(self.g.analyse(AnalystTests().cand(), "key")["model"], "b")
+
+    def test_all_models_gone_reason(self):
+        import io, urllib.error
+        def post(key, model, body):
+            raise urllib.error.HTTPError("u", 404, "x", {}, io.BytesIO(b"{}"))
+        self.g._models = ["a"]
+        with mock.patch.object(self.g, "_post", post):
+            self.assertIsNone(self.g.analyse(AnalystTests().cand(), "key"))
+        self.assertIn("no usable Gemini model", self.g.LAST_ERROR)
+
+    def test_bad_json(self):
+        self.g._models = ["a"]
+        with mock.patch.object(self.g, "_post", lambda k, m, b: {"candidates": [{"content": {"parts": [{"text": "nope"}]}}]}):
+            self.assertIsNone(self.g.analyse(AnalystTests().cand(), "key"))
+        self.assertIn("no usable JSON", self.g.LAST_ERROR)
+
+    def test_model_listing_prefers_newest_full_flash(self):
+        listing = {"models": [{"name": "models/" + n, "supportedGenerationMethods": ["generateContent"]} for n in
+                   ["gemini-2.5-flash", "gemini-3.6-flash", "gemini-3.8-flash-lite", "gemini-3.8-flash", "gemini-3.8-flash-image", "gemini-3.8-pro", "gemini-3.9-flash-preview"]]}
+        with mock.patch.object(self.g, "_request", lambda k, p, b=None: listing):
+            models = self.g.candidate_models("key")
+        self.assertEqual(models[0], "gemini-3.9-flash-preview")
+        self.assertLess(models.index("gemini-3.8-flash"), models.index("gemini-3.8-flash-lite"))
+        self.assertNotIn("gemini-3.8-flash-image", models)
+        self.assertNotIn("gemini-3.8-pro", models)
 
     def test_gemini_run_places_bet(self):
-        from sim import gemini_analyst
         evs = [event("m1", "A", "B", NOW + timedelta(hours=6),
                      {f"b{i}": {"A": 1.45, "Draw": 4.6, "B": 7.0} for i in range(5)})]
+        self.g._models = ["a"]
         with tempfile.TemporaryDirectory() as d:
             led_path, up_path = Path(d) / "ledger.json", Path(d) / "upcoming.json"
             with mock.patch.object(run, "LEDGER", led_path), mock.patch.object(run, "UPCOMING", up_path), \
                  mock.patch.object(run, "OddsAPI", lambda k: FakeAPI(evs)), \
                  mock.patch.object(run.config, "PICKER", "gemini"), \
                  mock.patch.dict("os.environ", {"GEMINI_API_KEY": "x"}), \
-                 mock.patch.object(gemini_analyst, "_post", lambda k, b: GEMINI_REPLY), \
+                 mock.patch.object(self.g, "_post", lambda k, m, b: gem_json(p=0.74)), \
+                 mock.patch.object(run.time, "sleep", lambda s: None), \
                  mock.patch.object(run, "datetime", wraps=datetime) as dt:
                 dt.now.return_value = NOW
                 run.main()
             led = json.loads(led_path.read_text())
-            self.assertEqual(len(led["bets"]), 1)
-            self.assertEqual(led["bets"][0]["model"], "gemini")
+        self.assertEqual(len(led["bets"]), 1)
+        self.assertEqual(led["bets"][0]["model"], "gemini")
+        self.assertEqual(led["bets"][0]["analysis"]["model"], "a")
 
 
 class SettleOnlyTests(unittest.TestCase):
@@ -259,35 +324,6 @@ class SettleOnlyTests(unittest.TestCase):
                     dt.now.return_value = t
                     run.main()
                 self.assertEqual(json.loads(led_path.read_text())["bets"][0]["status"], expect)
-
-
-class GeminiTwoStepTests(unittest.TestCase):
-    def test_plain_report_then_json(self):
-        from sim import gemini_analyst
-        report = {"candidates": [{"content": {"parts": [{"text": "A have won 5 straight at home. B missing defenders. Pick: A, 0.74, High."}]},
-                                  "groundingMetadata": {"groundingChunks": [{"web": {"uri": "https://example.com/a"}}]}}]}
-        calls = []
-        def fake_post(key, body):
-            calls.append(body)
-            return report if len(calls) == 1 else GEMINI_REPLY
-        with mock.patch.object(gemini_analyst, "_post", fake_post), mock.patch.object(gemini_analyst.time, "sleep", lambda s: None):
-            a = gemini_analyst.analyse(AnalystTests().cand(), "key")
-        self.assertEqual(len(calls), 2)
-        self.assertIn("tools", calls[0])
-        self.assertNotIn("tools", calls[1])
-        self.assertEqual(calls[1]["generationConfig"]["responseMimeType"], "application/json")
-        self.assertEqual(a["pick"], "A")
-        self.assertEqual(a["sources"], ["https://example.com/a"])
-
-    def test_http_error_reason_recorded(self):
-        import io, urllib.error
-        from sim import gemini_analyst
-        def boom(key, body):
-            raise urllib.error.HTTPError("u", 400, "bad", {}, io.BytesIO(b'{"error": {"message": "Search grounding is not supported"}}'))
-        with mock.patch.object(gemini_analyst, "_post", boom):
-            self.assertIsNone(gemini_analyst.analyse(AnalystTests().cand(), "key"))
-        self.assertIn("Gemini 400", gemini_analyst.LAST_ERROR)
-        self.assertIn("grounding", gemini_analyst.LAST_ERROR)
 
 
 class OrderTests(unittest.TestCase):

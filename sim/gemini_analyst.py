@@ -1,10 +1,12 @@
-"""Free match analysis with Google Gemini + Google Search grounding (PICKER=gemini, the default).
+"""Free match analysis with Google Gemini (PICKER=gemini, the default).
 
-Two steps, because Gemini can't return strict JSON while using Google Search:
-  1. Research: Gemini searches the web and writes a report covering every factor.
-  2. Structure: a second call (no tools) turns that report into strict JSON via responseSchema.
-Uses the REST API directly (no extra packages). The output matches sim/analyst.py, so the
-bet rules (analyst.decide) and the dashboard are shared.
+Research comes from Google News headlines (sim/news.py), which is free. Gemini reads them and
+returns strict JSON via responseSchema. Google Search grounding is no longer on the free tier for
+new users, so it's opt-in (GEMINI_GROUNDING=1, needs a billing-enabled Gemini project).
+
+The model is discovered at run time: GEMINI_MODEL if set, otherwise the newest available Flash
+model. If a model is retired or has no free quota, the next candidate is tried automatically.
+Output matches sim/analyst.py, so the bet rules (analyst.decide) and dashboard are shared.
 """
 import json
 import re
@@ -14,59 +16,84 @@ import urllib.request
 
 from . import config
 from .analyst import SYSTEM, _clean, _prompt
+from .news import match_news
 
-URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+BASE = "https://generativelanguage.googleapis.com/v1beta"
 FACTOR_KEYS = ["recent_form", "home_away", "head_to_head", "injuries_suspensions",
                "expected_lineup", "key_players", "bench_rotation", "context"]
-LAST_ERROR = ""   # short reason for the last failure, shown in the dashboard's update log
-
-RESEARCH_TAIL = """
-Write your research as a plain-text report with one short paragraph per factor (recent form,
-home/away, head to head, injuries and suspensions, expected lineup, key players, bench and
-rotation, context), then a list of risks, then your final pick (one of the outcome names),
-your win probability for it (0-1) and your confidence (Low/Medium/High)."""
+LAST_ERROR = ""        # short reason for the last failure, shown in the dashboard's update log
+_models = None         # candidate model ids for this run, best first
+_dead = set()          # models that turned out to be unavailable this run
 
 
-def _schema(outcomes):
-    s = {"type": "STRING"}
-    return {
-        "type": "OBJECT",
-        "properties": {
-            "pick": {"type": "STRING", "enum": list(outcomes)},
-            "win_probability": {"type": "NUMBER"},
-            "confidence": {"type": "STRING", "enum": ["Low", "Medium", "High"]},
-            "summary": s,
-            "factors": {"type": "OBJECT", "properties": {k: s for k in FACTOR_KEYS}, "required": FACTOR_KEYS},
-            "risks": {"type": "ARRAY", "items": s},
-        },
-        "required": ["pick", "win_probability", "confidence", "summary", "factors", "risks"],
-    }
+class ModelUnavailable(Exception):
+    pass
 
 
-def _post(api_key, body):
-    url = URL.format(model=config.GEMINI_MODEL)
-    req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST",
+def _request(api_key, path, body=None):
+    req = urllib.request.Request(BASE + path, method="POST" if body is not None else "GET",
+                                 data=json.dumps(body).encode() if body is not None else None,
                                  headers={"Content-Type": "application/json", "x-goog-api-key": api_key})
     with urllib.request.urlopen(req, timeout=120) as r:
         return json.load(r)
 
 
-def _call(api_key, body):
-    """POST with retries on rate limits / server errors. Returns (response json, error string)."""
+def _post(api_key, model, body):
+    return _request(api_key, f"/models/{model}:generateContent", body)
+
+
+def _version(name):
+    m = re.search(r"gemini-(\d+(?:\.\d+)?)", name)
+    return float(m.group(1)) if m else 0.0
+
+
+def candidate_models(api_key):
+    """Model ids to try, best first. Uses GEMINI_MODEL if set, else lists what's available."""
+    global _models
+    if _models is not None:
+        return [m for m in _models if m not in _dead]
+    if config.GEMINI_MODEL_OVERRIDE:
+        _models = [config.GEMINI_MODEL_OVERRIDE]
+        return _models
+    names = []
+    try:
+        data = _request(api_key, "/models?pageSize=1000")
+        for m in data.get("models", []):
+            name = m.get("name", "").split("/")[-1]
+            if "generateContent" not in m.get("supportedGenerationMethods", []):
+                continue
+            if not name.startswith("gemini") or "flash" not in name:
+                continue
+            if re.search(r"image|tts|audio|live|embed|vision|thinking-exp|computer", name):
+                continue
+            names.append(name)
+    except Exception as e:
+        print(f"Could not list Gemini models ({e}); using defaults")
+    # newest version first; prefer full Flash over Lite, stable over preview, aliases last
+    names.sort(key=lambda n: (-_version(n), "lite" in n, "preview" in n or "exp" in n, "latest" in n, n))
+    _models = names[:6] or list(config.GEMINI_FALLBACK_MODELS)
+    print("Gemini candidates:", ", ".join(_models))
+    return _models
+
+
+def _call(api_key, model, body):
+    """POST with retries on transient errors. Raises ModelUnavailable for retired / zero-quota models."""
     for attempt in range(3):
         try:
-            return _post(api_key, body), ""
+            return _post(api_key, model, body)
         except urllib.error.HTTPError as e:
-            detail = e.read()[:300].decode("utf-8", "replace")
+            detail = e.read()[:400].decode("utf-8", "replace")
+            gone = e.code in (403, 404) or "no longer available" in detail or re.search(r"limit:\s*0\b", detail)
+            if gone:
+                raise ModelUnavailable(f"{model}: {e.code}")
             if e.code in (429, 500, 503) and attempt < 2:
                 time.sleep(25 * (attempt + 1))
                 continue
-            print(f"Gemini API error {e.code}: {detail}")
             msg = re.search(r'"message":\s*"([^"]{0,90})', detail)
-            return None, f"Gemini {e.code}" + (f" ({msg.group(1)})" if msg else "")
+            raise RuntimeError(f"Gemini {e.code}" + (f" ({msg.group(1)})" if msg else ""))
         except urllib.error.URLError as e:
-            return None, f"Gemini unreachable ({e.reason})"
-    return None, "Gemini retries exhausted"
+            raise RuntimeError(f"Gemini unreachable ({e.reason})")
+    raise RuntimeError("Gemini retries exhausted")
 
 
 def _text(data):
@@ -88,48 +115,94 @@ def _extract_json(text):
         return None
 
 
+def _schema(outcomes):
+    s = {"type": "STRING"}
+    return {
+        "type": "OBJECT",
+        "properties": {
+            "pick": {"type": "STRING", "enum": list(outcomes)},
+            "win_probability": {"type": "NUMBER"},
+            "confidence": {"type": "STRING", "enum": ["Low", "Medium", "High"]},
+            "summary": s,
+            "factors": {"type": "OBJECT", "properties": {k: s for k in FACTOR_KEYS}, "required": FACTOR_KEYS},
+            "risks": {"type": "ARRAY", "items": s},
+            "used_headlines": {"type": "ARRAY", "items": {"type": "INTEGER"}},
+        },
+        "required": ["pick", "win_probability", "confidence", "summary", "factors", "risks", "used_headlines"],
+    }
+
+
+NEWS_RULES = """
+You cannot browse. Use the numbered headlines below (newest reporting from the last week) plus
+what you reliably know about these teams. Prefer the headlines for anything recent (injuries,
+suspensions, predicted or confirmed lineups, form). Where neither gives you a fact, write
+"not found" for that factor instead of guessing. List the numbers of the headlines you relied on
+in used_headlines. Be honest and calibrated: if the evidence is thin, say so and lower confidence."""
+
+
+def _news_block(news):
+    if not news:
+        return "No recent headlines were found for this match."
+    return "\n".join(f"[{i}] {n['date']} · {n['source']} · {n['title']}" for i, n in enumerate(news, 1))
+
+
+def _analyse_with(api_key, model, candidate, news):
+    outcomes = list(candidate["offered"])
+    if config.GEMINI_GROUNDING:
+        # Paid projects: let Gemini search itself, then structure the report.
+        research = _call(api_key, model, {
+            "systemInstruction": {"parts": [{"text": SYSTEM}]},
+            "contents": [{"role": "user", "parts": [{"text": _prompt(candidate) + "\n\nWrite a plain-text research report."}]}],
+            "tools": [{"google_search": {}}], "generationConfig": {"temperature": 0.3}})
+        report, cand = _text(research)
+        chunks = ((cand or {}).get("groundingMetadata") or {}).get("groundingChunks") or []
+        sources = [c["web"]["uri"] for c in chunks if isinstance(c.get("web"), dict) and c["web"].get("uri")]
+        material = "RESEARCH REPORT:\n" + report
+    else:
+        sources = None
+        material = "HEADLINES:\n" + _news_block(news)
+
+    time.sleep(1)
+    data = _call(api_key, model, {
+        "systemInstruction": {"parts": [{"text": SYSTEM + ("" if config.GEMINI_GROUNDING else NEWS_RULES)}]},
+        "contents": [{"role": "user", "parts": [{"text":
+            _prompt(candidate) + f"\n\n{material}\n\nReturn the analysis as JSON. The pick must be exactly one of: "
+            f"{', '.join(outcomes)}. Keep each factor to 1-2 short sentences in plain English."}]}],
+        "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json",
+                             "responseSchema": _schema(outcomes)}})
+    a = _extract_json(_text(data)[0])
+    if not isinstance(a, dict) or not isinstance(a.get("factors"), dict):
+        raise RuntimeError("Gemini answer had no usable JSON")
+    if sources is None:
+        used = [i for i in a.get("used_headlines", []) if isinstance(i, int) and 1 <= i <= len(news)]
+        sources = [news[i - 1]["link"] for i in used] or [n["link"] for n in news[:5]]
+    a["sources"] = sources
+    return a
+
+
 def analyse(candidate, api_key):
     """Return the analysis dict for one candidate, or None (reason in LAST_ERROR)."""
     global LAST_ERROR
     LAST_ERROR = ""
-    outcomes = list(candidate["offered"])
+    home, _, away = candidate["match"].partition(" vs ")
+    news = [] if config.GEMINI_GROUNDING else match_news(home, away, candidate.get("sport", "Football"))
 
-    # Step 1: grounded research
-    research, err = _call(api_key, {
-        "systemInstruction": {"parts": [{"text": SYSTEM + RESEARCH_TAIL}]},
-        "contents": [{"role": "user", "parts": [{"text": _prompt(candidate)}]}],
-        "tools": [{"google_search": {}}],
-        "generationConfig": {"temperature": 0.3},
-    })
-    if err:
-        LAST_ERROR = err
-        return None
-    report, cand = _text(research)
-    if not report.strip():
-        fb = str((research or {}).get("promptFeedback") or (cand or {}).get("finishReason") or "empty")
-        LAST_ERROR = f"Gemini gave no report ({fb[:60]})"
-        return None
-    chunks = ((cand or {}).get("groundingMetadata") or {}).get("groundingChunks") or []
-    sources = [c["web"]["uri"] for c in chunks if isinstance(c.get("web"), dict) and c["web"].get("uri")]
-
-    # Step 2: structure the report as strict JSON (no tools, so JSON mode is allowed)
-    time.sleep(2)
-    structured, err = _call(api_key, {
-        "contents": [{"role": "user", "parts": [{"text":
-            "Convert this match research into the JSON schema. Use only facts from the report; "
-            "write 'not found' for missing factors. Keep each factor to 1-2 short sentences in plain English. "
-            f"The pick must be exactly one of: {', '.join(outcomes)}.\n\nREPORT:\n{report}"}]}],
-        "generationConfig": {"temperature": 0, "responseMimeType": "application/json",
-                             "responseSchema": _schema(outcomes)},
-    })
-    a = _extract_json(_text(structured)[0]) if not err else None
-    if not isinstance(a, dict):
-        a = _extract_json(report)   # fall back to JSON written inside the report, if any
-    if not isinstance(a, dict) or not isinstance(a.get("factors"), dict):
-        LAST_ERROR = err or "Gemini answer had no usable JSON"
+    a, tried = None, []
+    for model in candidate_models(api_key):
+        try:
+            a = _analyse_with(api_key, model, candidate, news)
+            break
+        except ModelUnavailable as e:
+            _dead.add(model)
+            tried.append(str(e))
+            print(f"Model unavailable, trying next: {e}")
+        except RuntimeError as e:
+            LAST_ERROR = f"{e} [{model}]"
+            return None
+    if a is None:
+        LAST_ERROR = "no usable Gemini model (" + "; ".join(tried)[:150] + ")" if tried else "no Gemini models found"
         return None
 
-    a["sources"] = sources
     if a.get("confidence") not in ("Low", "Medium", "High"):
         a["confidence"] = "Low"
     for k in FACTOR_KEYS:
@@ -137,9 +210,10 @@ def analyse(candidate, api_key):
     a["summary"] = str(a.get("summary", ""))[:800]
     if not isinstance(a.get("risks"), list):
         a["risks"] = []
+    a.pop("used_headlines", None)
     a = _clean(a, candidate)
     if not a:
-        LAST_ERROR = "Gemini pick didn't match an outcome"
+        LAST_ERROR = f"Gemini pick didn't match an outcome [{model}]"
         return None
-    a["model"] = config.GEMINI_MODEL
+    a["model"] = model
     return a

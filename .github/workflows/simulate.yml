@@ -40,6 +40,7 @@ jobs:
           PICKER: ${{ vars.PICKER }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          GEMINI_GROUNDING: ${{ vars.GEMINI_GROUNDING }}
           MAX_ANALYSES_PER_RUN: ${{ vars.MAX_ANALYSES_PER_RUN }}
           RUN_MODE: ${{ (github.event_name == 'schedule' && github.event.schedule != '37 5 * * *') && 'settle' || 'full' }}
         run: python -m sim.run

@@ -7,7 +7,7 @@ Every morning it:
 1. Settles yesterday's bets from real results (win = +, loss = −)
 2. Fetches odds for football and cricket matches in the next 24 hours
 3. Shortlists only matches with a clear favourite
-4. **Has an AI research each shortlisted match on the web** (Google Gemini with Google Search by default, free):
+4. **Has an AI research each shortlisted match**: the latest Google News headlines for the match and both teams are collected (free, no key), and Google Gemini reads them (free tier) to assess:
    - recent form
    - home/away record
    - head-to-head
@@ -56,12 +56,13 @@ Set these in **Settings → Secrets and variables → Actions → Variables**:
 
 | Variable | Default | What it does |
 |---|---|---|
-| `PICKER` | `gemini` | `gemini` = free (Gemini + Google Search). `claude` = deeper analysis, paid. `value` = odds-only, no AI |
-| `GEMINI_MODEL` | `gemini-2.5-flash` | Gemini model to use (must support Google Search on your plan) |
+| `PICKER` | `gemini` | `gemini` = free (Gemini + Google News). `claude` = deeper analysis with live web search, paid. `value` = odds-only, no AI |
+| `GEMINI_MODEL` | *(empty = auto)* | Leave empty: the newest available Flash model is picked each run, and retired models are skipped automatically |
+| `GEMINI_GROUNDING` | *(off)* | Set to `1` to let Gemini use Google Search itself. Needs billing enabled on your Gemini project (Google gives a monthly free allowance of searches) |
 | `CLAUDE_MODEL` | `claude-opus-5-5` | Used only when `PICKER=claude`. Cheaper: `claude-sonnet-5-5` or `claude-haiku-5-5` |
 | `MAX_ANALYSES_PER_RUN` | `6` | Matches researched per day |
 
-**Cost:** with Gemini on the free tier, nothing. Free-tier limits are set by Google and can change; 6 searches a day is far below the published free allowance. Note that on the free tier Google may use API inputs to improve its models (the bet data here contains no personal information). With `PICKER=claude`, expect roughly $0.20–0.40 per match researched on Opus.
+**Cost:** with Gemini on the free tier, nothing. Research comes from Google News headlines, so no paid search is needed. Free-tier limits are set by Google and can change. Note that on the free tier Google may use API inputs to improve its models (the bet data here contains no personal information). With `PICKER=claude`, expect roughly $0.20–0.40 per match researched on Opus.
 
 All other rules live in `sim/config.py`: the 60% threshold, stake %, max ₹50 per bet and max 5 bets per day.
 

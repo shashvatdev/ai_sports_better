@@ -131,6 +131,7 @@ def main():
                          offered={k: v["price"] for k, v in offered.items()}, n_books=n)
             if ev["id"] not in already:
                 candidates.append({"match_id": ev["id"], "match": entry["match"], "league": entry["league"],
+                                   "sport": entry["sport"],
                                    "start": entry["start"], "probs": probs, "offered": offered})
                 if mode == "value":
                     p = value_pick(ev)
