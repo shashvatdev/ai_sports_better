@@ -8,12 +8,17 @@ SPORT_KEYS = [
     "soccer_spain_la_liga",
     "soccer_uefa_champs_league",
     "soccer_italy_serie_a",
+    "soccer_germany_bundesliga",
+    "soccer_france_ligue_one",
+    "soccer_uefa_europa_league",
+    "soccer_efl_champ",
+    "soccer_netherlands_eredivisie",
     "cricket_international_t20",
     "cricket_odi",
     "cricket_ipl",
     "cricket_big_bash",
 ]
-MAX_SPORTS_PER_RUN = int(os.getenv("MAX_SPORTS_PER_RUN", "6"))
+MAX_SPORTS_PER_RUN = int(os.getenv("MAX_SPORTS_PER_RUN", "") or 10)
 ODDS_REGIONS = "eu"            # 1 region = 1 credit per sport
 CREDITS_RESERVE = 20           # stop calling the API when fewer credits remain
 
@@ -26,7 +31,7 @@ MAX_BETS_PER_DAY = 5
 BUST_BELOW = 50.0
 
 # Which matches to consider: starting between 15 minutes and this many hours from now
-BET_WINDOW_HOURS = 24
+BET_WINDOW_HOURS = 30
 # Hours after kick-off before we look up a result (saves API credits)
 SETTLE_AFTER_HOURS = {"soccer": 2.5, "cricket": 4.5, "cricket_odi": 9}
 # A pending bet whose match has no result this many days after start is voided
