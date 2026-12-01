@@ -239,3 +239,23 @@ class GeminiTests(unittest.TestCase):
             led = json.loads(led_path.read_text())
             self.assertEqual(len(led["bets"]), 1)
             self.assertEqual(led["bets"][0]["model"], "gemini")
+
+
+class SettleOnlyTests(unittest.TestCase):
+    def test_settle_mode_skips_odds_and_waits_for_match_end(self):
+        led = L.new_ledger()
+        ev = event("e1", "A", "B", NOW + timedelta(hours=1), VALUE_BOOKS)
+        led["bets"].append(L.make_bet(led, ev, model.value_pick(ev), NOW))
+        scores = [{"id": "e1", "completed": True, "scores": [{"name": "A", "score": "3"}, {"name": "B", "score": "0"}]}]
+        with tempfile.TemporaryDirectory() as d:
+            led_path = Path(d) / "ledger.json"
+            led_path.write_text(json.dumps(led))
+            for t, expect in ((NOW + timedelta(hours=2), "pending"), (NOW + timedelta(hours=5), "won")):
+                api = FakeAPI([], scores)
+                api.odds = mock.Mock(side_effect=AssertionError("odds must not be fetched"))
+                with mock.patch.object(run, "LEDGER", led_path), mock.patch.object(run, "OddsAPI", lambda k: api), \
+                     mock.patch.dict("os.environ", {"RUN_MODE": "settle"}), \
+                     mock.patch.object(run, "datetime", wraps=datetime) as dt:
+                    dt.now.return_value = t
+                    run.main()
+                self.assertEqual(json.loads(led_path.read_text())["bets"][0]["status"], expect)

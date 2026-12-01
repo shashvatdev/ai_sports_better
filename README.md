@@ -1,6 +1,8 @@
 # AI Sports Better
 
-A virtual-money sports betting simulator run by AI. No real money is involved. Once a day it:
+A live, shared sports betting simulation run by AI with virtual money. There is one simulation for everyone: visitors just open the site and watch; nobody needs to run anything.
+
+Every morning it:
 
 1. Settles yesterday's bets from real results (win = +, loss = −)
 2. Fetches odds for football and cricket matches in the next 24 hours
@@ -44,7 +46,7 @@ In the repo: **Settings → Secrets and variables → Actions → New repository
 **Settings → Pages → Deploy from a branch → `main` / `/docs`** → Save. The dashboard will be at `https://<username>.github.io/<repo>/`
 
 ### 4. First run
-**Actions → Betting simulation → Run workflow**. After that it runs automatically every day at **11:00 AM IST**.
+**Actions → Betting simulation → Run workflow** (owner only, once). After that it runs by itself: **11:00 AM IST** for new picks and results, plus **5:00 PM** and **11:30 PM IST** to settle finished matches.
 
 ---
 

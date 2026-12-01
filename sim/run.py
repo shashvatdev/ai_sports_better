@@ -37,19 +37,19 @@ def credits_ok(api, cost):
     return api.remaining is None or api.remaining - cost >= config.CREDITS_RESERVE
 
 
-def main():
-    now = datetime.now(timezone.utc)
-    ledger = load_ledger()
-    api = OddsAPI(os.getenv("ODDS_API_KEY", "").strip())
+def result_due(bet, now):
+    """True once the match has probably finished, so we only pay for score lookups when useful."""
+    key = bet["sport_key"]
+    hours = config.SETTLE_AFTER_HOURS.get(key) or config.SETTLE_AFTER_HOURS.get(key.split("_")[0], 3)
+    return now >= parse_iso(bet["commence_time"]) + timedelta(hours=hours)
+
+
+def settle_only(ledger, api, now):
+    """Cheap run between the daily pick runs: settle finished matches, nothing else."""
     notes = []
-
-    active = api.active_sports()
-    sport_keys = [k for k in config.SPORT_KEYS if k in active][: config.MAX_SPORTS_PER_RUN]
-
-    # 1) Settle pending bets
-    pending_keys = sorted({b["sport_key"] for b in ledger["bets"] if b["status"] == "pending"})
+    due_keys = sorted({b["sport_key"] for b in ledger["bets"] if b["status"] == "pending" and result_due(b, now)})
     results = {}
-    for key in pending_keys:
+    for key in due_keys:
         if not credits_ok(api, 2):
             notes.append("low API credits, settlement postponed")
             break
@@ -58,7 +58,29 @@ def main():
                 results[r["id"]] = r
         except urllib.error.HTTPError as e:
             notes.append(f"scores {key}: HTTP {e.code}")
-    settled = settle_from_results(ledger, results, now)
+    return settle_from_results(ledger, results, now), notes
+
+
+def main():
+    now = datetime.now(timezone.utc)
+    ledger = load_ledger()
+    api = OddsAPI(os.getenv("ODDS_API_KEY", "").strip())
+
+    # 1) Settle bets whose matches have finished
+    settled, notes = settle_only(ledger, api, now)
+
+    if os.getenv("RUN_MODE", "full").strip().lower() == "settle":
+        bal, locked, _ = balances(ledger)
+        ledger.setdefault("runs", []).insert(0, {
+            "time": ist(now), "kind": "results", "settled": settled, "new_bets": 0, "balance": bal,
+            "credits_remaining": api.remaining, "note": "; ".join(notes)})
+        ledger["runs"] = ledger["runs"][:300]
+        write_json(LEDGER, ledger)
+        print(f"Settle-only run: settled {settled}, balance ₹{bal:.2f}, credits left {api.remaining}.")
+        return
+
+    active = api.active_sports()
+    sport_keys = [k for k in config.SPORT_KEYS if k in active][: config.MAX_SPORTS_PER_RUN]
 
     # 2) Fetch odds and place new bets
     bal, _, _ = balances(ledger)
@@ -165,7 +187,7 @@ def main():
 
     bal, locked, _ = balances(ledger)
     ledger.setdefault("runs", []).insert(0, {
-        "time": ist(now), "settled": settled, "new_bets": placed, "balance": bal,
+        "time": ist(now), "kind": "picks", "settled": settled, "new_bets": placed, "balance": bal,
         "matches_seen": len(upcoming), "analysed": len(analyses), "credits_remaining": api.remaining, "picker": mode,
         "note": "; ".join(notes)})
     ledger["runs"] = ledger["runs"][:300]

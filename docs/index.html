@@ -2,463 +2,545 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI Sports Better: virtual sportsbook simulation</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c1720">
+<title>AI Sports Better: watch an AI bet ₹1,000 (virtual)</title>
+<meta name="description" content="A live, shared simulation: an AI researches football and cricket matches and bets a virtual ₹1,000. See its picks, reasoning and results.">
 <style>
-  :root {
-    --bg: #0e1a24; --panel: #172734; --panel-2: #1f3443; --panel-3: #27404f; --line: #2c4556;
-    --text: #e8eef3; --muted: #94a8b8; --dim: #6f8798;
-    --accent: #22c55e; --accent-ink: #052e14; --blue: #3b82f6; --bad: #f05252; --warn: #f5a524;
-    --series-1: #4c9ff0; --grid: #22384a;
-    --r: 10px;
-  }
-  * { box-sizing: border-box; }
-  html, body { margin: 0; background: var(--bg); color: var(--text);
-    font: 14px/1.45 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-  a { color: var(--blue); }
-  button { font: inherit; color: inherit; }
-  .num { font-variant-numeric: tabular-nums; }
+:root{
+  --bg:#0c1720;--s1:#132330;--s2:#1a2e3d;--s3:#22394a;--line:#25394a;
+  --text:#eef3f7;--muted:#8fa3b3;--dim:#62798b;
+  --green:#2bd46b;--green-ink:#03270f;--red:#ff5d5d;--blue:#3d8bfd;--amber:#f5b13d;
+  --r:14px;--r-sm:10px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);
+  font:15px/1.5 Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:var(--blue)}
+.num{font-variant-numeric:tabular-nums}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.muted{color:var(--muted)} .dim{color:var(--dim)} .small{font-size:13px} .tiny{font-size:12px}
+.pos{color:var(--green)} .neg{color:var(--red)}
+[hidden]{display:none!important}
 
-  /* Layout */
-  .top { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 16px;
-    height: 60px; padding: 0 20px; background: var(--panel); border-bottom: 1px solid var(--line); }
-  .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: .2px; font-size: 17px; }
-  .brand .logo { width: 30px; height: 30px; border-radius: 8px; background: var(--accent); color: var(--accent-ink);
-    display: grid; place-items: center; font-weight: 900; font-size: 14px; }
-  .top .spacer { flex: 1; }
-  .wallet { display: flex; align-items: center; gap: 0; background: var(--bg); border: 1px solid var(--line);
-    border-radius: 8px; overflow: hidden; }
-  .wallet .amt { padding: 8px 14px; font-weight: 700; }
-  .wallet .tag { padding: 8px 12px; background: var(--blue); color: #fff; font-weight: 600; font-size: 12.5px; }
-  .lastrun { color: var(--muted); font-size: 12.5px; }
+header{position:sticky;top:0;z-index:30;background:rgba(12,23,32,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;gap:14px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;letter-spacing:-.2px;white-space:nowrap}
+.logo{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#2bd46b,#14a34f);color:var(--green-ink);display:grid;place-items:center;font-weight:900;font-size:14px}
+.live{display:inline-flex;align-items:center;gap:7px;padding:5px 10px;border-radius:999px;background:var(--s2);font-size:12.5px;color:var(--muted);white-space:nowrap}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--green);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(43,212,107,.6)}70%{box-shadow:0 0 0 8px rgba(43,212,107,0)}100%{box-shadow:0 0 0 0 rgba(43,212,107,0)}}
+.spacer{flex:1}
+.wallet{display:flex;align-items:center;background:var(--s1);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.wallet b{padding:8px 12px;font-size:15px}
+.wallet span{padding:8px 10px;background:var(--s3);color:var(--muted);font-size:11.5px;font-weight:700;letter-spacing:.4px}
+.tabs{display:flex;gap:4px}
+.tab{background:none;border:0;padding:8px 14px;border-radius:9px;color:var(--muted);font-weight:600}
+.tab[aria-selected=true]{background:var(--s2);color:var(--text)}
+.tab:hover{color:var(--text)}
+.bottomnav{display:none;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--s1);border-top:1px solid var(--line);padding:6px 8px calc(6px + env(safe-area-inset-bottom))}
+.bottomnav .tab{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:12px;padding:6px}
+.bottomnav .ico{font-size:18px;line-height:1}
+@media (max-width:820px){
+  .hbar .tabs,.live .lt,.brand span{display:none}
+  .bottomnav{display:flex}
+  body{padding-bottom:72px}
+}
 
-  .shell { display: grid; grid-template-columns: 220px minmax(0, 1fr) 340px; min-height: calc(100vh - 60px); }
-  @media (max-width: 1200px) { .shell { grid-template-columns: 200px minmax(0, 1fr); } .slip { grid-column: 2; } }
-  @media (max-width: 780px) { .shell { grid-template-columns: 1fr; } .side { display: none; } .slip { grid-column: 1; } }
+section{margin:24px 0}
+.sh{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 12px;flex-wrap:wrap}
+.sh h2{font-size:19px;margin:0;letter-spacing:-.2px}
+.card{background:var(--s1);border:1px solid var(--line);border-radius:var(--r)}
 
-  .side { background: var(--panel); border-right: 1px solid var(--line); padding: 16px 12px; position: sticky; top: 60px;
-    height: calc(100vh - 60px); overflow-y: auto; }
-  .side h4 { color: var(--dim); font-size: 11px; letter-spacing: .8px; text-transform: uppercase; margin: 16px 8px 8px; }
-  .nav a, .nav button { display: flex; align-items: center; gap: 10px; width: 100%; padding: 9px 10px; border-radius: 8px;
-    color: var(--text); text-decoration: none; background: none; border: 0; cursor: pointer; text-align: left; }
-  .nav a:hover, .nav button:hover { background: var(--panel-2); }
-  .nav button[aria-pressed="true"] { background: var(--panel-3); }
-  .nav .ico { width: 20px; text-align: center; }
-  .nav .count { margin-left: auto; color: var(--muted); font-size: 12px; }
+.hero{display:grid;grid-template-columns:minmax(260px,360px) 1fr;overflow:hidden}
+@media (max-width:860px){.hero{grid-template-columns:1fr}}
+.hero-l{padding:22px;border-right:1px solid var(--line)}
+@media (max-width:860px){.hero-l{border-right:0;border-bottom:1px solid var(--line)}}
+.eyebrow{color:var(--muted);font-size:12px;font-weight:700;letter-spacing:.6px;text-transform:uppercase}
+.big{font-size:44px;font-weight:800;letter-spacing:-1px;line-height:1.1;margin:6px 0 10px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;font-weight:700;font-size:13px;background:var(--s2)}
+.chip.up{background:rgba(43,212,107,.14);color:var(--green)} .chip.down{background:rgba(255,93,93,.14);color:var(--red)}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.kpi{background:var(--s2);border-radius:var(--r-sm);padding:10px 12px}
+.kpi .l{color:var(--muted);font-size:12px} .kpi .v{font-size:19px;font-weight:800;margin-top:2px}
+.form{display:flex;gap:5px;margin-top:14px;flex-wrap:wrap;align-items:center}
+.fd{width:24px;height:24px;border-radius:7px;display:grid;place-items:center;font-size:11px;font-weight:800}
+.fd.W{background:rgba(43,212,107,.18);color:var(--green)} .fd.L{background:rgba(255,93,93,.18);color:var(--red)} .fd.V{background:var(--s3);color:var(--muted)}
+.hero-r{padding:18px 18px 10px;min-width:0}
+#chart{position:relative} #chart svg{display:block;width:100%;height:250px}
+.tip{position:absolute;pointer-events:none;background:var(--s3);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:13px;box-shadow:0 10px 30px rgba(0,0,0,.4);display:none;min-width:190px;z-index:5}
 
-  main { padding: 20px; min-width: 0; }
-  .slip { background: var(--panel); border-left: 1px solid var(--line); padding: 16px; }
-  @media (min-width: 1201px) { .slip { position: sticky; top: 60px; height: calc(100vh - 60px); overflow-y: auto; } }
+.picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}
+@media (max-width:420px){.picks{grid-template-columns:1fr}}
+.pick{padding:16px;display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden}
+.pick::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--green),transparent)}
+.ptop{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.lg{color:var(--muted);font-size:12.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.when{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--s2);white-space:nowrap}
+.when.soon{background:rgba(245,177,61,.15);color:var(--amber)} .when.on{background:rgba(61,139,253,.16);color:var(--blue)}
+.teams{display:flex;flex-direction:column;gap:8px}
+.team{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:10px;background:var(--s2);border:1px solid transparent}
+.team.sel{border-color:var(--green);background:rgba(43,212,107,.08)}
+.av{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:800;color:#fff;flex:none}
+.tn{font-weight:650;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.aitag{font-size:10.5px;font-weight:800;letter-spacing:.4px;padding:3px 7px;border-radius:6px;background:var(--green);color:var(--green-ink)}
+.pmid{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center}
+.ring{position:relative;flex:none}
+.ring svg{display:block;transform:rotate(-90deg)}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font-weight:800}
+.mini{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.mini div{background:var(--s2);border-radius:9px;padding:7px 9px}
+.mini .l{font-size:11px;color:var(--muted)} .mini .v{font-weight:800;font-size:15px}
+.why{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+.why li{display:grid;grid-template-columns:18px 1fr;gap:6px;font-size:13.5px;color:#d5e0e8}
+.why li span:first-child{color:var(--green)}
+.btn{background:var(--s2);border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-weight:650;font-size:13.5px}
+.btn:hover{background:var(--s3)}
+.empty{padding:26px;text-align:center;color:var(--muted)}
+.empty h3{color:var(--text);margin:0 0 6px;font-size:16px}
 
-  .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 16px; margin-bottom: 16px; }
-  .card h2, .slip h2 { font-size: 15px; margin: 0 0 12px; display: flex; align-items: center; gap: 8px; }
-  .muted { color: var(--muted); }
-  .small { font-size: 12.5px; }
-  .notice { background: var(--panel-2); border: 1px solid var(--line); border-radius: var(--r); padding: 10px 14px;
-    color: var(--muted); font-size: 12.5px; margin-bottom: 16px; }
+.skips{display:flex;flex-direction:column;gap:8px}
+.skip{display:flex;align-items:center;gap:12px;padding:12px 14px}
+.skip .t{flex:1;min-width:0}
+.skip .t b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
-  /* Stats */
-  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 16px; }
-  .stat { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 14px; }
-  .stat .label { color: var(--muted); font-size: 12px; }
-  .stat .value { font-size: 22px; font-weight: 800; margin-top: 4px; }
-  .stat .sub { color: var(--dim); font-size: 12px; margin-top: 2px; }
-  .pos { color: var(--accent); } .neg { color: var(--bad); }
+.filters{display:flex;gap:6px;flex-wrap:wrap}
+.fbtn{background:var(--s1);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:13px;font-weight:600;color:var(--muted)}
+.fbtn[aria-pressed=true]{background:var(--text);color:var(--bg);border-color:var(--text)}
+.rows{overflow:hidden}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+@media (max-width:700px){.row{grid-template-columns:1fr}}
+.row .m{font-weight:650;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .s{color:var(--muted);font-size:12.5px;margin-top:2px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.odds{display:flex;gap:6px}
+.odd{min-width:86px;background:var(--s2);border:1px solid transparent;border-radius:9px;padding:6px 10px}
+.odd .n{display:block;font-size:11.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:110px}
+.odd .p{font-weight:800}
+.odd.ai{border-color:var(--green);background:rgba(43,212,107,.08)}
+.tag{font-size:11px;font-weight:700;padding:2px 7px;border-radius:6px;background:var(--s3);color:var(--muted)}
+.tag.g{background:var(--green);color:var(--green-ink)}
+.linkb{background:none;border:0;padding:0;color:var(--blue);font-weight:600;font-size:12.5px}
+.more{display:block;width:100%;background:none;border:0;border-top:1px solid var(--line);padding:12px;color:var(--blue);font-weight:600}
 
-  /* Chart */
-  #chart { position: relative; }
-  #chart svg { display: block; width: 100%; height: 260px; }
-  .tip { position: absolute; pointer-events: none; background: var(--panel-3); border: 1px solid var(--line);
-    border-radius: 8px; padding: 8px 10px; font-size: 12.5px; box-shadow: 0 8px 24px rgba(0,0,0,.35);
-    display: none; min-width: 180px; z-index: 5; }
+.feed{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.res{padding:14px;display:flex;flex-direction:column;gap:6px}
+.res .top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.badge{display:inline-block;font-size:11.5px;font-weight:800;padding:3px 9px;border-radius:999px;letter-spacing:.3px}
+.badge.won{background:rgba(43,212,107,.16);color:var(--green)} .badge.lost{background:rgba(255,93,93,.16);color:var(--red)}
+.badge.void{background:var(--s3);color:var(--muted)} .badge.pending{background:rgba(61,139,253,.16);color:var(--blue)}
+.res .pl{font-size:19px;font-weight:800}
 
-  /* Matches */
-  .tabs { display: flex; gap: 6px; margin-bottom: 12px; flex-wrap: wrap; }
-  .tabs button { background: var(--panel-2); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px;
-    cursor: pointer; font-size: 13px; }
-  .tabs button[aria-pressed="true"] { background: var(--text); color: var(--bg); border-color: var(--text); }
-  .league { color: var(--muted); font-size: 12px; font-weight: 600; margin: 14px 0 6px; text-transform: uppercase; letter-spacing: .5px; }
-  .match { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: center;
-    background: var(--panel-2); border-radius: 8px; padding: 12px; margin-bottom: 8px; }
-  @media (max-width: 900px) { .match { grid-template-columns: 1fr; } }
-  .teams { min-width: 0; }
-  .teams .t { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .teams .when { color: var(--muted); font-size: 12px; margin-top: 4px; display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
-  .odds { display: flex; gap: 6px; }
-  .odd { min-width: 92px; background: var(--panel-3); border: 1px solid transparent; border-radius: 6px; padding: 7px 10px;
-    display: flex; flex-direction: column; gap: 1px; }
-  .odd .on { color: var(--muted); font-size: 11.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 120px; }
-  .odd .op { font-weight: 800; }
-  .odd .mp { color: var(--dim); font-size: 11px; }
-  .odd.ai { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
-  .pill { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; }
-  .pill.ai { background: var(--accent); color: var(--accent-ink); }
-  .pill.nb { background: var(--panel-3); color: var(--muted); }
-  .pill.live { background: var(--blue); color: #fff; }
-  .linkbtn { background: none; border: 0; color: var(--blue); cursor: pointer; padding: 0; font-size: 12px; }
+.how{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+@media (max-width:860px){.how{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.how{grid-template-columns:1fr}}
+.how .card{padding:16px}
+.how .n{width:28px;height:28px;border-radius:8px;background:var(--s3);display:grid;place-items:center;font-weight:800;margin-bottom:8px}
+.how h3{margin:0 0 4px;font-size:15px}
+.how p{margin:0;color:var(--muted);font-size:13.5px}
 
-  /* Bet slip */
-  .slipcard { background: var(--panel-2); border-radius: 8px; padding: 12px; margin-bottom: 10px; }
-  .slipcard .row { display: flex; justify-content: space-between; gap: 8px; }
-  .slipcard .pick { font-weight: 700; }
-  .slipcard .meta { color: var(--muted); font-size: 12px; margin-top: 2px; }
-  .slipcard .foot { display: flex; justify-content: space-between; margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--line); font-size: 12.5px; }
-  .bar { height: 6px; background: var(--panel-3); border-radius: 999px; overflow: hidden; margin-top: 8px; }
-  .bar > span { display: block; height: 100%; background: var(--accent); border-radius: 999px; }
-  .res { display: inline-flex; align-items: center; gap: 5px; font-weight: 700; font-size: 12.5px; }
+.tbl{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:11px 14px;border-top:1px solid var(--line);vertical-align:middle}
+th{color:var(--muted);font-weight:600;font-size:12.5px;white-space:nowrap;border-top:0}
+td.r,th.r{text-align:right}
+tr.click{cursor:pointer} tr.click:hover td{background:var(--s2)}
+details.card summary{padding:14px 16px;cursor:pointer;font-weight:650}
 
-  /* Tables */
-  .scroll { overflow-x: auto; }
-  table { width: 100%; border-collapse: collapse; }
-  th, td { text-align: left; padding: 9px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
-  th { color: var(--muted); font-weight: 600; font-size: 12px; white-space: nowrap; }
-  td.r, th.r { text-align: right; }
-  .empty { color: var(--muted); padding: 18px 8px; text-align: center; }
+dialog{background:var(--s1);color:var(--text);border:1px solid var(--line);border-radius:18px;padding:0;width:min(760px,94vw);max-height:90vh}
+dialog::backdrop{background:rgba(3,8,12,.72)}
+@media (max-width:640px){dialog{width:100vw;max-width:100vw;margin:auto 0 0;border-radius:18px 18px 0 0;max-height:92vh}}
+.mh{position:sticky;top:0;background:var(--s1);display:flex;justify-content:space-between;gap:12px;padding:18px 20px;border-bottom:1px solid var(--line);z-index:1}
+.mb{padding:18px 20px 24px}
+.x{background:var(--s2);border:0;border-radius:10px;width:36px;height:36px;font-size:20px;flex:none}
+.stats4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px}
+@media (max-width:640px){.stats4{grid-template-columns:1fr 1fr}}
+.stats4 div{background:var(--s2);border-radius:10px;padding:10px 12px}
+.stats4 .l{font-size:12px;color:var(--muted)} .stats4 .v{font-size:17px;font-weight:800}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:640px){.facts{grid-template-columns:1fr}}
+.fact{background:var(--s2);border-radius:10px;padding:11px 13px}
+.fact .h{font-size:12px;font-weight:700;color:var(--muted);margin-bottom:4px}
+.fact p{margin:0;font-size:14px}
+.note{background:var(--s2);border-left:3px solid var(--amber);border-radius:8px;padding:10px 12px;margin:0 0 14px;font-size:14px}
+.risks{margin:8px 0 0;padding-left:18px}
+.srcs a{display:block;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
-  /* Modal */
-  dialog { background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 14px; padding: 0;
-    width: min(760px, 94vw); max-height: 88vh; }
-  dialog::backdrop { background: rgba(4, 10, 16, .7); }
-  .mhead { display: flex; justify-content: space-between; align-items: start; gap: 12px; padding: 18px 20px; border-bottom: 1px solid var(--line);
-    position: sticky; top: 0; background: var(--panel); }
-  .mbody { padding: 16px 20px 20px; overflow-y: auto; }
-  .xbtn { background: var(--panel-2); border: 0; border-radius: 8px; width: 32px; height: 32px; cursor: pointer; font-size: 18px; }
-  .verdict { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; margin-bottom: 14px; }
-  .verdict .stat { background: var(--panel-2); }
-  .factors { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-  @media (max-width: 640px) { .factors { grid-template-columns: 1fr; } }
-  .factor { background: var(--panel-2); border-radius: 8px; padding: 10px 12px; }
-  .factor .fh { color: var(--muted); font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; margin-bottom: 4px; }
-  ul.risks { margin: 6px 0 0; padding-left: 18px; }
-  .sources a { display: block; font-size: 12.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+footer{color:var(--dim);font-size:12.5px;padding:26px 0 40px;border-top:1px solid var(--line);margin-top:30px}
 </style>
 </head>
 <body>
-<header class="top">
-  <div class="brand"><div class="logo">AI</div>AI Sports Better</div>
-  <span class="lastrun" id="lastrun"></span>
-  <div class="spacer"></div>
-  <div class="wallet"><span class="amt num" id="walletAmt">₹—</span><span class="tag">Virtual</span></div>
+<header>
+  <div class="wrap hbar">
+    <div class="brand"><div class="logo">AI</div><span>AI Sports Better</span></div>
+    <span class="live" title="One shared simulation, updated automatically"><i></i><span class="lt">Live simulation</span><span id="nextRun"></span></span>
+    <nav class="tabs" role="tablist" aria-label="Sections">
+      <button class="tab" role="tab" data-view="lobby" aria-selected="true">Lobby</button>
+      <button class="tab" role="tab" data-view="history" aria-selected="false">Bet history</button>
+      <button class="tab" role="tab" data-view="stats" aria-selected="false">Stats</button>
+    </nav>
+    <div class="spacer"></div>
+    <div class="wallet" title="Virtual balance available"><b class="num" id="wallet">₹—</b><span>VIRTUAL</span></div>
+  </div>
 </header>
 
-<div class="shell">
-  <aside class="side">
-    <h4>Menu</h4>
-    <nav class="nav">
-      <a href="#overview"><span class="ico">◎</span>Overview</a>
-      <a href="#matches"><span class="ico">⚑</span>Upcoming <span class="count" id="cntUp"></span></a>
-      <a href="#mybets"><span class="ico">≡</span>My bets <span class="count" id="cntBets"></span></a>
-      <a href="#stats"><span class="ico">▤</span>Stats</a>
-      <a href="#runs"><span class="ico">↻</span>Run log</a>
-    </nav>
-    <h4>Sports</h4>
-    <nav class="nav" id="sportNav">
-      <button data-f="all" aria-pressed="true"><span class="ico">★</span>All sports</button>
-      <button data-f="Football" aria-pressed="false"><span class="ico">⚽</span>Football</button>
-      <button data-f="Cricket" aria-pressed="false"><span class="ico">🏏</span>Cricket</button>
-    </nav>
-  </aside>
+<nav class="bottomnav" role="tablist" aria-label="Sections">
+  <button class="tab" role="tab" data-view="lobby" aria-selected="true"><span class="ico">⌂</span>Lobby</button>
+  <button class="tab" role="tab" data-view="history" aria-selected="false"><span class="ico">≡</span>History</button>
+  <button class="tab" role="tab" data-view="stats" aria-selected="false"><span class="ico">▤</span>Stats</button>
+</nav>
 
-  <main>
-    <div class="notice">This is a virtual-money simulation; no real bets are placed. The AI only bets on strong favourites (≥70% win chance), but no analysis can win every match.</div>
-
-    <section id="overview">
-      <div class="stats" id="stats"></div>
-      <div class="card">
-        <h2>Wallet growth</h2>
-        <div id="chart"></div>
-        <div class="muted small" id="chartNote"></div>
+<main class="wrap">
+  <div id="view-lobby">
+    <section>
+      <div class="card hero">
+        <div class="hero-l">
+          <div class="eyebrow">AI bankroll</div>
+          <div class="big num" id="bal">₹—</div>
+          <span class="chip" id="growth">—</span>
+          <div class="small muted" style="margin-top:10px" id="since"></div>
+          <div class="kpis">
+            <div class="kpi"><div class="l">Record</div><div class="v num" id="kRecord">—</div></div>
+            <div class="kpi"><div class="l">Win rate</div><div class="v num" id="kWin">—</div></div>
+            <div class="kpi"><div class="l">ROI</div><div class="v num" id="kRoi">—</div></div>
+            <div class="kpi"><div class="l">Open bets</div><div class="v num" id="kOpen">—</div></div>
+          </div>
+          <div class="form" id="formDots" aria-label="Last 10 results"></div>
+        </div>
+        <div class="hero-r">
+          <div class="eyebrow" style="margin-bottom:6px">Bankroll over time</div>
+          <div id="chart"></div>
+        </div>
       </div>
     </section>
 
-    <section class="card" id="matches">
-      <h2>Upcoming matches <span class="muted small" id="genTime"></span></h2>
-      <div class="tabs" id="matchTabs">
-        <button data-v="all" aria-pressed="true">All</button>
-        <button data-v="analysed" aria-pressed="false">AI analysed</button>
-        <button data-v="bets" aria-pressed="false">AI bets</button>
+    <section>
+      <div class="sh"><h2>AI picks right now</h2><span class="small muted" id="picksMeta"></span></div>
+      <div class="picks" id="picks"></div>
+    </section>
+
+    <section id="skipSec" hidden>
+      <div class="sh"><h2>Researched and skipped</h2><span class="small muted">Not strong enough to bet on</span></div>
+      <div class="skips" id="skips"></div>
+    </section>
+
+    <section>
+      <div class="sh"><h2>Latest results</h2><button class="btn" data-goto="history">All bets →</button></div>
+      <div class="feed" id="feed"></div>
+    </section>
+
+    <section>
+      <div class="sh">
+        <h2>Upcoming matches</h2>
+        <div class="filters" id="sportF">
+          <button class="fbtn" data-f="all" aria-pressed="true">All</button>
+          <button class="fbtn" data-f="Football" aria-pressed="false">⚽ Football</button>
+          <button class="fbtn" data-f="Cricket" aria-pressed="false">🏏 Cricket</button>
+        </div>
       </div>
-      <div id="matchList"></div>
-      <div class="muted small" style="margin-top:8px">Each option shows decimal odds and the bookmakers' consensus chance. Green border = AI pick.</div>
+      <div class="card rows" id="upcoming"></div>
     </section>
 
-    <section class="card" id="mybets">
-      <h2>My bets</h2>
-      <div class="tabs" id="betTabs">
-        <button data-v="all" aria-pressed="true">All</button>
-        <button data-v="won" aria-pressed="false">Won</button>
-        <button data-v="lost" aria-pressed="false">Lost</button>
-        <button data-v="pending" aria-pressed="false">Open</button>
+    <section>
+      <div class="sh"><h2>How it works</h2></div>
+      <div class="how">
+        <div class="card"><div class="n">1</div><h3>One shared bankroll</h3><p>The AI started with ₹1,000 of virtual money. Everyone sees the same live simulation. Nothing to sign up for or run.</p></div>
+        <div class="card"><div class="n">2</div><h3>Daily research</h3><p>Every morning it researches upcoming football and cricket: form, home/away, head-to-head, injuries, likely XI, bench.</p></div>
+        <div class="card"><div class="n">3</div><h3>Only strong picks</h3><p>It bets only when it rates a pick at 70%+ to win and the odds still make sense. Most matches get skipped.</p></div>
+        <div class="card"><div class="n">4</div><h3>Settles itself</h3><p>Results are checked three times a day and the bankroll updates on its own.</p></div>
       </div>
-      <div class="scroll"><table id="betsTbl"></table></div>
     </section>
+  </div>
 
-    <section class="card" id="stats">
-      <h2>Performance by type</h2>
-      <div class="scroll"><table id="breakdownTbl"></table></div>
+  <div id="view-history" hidden>
+    <section>
+      <div class="sh"><h2>Bet history</h2>
+        <div class="filters" id="histF">
+          <button class="fbtn" data-f="all" aria-pressed="true">All</button>
+          <button class="fbtn" data-f="pending" aria-pressed="false">Open</button>
+          <button class="fbtn" data-f="won" aria-pressed="false">Won</button>
+          <button class="fbtn" data-f="lost" aria-pressed="false">Lost</button>
+        </div>
+      </div>
+      <div class="card tbl"><table id="histTbl"></table></div>
+      <p class="tiny dim">Tap a bet to read the AI's full analysis.</p>
     </section>
+  </div>
 
-    <section class="card" id="runs">
-      <h2>Run log</h2>
-      <div class="scroll"><table id="runsTbl"></table></div>
+  <div id="view-stats" hidden>
+    <section>
+      <div class="sh"><h2>Performance by type</h2></div>
+      <div class="card tbl"><table id="brkTbl"></table></div>
+      <p class="tiny dim">Win rate shows how often picks win; ROI shows whether that made money. Low-odds favourites can win often and still lose money.</p>
     </section>
-  </main>
+    <section>
+      <details class="card"><summary>Update log</summary><div class="tbl"><table id="runTbl"></table></div></details>
+    </section>
+  </div>
 
-  <aside class="slip">
-    <h2>Bet slip <span class="muted small" id="slipCount"></span></h2>
-    <div id="openBets"></div>
-    <h2 style="margin-top:18px">Recent results</h2>
-    <div id="recent"></div>
-  </aside>
-</div>
+  <footer>Virtual money only. No real bets are placed and nothing here is betting advice. No analysis can win every bet.<span id="modelInfo"></span></footer>
+</main>
 
-<dialog id="modal"><div class="mhead"><div id="mTitle"></div><button class="xbtn" id="mClose" aria-label="Close">×</button></div><div class="mbody" id="mBody"></div></dialog>
+<dialog id="dlg" aria-labelledby="dlgTitle"><div class="mh"><div id="dlgTitle"></div><button class="x" id="dlgX" aria-label="Close">×</button></div><div class="mb" id="dlgBody"></div></dialog>
 
 <script>
-const inr = n => "₹" + Number(n).toLocaleString("en-IN", {minimumFractionDigits: 2, maximumFractionDigits: 2});
-const signed = n => (n > 0 ? "+" : n < 0 ? "−" : "") + inr(Math.abs(n));
-const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const pct = (a, b) => b ? (100 * a / b).toFixed(1) + "%" : "—";
-const cls = n => n > 0 ? "pos" : n < 0 ? "neg" : "";
-const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : null;
+"use strict";
+const $ = id => document.getElementById(id);
+const inr = n => "₹" + Number(n).toLocaleString("en-IN",{minimumFractionDigits:2,maximumFractionDigits:2});
+const inr0 = n => "₹" + Math.round(Number(n)).toLocaleString("en-IN");
+const signed = n => (n>0?"+":n<0?"−":"") + inr(Math.abs(n));
+const esc = s => String(s ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pct = (a,b,d=0) => b ? (100*a/b).toFixed(d)+"%" : "—";
+const cls = n => n>0?"pos":n<0?"neg":"";
+const safeUrl = u => /^https?:\/\//i.test(u||"") ? u : null;
+const AV = ["#3d8bfd","#f5713d","#13b29a","#d99a06","#e2558f","#2fa84f","#7c5cff","#e04848"];
+const avColor = s => { let h=0; for (const c of String(s)) h = (h*31 + c.charCodeAt(0))>>>0; return AV[h % AV.length]; };
+const initials = s => String(s).split(/\s+/).filter(w=>/[A-Za-z0-9]/.test(w)).slice(0,2).map(w=>w[0]).join("").toUpperCase() || "?";
+const avatar = n => `<span class="av" style="background:${avColor(n)}">${esc(initials(n))}</span>`;
+const istToDate = s => s ? new Date(s.replace(" ","T")+":00+05:30") : null;
+const sportIco = s => s==="Cricket" ? "🏏" : "⚽";
+const FACT = [["recent_form","Recent form"],["home_away","Home / away"],["head_to_head","Head to head"],["injuries_suspensions","Injuries & suspensions"],["expected_lineup","Expected XI"],["key_players","Key players"],["bench_rotation","Bench & rotation"],["context","Context"]];
+const RUNS_UTC = [[5,30],[11,30],[18,0]];   // 11:00, 17:00, 23:30 IST
 
-const RESULT = {
-  won:     {icon: "✓", label: "Won",  color: "var(--accent)"},
-  lost:    {icon: "✗", label: "Lost", color: "var(--bad)"},
-  void:    {icon: "–", label: "Void", color: "var(--muted)"},
-  pending: {icon: "●", label: "Open", color: "var(--blue)"},
-};
-const badge = s => { const r = RESULT[s] || RESULT.void;
-  return `<span class="res" style="color:${r.color}">${r.icon} ${r.label}</span>`; };
+let L = null, U = {matches:[]}, sportF = "all", histF = "all", showAll = false;
+const lookup = new Map();
 
-const FACTORS = [
-  ["recent_form", "Recent form"], ["home_away", "Home / away"], ["head_to_head", "Head to head"],
-  ["injuries_suspensions", "Injuries & suspensions"], ["expected_lineup", "Expected XI"],
-  ["key_players", "Key players' form"], ["bench_rotation", "Bench & rotation"], ["context", "Match context"],
-];
-
-let ledger = null, upcoming = {matches: []}, sport = "all", matchView = "all", betView = "all";
-const analysisById = new Map();
-
-function compute(l) {
+function compute(l){
   const bets = l.bets || [];
-  const settled = bets.filter(b => b.status !== "pending").sort((a, b) => String(a.settled).localeCompare(String(b.settled)));
-  const pending = bets.filter(b => b.status === "pending");
-  let bal = l.start_balance;
-  const series = [{t: l.start_date, v: bal}];
-  for (const b of settled) { bal += Number(b.pnl || 0); series.push({t: b.settled, v: bal, bet: b}); }
-  const wins = settled.filter(b => b.status === "won").length, losses = settled.filter(b => b.status === "lost").length;
-  const staked = settled.filter(b => b.status !== "void").reduce((s, b) => s + Number(b.stake), 0);
-  const locked = pending.reduce((s, b) => s + Number(b.stake), 0);
-  return {bets, settled, pending, series, balance: bal, wins, losses, staked, locked, pnl: bal - l.start_balance};
+  const settled = bets.filter(b=>b.status!=="pending").sort((a,b)=>String(a.settled).localeCompare(String(b.settled)));
+  const pending = bets.filter(b=>b.status==="pending").sort((a,b)=>String(a.start).localeCompare(String(b.start)));
+  let bal = l.start_balance; const series = [{t:l.start_date, v:bal}];
+  for (const b of settled){ bal += +(b.pnl||0); series.push({t:b.settled, v:bal, bet:b}); }
+  const w = settled.filter(b=>b.status==="won").length, lo = settled.filter(b=>b.status==="lost").length;
+  const staked = settled.filter(b=>b.status!=="void").reduce((s,b)=>s + +b.stake,0);
+  const locked = pending.reduce((s,b)=>s + +b.stake,0);
+  bets.forEach(b=>lookup.set("b:"+b.id,{a:b.analysis,m:b}));
+  return {bets,settled,pending,series,bal,w,lo,staked,locked,pnl:bal-l.start_balance};
 }
 
-function renderStats(c, l) {
-  const decided = c.wins + c.losses;
-  document.getElementById("walletAmt").textContent = inr(c.balance - c.locked);
-  const items = [
-    ["Balance", inr(c.balance), `${inr(c.locked)} in open bets`],
-    ["Profit / loss", `<span class="${cls(c.pnl)}">${signed(c.pnl)}</span>`, `${c.pnl >= 0 ? "+" : ""}${pct(c.pnl, l.start_balance)} growth`],
-    ["Win rate", pct(c.wins, decided), `${c.wins} won · ${c.losses} lost`],
-    ["ROI", c.staked ? `<span class="${cls(c.pnl)}">${pct(c.pnl, c.staked)}</span>` : "—", `${inr(c.staked)} staked`],
-    ["Total bets", String(c.bets.length), `${c.pending.length} open`],
-  ];
-  document.getElementById("stats").innerHTML = items.map(([a, b, s]) =>
-    `<div class="stat"><div class="label">${a}</div><div class="value num">${b}</div><div class="sub">${s}</div></div>`).join("");
-  document.getElementById("cntBets").textContent = c.bets.length || "";
+function countdown(start){
+  const d = istToDate(start); if (!d || isNaN(d)) return {t:"",c:""};
+  const ms = d - Date.now();
+  if (ms <= 0) return ms > -3*3600e3 ? {t:"In play",c:"on"} : {t:"Awaiting result",c:""};
+  const h = Math.floor(ms/3600e3), m = Math.floor(ms%3600e3/60e3);
+  if (h >= 24) return {t:d.toLocaleDateString("en-IN",{weekday:"short",day:"numeric",month:"short"})+" · "+start.slice(11)+" IST",c:""};
+  return {t:`Starts in ${h ? h+"h " : ""}${m}m`, c: h < 2 ? "soon" : ""};
 }
 
-function renderChart(c, l) {
-  const el = document.getElementById("chart"), pts = c.series;
-  const W = Math.max(el.clientWidth, 320), H = 260, m = {l: 62, r: 16, t: 16, b: 28};
-  const vals = pts.map(p => p.v).concat([l.start_balance]);
-  let lo = Math.min(...vals), hi = Math.max(...vals);
-  const pad = Math.max((hi - lo) * 0.15, 25); lo -= pad; hi += pad;
-  const x = i => m.l + (pts.length === 1 ? (W - m.l - m.r) / 2 : i * (W - m.l - m.r) / (pts.length - 1));
-  const y = v => m.t + (hi - v) * (H - m.t - m.b) / (hi - lo);
+function nextRunText(){
+  const now = new Date(); let best = null;
+  for (let add=0; add<2; add++) for (const [h,m] of RUNS_UTC){
+    const t = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()+add, h, m));
+    if (t > now && (!best || t < best)) best = t;
+  }
+  const ms = best - now, h = Math.floor(ms/3600e3), m = Math.floor(ms%3600e3/60e3);
+  return ` · next update in ${h ? h+"h " : ""}${m}m`;
+}
+
+function ring(p, size=76){
+  const sw = size > 60 ? 7 : 5, r = (size - sw) / 2, C = 2*Math.PI*r, v = Math.max(0,Math.min(1,p||0));
+  return `<div class="ring" style="width:${size}px;height:${size}px" aria-label="AI win chance ${Math.round(v*100)}%">
+    <svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}"><circle cx="${size/2}" cy="${size/2}" r="${r}" fill="none" stroke="#22394a" stroke-width="${sw}"/>
+    <circle cx="${size/2}" cy="${size/2}" r="${r}" fill="none" stroke="#2bd46b" stroke-width="${sw}" stroke-linecap="round" stroke-dasharray="${C*v} ${C}"/></svg>
+    <b class="num" style="font-size:${size > 60 ? 18 : 12}px">${Math.round(v*100)}%</b></div>`;
+}
+
+function renderHero(c,l){
+  $("wallet").textContent = inr(c.bal - c.locked);
+  $("bal").textContent = inr(c.bal);
+  const g = $("growth"), gp = c.pnl / l.start_balance * 100;
+  g.className = "chip " + (c.pnl>0?"up":c.pnl<0?"down":"");
+  g.textContent = c.settled.length ? `${c.pnl>=0?"▲":"▼"} ${signed(c.pnl)} (${gp>=0?"+":""}${gp.toFixed(1)}%)` : "No settled bets yet";
+  const started = istToDate((l.start_date||"")+" 00:00");
+  $("since").textContent = `Started with ${inr0(l.start_balance)} on ${started && !isNaN(started) ? started.toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"}) : l.start_date}`;
+  $("kRecord").innerHTML = `<span class="pos">${c.w}W</span> – <span class="neg">${c.lo}L</span>`;
+  $("kWin").textContent = pct(c.w, c.w+c.lo);
+  $("kRoi").innerHTML = c.staked ? `<span class="${cls(c.pnl)}">${c.pnl>=0?"+":""}${pct(c.pnl,c.staked,1)}</span>` : "—";
+  $("kOpen").textContent = c.pending.length;
+  const last = c.settled.slice(-10);
+  $("formDots").innerHTML = last.length ? `<span class="tiny muted" style="margin-right:4px">Last ${last.length}</span>` +
+    last.map(b=>{const k=b.status==="won"?"W":b.status==="lost"?"L":"V"; return `<span class="fd ${k}" title="${esc(b.match)}">${k==="V"?"–":k}</span>`;}).join("") : "";
+}
+
+function renderChart(c,l){
+  const el = $("chart"), pts = c.series;
+  const W = Math.max(el.clientWidth,300), H = 250, m = {l:56,r:12,t:12,b:26};
+  const vals = pts.map(p=>p.v).concat([l.start_balance]);
+  let lo = Math.min(...vals), hi = Math.max(...vals); const pad = Math.max((hi-lo)*.18, 30); lo -= pad; hi += pad;
+  const x = i => m.l + (pts.length===1 ? (W-m.l-m.r)/2 : i*(W-m.l-m.r)/(pts.length-1));
+  const y = v => m.t + (hi-v)*(H-m.t-m.b)/(hi-lo);
   let g = "";
-  for (let i = 0; i <= 4; i++) {
-    const v = lo + i * (hi - lo) / 4;
-    g += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--grid)"/>` +
-         `<text x="${m.l - 8}" y="${y(v) + 4}" text-anchor="end" font-size="11" fill="var(--muted)">₹${Math.round(v)}</text>`;
-  }
+  for (let i=0;i<=3;i++){ const v = lo+i*(hi-lo)/3;
+    g += `<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="#203444"/><text x="${m.l-8}" y="${y(v)+4}" text-anchor="end" font-size="11" fill="#62798b">${inr0(v)}</text>`; }
   const by = y(l.start_balance);
-  g += `<line x1="${m.l}" x2="${W - m.r}" y1="${by}" y2="${by}" stroke="var(--muted)" stroke-dasharray="4 4"/>` +
-       `<text x="${W - m.r}" y="${by - 6}" text-anchor="end" font-size="11" fill="var(--muted)">Start ₹${l.start_balance}</text>`;
-  const line = pts.map((p, i) => `${i ? "L" : "M"}${x(i)},${y(p.v)}`).join("");
-  const area = pts.length > 1 ? `${line}L${x(pts.length - 1)},${H - m.b}L${x(0)},${H - m.b}Z` : "";
-  const last = pts[pts.length - 1];
-  const xl = pts.length > 1 ? `<text x="${x(0)}" y="${H - 8}" font-size="11" fill="var(--muted)">${esc(String(pts[0].t).slice(5, 10))}</text>` +
-    `<text x="${x(pts.length - 1)}" y="${H - 8}" text-anchor="end" font-size="11" fill="var(--muted)">${esc(String(last.t).slice(5, 10))}</text>` : "";
-  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Wallet balance after each settled bet">
-    <defs><linearGradient id="ga" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="var(--series-1)" stop-opacity=".25"/><stop offset="1" stop-color="var(--series-1)" stop-opacity="0"/></linearGradient></defs>
-    ${g}${xl}<path d="${area}" fill="url(#ga)"/>
-    <path d="${line}" fill="none" stroke="var(--series-1)" stroke-width="2" stroke-linejoin="round"/>
-    <line id="xh" y1="${m.t}" y2="${H - m.b}" stroke="var(--muted)" style="display:none"/>
-    <circle id="hp" r="5" fill="var(--series-1)" stroke="var(--panel)" stroke-width="2" style="display:none"/>
-    <circle cx="${x(pts.length - 1)}" cy="${y(last.v)}" r="4.5" fill="var(--series-1)" stroke="var(--panel)" stroke-width="2"/>
-    <text x="${x(pts.length - 1) + (pts.length > 1 ? -8 : 8)}" y="${Math.abs(y(last.v) - by) < 18 ? y(last.v) + 20 : y(last.v) - 10}" text-anchor="${pts.length > 1 ? "end" : "start"}" font-size="12" font-weight="700" fill="var(--text)">${inr(last.v)}</text>
-    <rect id="hit" x="${m.l}" y="${m.t}" width="${W - m.l - m.r}" height="${H - m.t - m.b}" fill="transparent"/></svg><div class="tip" id="tip"></div>`;
-  document.getElementById("chartNote").textContent = pts.length === 1
-    ? "No settled bets yet. Each settled bet adds a point to this chart."
-    : `${pts.length - 1} settled bets. Dashed line = starting ₹${l.start_balance}.`;
+  g += `<line x1="${m.l}" x2="${W-m.r}" y1="${by}" y2="${by}" stroke="#62798b" stroke-dasharray="3 5"/>`;
+  const col = c.pnl >= 0 ? "#2bd46b" : "#ff5d5d";
+  const line = pts.map((p,i)=>`${i?"L":"M"}${x(i)},${y(p.v)}`).join("");
+  const area = pts.length>1 ? `${line}L${x(pts.length-1)},${H-m.b}L${x(0)},${H-m.b}Z` : "";
+  const xl = pts.length>1 ? `<text x="${x(0)}" y="${H-6}" font-size="11" fill="#62798b">${esc(String(pts[0].t).slice(5,10))}</text><text x="${x(pts.length-1)}" y="${H-6}" text-anchor="end" font-size="11" fill="#62798b">${esc(String(pts[pts.length-1].t).slice(5,10))}</text>` : "";
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Bankroll after each settled bet">
+    <defs><linearGradient id="ga" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${col}" stop-opacity=".28"/><stop offset="1" stop-color="${col}" stop-opacity="0"/></linearGradient></defs>
+    ${g}${xl}<path d="${area}" fill="url(#ga)"/><path d="${line}" fill="none" stroke="${col}" stroke-width="2.25" stroke-linejoin="round"/>
+    <line id="xh" y1="${m.t}" y2="${H-m.b}" stroke="#8fa3b3" style="display:none"/><circle id="hp" r="5" fill="${col}" stroke="#132330" stroke-width="2" style="display:none"/>
+    <circle cx="${x(pts.length-1)}" cy="${y(pts[pts.length-1].v)}" r="4.5" fill="${col}" stroke="#132330" stroke-width="2"/>
+    <rect id="hit" x="${m.l}" y="${m.t}" width="${W-m.l-m.r}" height="${H-m.t-m.b}" fill="transparent"/></svg><div class="tip" id="tip"></div>
+    ${pts.length===1 ? `<div class="small muted" style="position:absolute;left:${m.l}px;right:0;top:58%;text-align:center">The line grows as bets settle.</div>` : ""}`;
   const svg = el.querySelector("svg"), tip = el.querySelector("#tip"), xh = el.querySelector("#xh"), hp = el.querySelector("#hp");
-  el.querySelector("#hit").addEventListener("mousemove", ev => {
-    const r = svg.getBoundingClientRect(), px = (ev.clientX - r.left) * W / r.width;
-    let i = 0, best = Infinity; pts.forEach((p, j) => { const d = Math.abs(x(j) - px); if (d < best) { best = d; i = j; } });
-    const p = pts[i];
-    xh.setAttribute("x1", x(i)); xh.setAttribute("x2", x(i)); xh.style.display = "";
-    hp.setAttribute("cx", x(i)); hp.setAttribute("cy", y(p.v)); hp.style.display = "";
-    tip.innerHTML = p.bet
-      ? `<b>${esc(p.bet.match)}</b><br>${esc(p.bet.pick)} @ ${p.bet.odds} · ${badge(p.bet.status)}<br>P/L <span class="${cls(p.bet.pnl)}">${signed(p.bet.pnl)}</span> · Balance <b>${inr(p.v)}</b><br><span class="muted">${esc(p.t)}</span>`
-      : `<b>Start</b><br>Balance ${inr(p.v)}`;
-    tip.style.display = "block";
-    tip.style.left = Math.min(x(i) * r.width / W + 12, r.width - tip.offsetWidth - 4) + "px";
-    tip.style.top = Math.max(y(p.v) * r.height / H - tip.offsetHeight - 12, 0) + "px";
-  });
-  el.querySelector("#hit").addEventListener("mouseleave", () => { tip.style.display = xh.style.display = hp.style.display = "none"; });
+  const move = ev => {
+    const r = svg.getBoundingClientRect(), cx = ev.touches ? ev.touches[0].clientX : ev.clientX;
+    const px = (cx - r.left) * W / r.width; let i=0,b=1e9; pts.forEach((p,j)=>{const d=Math.abs(x(j)-px); if(d<b){b=d;i=j;}});
+    const p = pts[i]; xh.setAttribute("x1",x(i)); xh.setAttribute("x2",x(i)); xh.style.display=""; hp.setAttribute("cx",x(i)); hp.setAttribute("cy",y(p.v)); hp.style.display="";
+    tip.innerHTML = p.bet ? `<b>${esc(p.bet.match)}</b><br><span class="muted">${esc(p.bet.pick)} @ ${(+p.bet.odds).toFixed(2)}</span><br><span class="${cls(p.bet.pnl)}">${signed(p.bet.pnl)}</span> → <b>${inr(p.v)}</b>` : `<b>Start</b><br>${inr(p.v)}`;
+    tip.style.display="block"; tip.style.left = Math.max(0, Math.min(x(i)*r.width/W+12, r.width-tip.offsetWidth-4))+"px"; tip.style.top = Math.max(y(p.v)*r.height/H - tip.offsetHeight - 12, 0)+"px";
+  };
+  const hit = el.querySelector("#hit"); hit.addEventListener("mousemove",move); hit.addEventListener("touchmove",move,{passive:true});
+  hit.addEventListener("mouseleave",()=>{tip.style.display=xh.style.display=hp.style.display="none";});
 }
 
-function renderMatches() {
-  const list = (upcoming.matches || []).filter(m =>
-    (sport === "all" || m.sport === sport) &&
-    (matchView === "all" || (matchView === "analysed" ? m.analysis : m.bet)));
-  document.getElementById("cntUp").textContent = (upcoming.matches || []).length || "";
-  document.getElementById("genTime").textContent = upcoming.generated ? `· updated ${upcoming.generated} IST` : "";
-  const box = document.getElementById("matchList");
-  if (!list.length) { box.innerHTML = `<div class="empty">No matches to show.</div>`; return; }
-  let html = "", lastLeague = null;
-  for (const m of list) {
-    if (m.league !== lastLeague) { html += `<div class="league">${m.sport === "Cricket" ? "🏏" : "⚽"} ${esc(m.league)}</div>`; lastLeague = m.league; }
-    const a = m.analysis;
-    if (a) analysisById.set(m.id, {a, m});
-    const names = Object.keys(m.probs || {});
-    const odds = names.length ? names.map(n => `<div class="odd ${a && a.pick === n && m.bet ? "ai" : ""}">
-        <span class="on">${esc(n)}</span><span class="op num">${Number(m.offered[n]).toFixed(2)}</span>
-        <span class="mp num">${(100 * m.probs[n]).toFixed(0)}% market</span></div>`).join("")
-      : `<span class="muted small">Too few bookmakers</span>`;
-    const tag = m.bet ? `<span class="pill ai">AI BET · ${esc(m.bet)}</span>` : a ? `<span class="pill nb">AI: no bet</span>` : "";
-    html += `<div class="match"><div class="teams"><div class="t">${esc(m.match)}</div>
-      <div class="when"><span>${esc(m.start)} IST</span>${tag}${a ? `<button class="linkbtn" data-an="${esc(m.id)}">View analysis →</button>` : ""}</div></div>
-      <div class="odds">${odds}</div></div>`;
+function renderPicks(c){
+  const box = $("picks");
+  const analysed = (U.matches||[]).filter(m=>m.analysis);
+  $("picksMeta").textContent = U.generated ? `${analysed.length} match${analysed.length===1?"":"es"} researched · ${U.generated} IST` : "";
+  if (!c.pending.length){
+    box.innerHTML = `<div class="card empty" style="grid-column:1/-1"><h3>No open picks right now</h3>
+      ${analysed.length ? `The AI researched ${analysed.length} match${analysed.length===1?"":"es"} and none cleared its 70% bar, so it's sitting this one out. Skipping is part of the strategy.` : "New picks are researched every morning at 11:00 IST."}</div>`;
+  } else {
+    box.innerHTML = c.pending.map(b=>{
+      const a = b.analysis, cd = countdown(b.start), p = b.prob ?? (a && a.win_probability);
+      const parts = b.match.split(" vs ");
+      const teams = [b.home || parts[0], b.away || parts[1]].filter(Boolean);
+      const why = a && a.factors ? ["recent_form","injuries_suspensions","expected_lineup"].map(k=>a.factors[k]).filter(t=>t && !/^not found/i.test(t)).slice(0,3) : [];
+      return `<article class="card pick">
+        <div class="ptop"><span class="lg">${sportIco(b.sport)} ${esc(b.league||b.sport)}</span><span class="when ${cd.c}">${esc(cd.t)}</span></div>
+        <div class="teams">${teams.map(t=>`<div class="team ${t===b.pick?"sel":""}">${avatar(t)}<span class="tn">${esc(t)}</span>${t===b.pick?`<span class="aitag">AI PICK</span>`:""}</div>`).join("")}
+          ${b.pick==="Draw"?`<div class="team sel"><span class="av" style="background:#62798b">=</span><span class="tn">Draw</span><span class="aitag">AI PICK</span></div>`:""}</div>
+        <div class="pmid">${p!=null?ring(p):""}
+          <div class="mini"><div><div class="l">Odds</div><div class="v num">${(+b.odds).toFixed(2)}</div></div>
+            <div><div class="l">Stake</div><div class="v num">${inr0(b.stake)}</div></div>
+            <div><div class="l">Returns</div><div class="v num pos">${inr0(b.stake*b.odds)}</div></div></div></div>
+        ${why.length?`<ul class="why">${why.map(t=>`<li><span>✓</span><span>${esc(t)}</span></li>`).join("")}</ul>`:(b.reason?`<p class="small muted" style="margin:0">${esc(b.reason)}</p>`:"")}
+        ${a?`<button class="btn" data-an="b:${esc(b.id)}">Read full analysis</button>`:""}
+      </article>`;}).join("");
   }
-  box.innerHTML = html;
+  const skipped = analysed.filter(m=>!m.bet && m.analysis.decision==="NO BET");
+  $("skipSec").hidden = !skipped.length;
+  $("skips").innerHTML = skipped.map(m=>{ lookup.set("u:"+m.id,{a:m.analysis,m});
+    return `<div class="card skip">${ring(m.analysis.win_probability,46)}
+      <div class="t"><b>${esc(m.match)}</b><span class="small muted">${esc(m.analysis.no_bet_reason||"Below the bar")}</span></div>
+      <button class="btn" data-an="u:${esc(m.id)}">Why?</button></div>`;}).join("");
 }
 
-function renderSlip(c) {
-  document.getElementById("slipCount").textContent = c.pending.length ? `${c.pending.length} open` : "";
-  const open = document.getElementById("openBets");
-  open.innerHTML = c.pending.length ? c.pending.sort((a, b) => String(a.start).localeCompare(String(b.start))).map(b => {
-    if (b.analysis) analysisById.set("bet:" + b.id, {a: b.analysis, m: b});
-    const p = b.prob != null ? Math.round(100 * b.prob) : null;
-    return `<div class="slipcard"><div class="row"><span class="pick">${esc(b.pick)}</span><span class="num" style="font-weight:800">${Number(b.odds).toFixed(2)}</span></div>
-      <div class="meta">${esc(b.match)}</div><div class="meta">${esc(b.league || b.sport)} · ${esc(b.start)} IST</div>
-      ${p != null ? `<div class="meta" style="margin-top:6px">AI win chance ${p}% · ${esc(b.confidence)}</div><div class="bar"><span style="width:${p}%"></span></div>` : ""}
-      ${b.analysis ? `<button class="linkbtn" style="margin-top:8px" data-an="bet:${esc(b.id)}">Analysis →</button>` : ""}
-      <div class="foot"><span>Stake <b class="num">${inr(b.stake)}</b></span><span>Return <b class="num pos">${inr(b.stake * b.odds)}</b></span></div></div>`;
-  }).join("") : `<div class="empty">No open bets. The AI will look for strong picks on the next run.</div>`;
-  const rec = [...c.settled].reverse().slice(0, 8);
-  document.getElementById("recent").innerHTML = rec.length ? rec.map(b => `<div class="slipcard"><div class="row"><span class="pick">${esc(b.pick)}</span>${badge(b.status)}</div>
-      <div class="meta">${esc(b.match)} · ${esc(b.score || "")}</div>
-      <div class="foot"><span>@ ${Number(b.odds).toFixed(2)} · ${inr(b.stake)}</span><b class="num ${cls(b.pnl)}">${signed(b.pnl)}</b></div></div>`).join("")
-    : `<div class="empty">No results yet.</div>`;
+function renderFeed(c){
+  const rec = [...c.settled].reverse().slice(0,6);
+  $("feed").innerHTML = rec.length ? rec.map(b=>`<article class="card res">
+      <div class="top"><span class="lg">${sportIco(b.sport)} ${esc(b.league||b.sport)}</span><span class="badge ${esc(b.status)}">${b.status==="won"?"WON":b.status==="lost"?"LOST":"VOID"}</span></div>
+      <div style="font-weight:650">${esc(b.match)}</div>
+      <div class="small muted">Pick: ${esc(b.pick)} @ ${(+b.odds).toFixed(2)}${b.score?" · "+esc(b.score):""}</div>
+      <div class="pl num ${cls(b.pnl)}">${signed(b.pnl)}</div></article>`).join("")
+    : `<div class="card empty" style="grid-column:1/-1">No settled bets yet. Results appear here after matches finish.</div>`;
 }
 
-function renderBets(c) {
-  const t = document.getElementById("betsTbl");
-  const rows = [...c.bets].reverse().filter(b => betView === "all" || b.status === betView);
-  if (!rows.length) { t.innerHTML = `<tr><td class="empty">No bets.</td></tr>`; return; }
-  t.innerHTML = `<tr><th>Bet</th><th>Match</th><th>Pick</th><th class="r">Odds</th><th class="r">AI chance</th><th class="r">Stake</th><th>Score</th><th>Result</th><th class="r">P/L</th></tr>` +
-    rows.map(b => { if (b.analysis) analysisById.set("bet:" + b.id, {a: b.analysis, m: b});
-      return `<tr><td>${esc(b.id)}<div class="muted small">${esc(b.placed)}</div></td>
-      <td>${esc(b.match)}<div class="muted small">${esc(b.league || b.sport)}${b.analysis ? ` · <button class="linkbtn" data-an="bet:${esc(b.id)}">analysis</button>` : ""}</div></td>
-      <td>${esc(b.pick)}</td><td class="r num">${Number(b.odds).toFixed(2)}</td>
-      <td class="r num">${b.prob != null ? Math.round(100 * b.prob) + "%" : "—"}</td><td class="r num">${inr(b.stake)}</td>
-      <td class="small">${esc(b.score || "")}</td><td>${badge(b.status)}</td>
-      <td class="r num ${cls(b.pnl)}">${b.status === "pending" ? "—" : signed(b.pnl)}</td></tr>`; }).join("");
+function renderUpcoming(){
+  const all = (U.matches||[]).filter(m=>sportF==="all"||m.sport===sportF);
+  const list = showAll ? all : all.slice(0,10);
+  const box = $("upcoming");
+  if (!all.length){ box.innerHTML = `<div class="empty">No upcoming matches in the next 24 hours.</div>`; return; }
+  box.innerHTML = list.map(m=>{ if (m.analysis) lookup.set("u:"+m.id,{a:m.analysis,m});
+    const names = Object.keys(m.probs||{}), aiPick = m.bet && m.analysis ? m.analysis.pick : null;
+    return `<div class="row"><div style="min-width:0"><div class="m">${esc(m.match)}</div>
+      <div class="s"><span>${sportIco(m.sport)} ${esc(m.league)}</span><span>${esc(countdown(m.start).t)}</span>
+        ${m.bet?`<span class="tag g">AI BET</span>`:m.analysis?`<span class="tag">AI skipped</span>`:""}
+        ${m.analysis?`<button class="linkb" data-an="u:${esc(m.id)}">Analysis →</button>`:""}</div></div>
+      <div class="odds">${names.length?names.map(n=>`<div class="odd ${n===aiPick?"ai":""}"><span class="n">${esc(n)}</span><span class="p num">${(+m.offered[n]).toFixed(2)}</span></div>`).join(""):`<span class="small muted">No odds</span>`}</div></div>`;}).join("")
+    + (all.length>10 ? `<button class="more" id="moreBtn">${showAll?"Show less":`Show all ${all.length} matches`}</button>` : "");
+  const mb = $("moreBtn"); if (mb) mb.onclick = ()=>{showAll=!showAll; renderUpcoming();};
 }
 
-function renderBreakdown(c) {
-  const t = document.getElementById("breakdownTbl");
-  if (!c.settled.length) { t.innerHTML = `<tr><td class="empty">Performance by sport, confidence and odds range appears here once bets settle.</td></tr>`; return; }
-  const groups = {};
-  const band = o => o < 1.4 ? "< 1.40" : o < 1.7 ? "1.40–1.69" : o < 2.2 ? "1.70–2.19" : "2.20+";
-  const add = (k, b) => { const g = groups[k] ||= {n: 0, w: 0, l: 0, staked: 0, pnl: 0};
-    g.n++; if (b.status === "won") g.w++; if (b.status === "lost") g.l++; if (b.status !== "void") g.staked += +b.stake; g.pnl += +(b.pnl || 0); };
-  c.settled.forEach(b => { add("Sport · " + b.sport, b); add("Confidence · " + (b.confidence || "—"), b); add("Odds · " + band(b.odds), b); });
-  t.innerHTML = `<tr><th>Type</th><th class="r">Bets</th><th class="r">Win rate</th><th class="r">Staked</th><th class="r">P/L</th><th class="r">ROI</th></tr>` +
-    Object.entries(groups).sort().map(([k, g]) => `<tr><td>${esc(k)}</td><td class="r num">${g.n}</td><td class="r num">${pct(g.w, g.w + g.l)}</td>
-      <td class="r num">${inr(g.staked)}</td><td class="r num ${cls(g.pnl)}">${signed(g.pnl)}</td><td class="r num">${pct(g.pnl, g.staked)}</td></tr>`).join("");
+function renderHistory(c){
+  const rows = [...c.bets].reverse().filter(b=>histF==="all"||b.status===histF);
+  $("histTbl").innerHTML = rows.length ? `<tr><th>Match</th><th>Pick</th><th class="r">Odds</th><th class="r">AI chance</th><th class="r">Stake</th><th>Result</th><th class="r">P/L</th></tr>` +
+    rows.map(b=>`<tr class="${b.analysis?"click":""}" ${b.analysis?`data-an="b:${esc(b.id)}"`:""}>
+      <td><div style="font-weight:650">${esc(b.match)}</div><div class="tiny muted">${esc(b.league||b.sport)} · ${esc(b.start)}</div></td>
+      <td>${esc(b.pick)}</td><td class="r num">${(+b.odds).toFixed(2)}</td><td class="r num">${b.prob!=null?Math.round(b.prob*100)+"%":"—"}</td>
+      <td class="r num">${inr0(b.stake)}</td><td><span class="badge ${esc(b.status)}">${b.status==="pending"?"OPEN":esc(b.status.toUpperCase())}</span>${b.score?`<div class="tiny muted">${esc(b.score)}</div>`:""}</td>
+      <td class="r num ${cls(b.pnl)}">${b.status==="pending"?"—":signed(b.pnl)}</td></tr>`).join("")
+    : `<tr><td class="empty">No bets here yet.</td></tr>`;
 }
 
-function renderRuns(l) {
-  const t = document.getElementById("runsTbl"), runs = l.runs || [];
-  const last = runs[0];
-  document.getElementById("lastrun").textContent = last ? `Last run ${last.time} IST` : "No runs yet";
-  if (!runs.length) { t.innerHTML = `<tr><td class="empty">No runs yet.</td></tr>`; return; }
-  t.innerHTML = `<tr><th>Run (IST)</th><th>Mode</th><th class="r">Matches</th><th class="r">Analysed</th><th class="r">New bets</th><th class="r">Settled</th><th class="r">Balance</th><th class="r">Credits</th><th>Note</th></tr>` +
-    runs.slice(0, 60).map(r => `<tr><td>${esc(r.time)}</td><td>${esc(r.picker || "")}</td><td class="r num">${r.matches_seen ?? ""}</td>
-      <td class="r num">${r.analysed ?? ""}</td><td class="r num">${r.new_bets ?? ""}</td><td class="r num">${r.settled ?? ""}</td>
-      <td class="r num">${r.balance != null ? inr(r.balance) : ""}</td><td class="r num">${r.credits_remaining ?? ""}</td><td class="muted small">${esc(r.note || "")}</td></tr>`).join("");
+function renderStats(c,l){
+  if (!c.settled.length){ $("brkTbl").innerHTML = `<tr><td class="empty">Stats appear once bets settle.</td></tr>`; }
+  else {
+    const G = {}; const band = o => o<1.4?"under 1.40":o<1.7?"1.40–1.69":o<2.2?"1.70–2.19":"2.20+";
+    const add = (k,b)=>{const g=G[k]||={n:0,w:0,l:0,s:0,p:0}; g.n++; if(b.status==="won")g.w++; if(b.status==="lost")g.l++; if(b.status!=="void")g.s+= +b.stake; g.p+= +(b.pnl||0);};
+    c.settled.forEach(b=>{add("Sport: "+b.sport,b); add("Confidence: "+(b.confidence||"—"),b); add("Odds: "+band(+b.odds),b);});
+    $("brkTbl").innerHTML = `<tr><th>Group</th><th class="r">Bets</th><th class="r">Win rate</th><th class="r">Staked</th><th class="r">P/L</th><th class="r">ROI</th></tr>` +
+      Object.entries(G).sort().map(([k,g])=>`<tr><td>${esc(k)}</td><td class="r num">${g.n}</td><td class="r num">${pct(g.w,g.w+g.l)}</td><td class="r num">${inr0(g.s)}</td><td class="r num ${cls(g.p)}">${signed(g.p)}</td><td class="r num">${pct(g.p,g.s,1)}</td></tr>`).join("");
+  }
+  const runs = l.runs||[];
+  $("runTbl").innerHTML = runs.length ? `<tr><th>Time (IST)</th><th>Type</th><th class="r">New bets</th><th class="r">Settled</th><th class="r">Balance</th><th>Note</th></tr>` +
+    runs.slice(0,60).map(r=>`<tr><td>${esc(r.time)}</td><td>${r.kind==="results"?"Results check":"Picks + results"}</td><td class="r num">${r.new_bets??""}</td><td class="r num">${r.settled??""}</td><td class="r num">${r.balance!=null?inr(r.balance):""}</td><td class="tiny muted">${esc(r.note||"")}</td></tr>`).join("")
+    : `<tr><td class="empty">No updates yet.</td></tr>`;
+  const mdl = (U.matches||[]).map(m=>m.analysis&&m.analysis.model).find(Boolean);
+  $("modelInfo").textContent = mdl ? ` Analysis by ${mdl}.` : "";
 }
 
-function openAnalysis(key) {
-  const item = analysisById.get(key); if (!item) return;
-  const {a, m} = item;
-  const p = Math.round(100 * a.win_probability);
-  const odds = m.offered ? m.offered[a.pick] : m.odds;
-  const market = m.probs ? m.probs[a.pick] : m.market_prob;
-  const decision = a.decision === "NO BET" ? `<span class="pill nb">NO BET</span>` : `<span class="pill ai">BET</span>`;
-  document.getElementById("mTitle").innerHTML = `<div style="font-weight:800;font-size:16px">${esc(m.match)}</div>
-    <div class="muted small">${esc(m.league || m.sport || "")} · ${esc(m.start)} IST</div>`;
-  const srcs = (a.sources || []).map(safeUrl).filter(Boolean);
-  document.getElementById("mBody").innerHTML = `
-    <div class="verdict">
-      <div class="stat"><div class="label">AI pick</div><div class="value" style="font-size:17px">${esc(a.pick)}</div><div class="sub">${decision}</div></div>
-      <div class="stat"><div class="label">AI win chance</div><div class="value num">${p}%</div><div class="bar"><span style="width:${p}%"></span></div></div>
-      <div class="stat"><div class="label">Market chance</div><div class="value num">${market != null ? Math.round(100 * market) + "%" : "—"}</div><div class="sub">bookmakers</div></div>
-      <div class="stat"><div class="label">Odds · confidence</div><div class="value num">${odds != null ? Number(odds).toFixed(2) : "—"}</div><div class="sub">${esc(a.confidence)}</div></div>
+function openAnalysis(key){
+  const it = lookup.get(key); if (!it || !it.a) return;
+  const {a,m} = it, p = Math.round(100*a.win_probability);
+  const odds = m.offered ? m.offered[a.pick] : m.odds, market = m.probs ? m.probs[a.pick] : m.market_prob;
+  $("dlgTitle").innerHTML = `<div style="font-weight:800;font-size:17px">${esc(m.match)}</div><div class="small muted">${esc(m.league||m.sport||"")} · ${esc(m.start)} IST</div>`;
+  const srcs = (a.sources||[]).map(safeUrl).filter(Boolean);
+  $("dlgBody").innerHTML = `
+    <div class="stats4">
+      <div><div class="l">AI pick</div><div class="v">${esc(a.pick)}</div></div>
+      <div><div class="l">AI win chance</div><div class="v num pos">${p}%</div></div>
+      <div><div class="l">Bookmakers' chance</div><div class="v num">${market!=null?Math.round(100*market)+"%":"—"}</div></div>
+      <div><div class="l">Odds · confidence</div><div class="v num">${odds!=null?(+odds).toFixed(2):"—"} · ${esc(a.confidence)}</div></div>
     </div>
-    ${a.no_bet_reason ? `<div class="notice">Why no bet: ${esc(a.no_bet_reason)}</div>` : ""}
-    <p style="margin:0 0 14px">${esc(a.summary)}</p>
-    <div class="factors">${FACTORS.map(([k, label]) => `<div class="factor"><div class="fh">${label}</div>${esc((a.factors || {})[k] || "—")}</div>`).join("")}</div>
-    ${(a.risks || []).length ? `<h3 style="font-size:14px;margin:16px 0 0">What could go wrong</h3><ul class="risks">${a.risks.map(r => `<li>${esc(r)}</li>`).join("")}</ul>` : ""}
-    ${srcs.length ? `<h3 style="font-size:14px;margin:16px 0 6px">Sources</h3><div class="sources">${srcs.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(u)}</a>`).join("")}</div>` : ""}
-    <div class="muted small" style="margin-top:14px">Model: ${esc(a.model || "")}</div>`;
-  document.getElementById("modal").showModal();
+    ${a.decision==="NO BET"?`<p class="note"><b>Skipped.</b> ${esc(a.no_bet_reason||"")}</p>`:""}
+    <p style="margin:0 0 16px;font-size:15px">${esc(a.summary)}</p>
+    <div class="facts">${FACT.map(([k,h])=>`<div class="fact"><div class="h">${h}</div><p>${esc((a.factors||{})[k]||"—")}</p></div>`).join("")}</div>
+    ${(a.risks||[]).length?`<h3 style="font-size:15px;margin:18px 0 0">What could go wrong</h3><ul class="risks">${a.risks.map(r=>`<li>${esc(r)}</li>`).join("")}</ul>`:""}
+    ${srcs.length?`<h3 style="font-size:15px;margin:18px 0 6px">Sources</h3><div class="srcs">${srcs.map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(u)}</a>`).join("")}</div>`:""}
+    <p class="tiny dim" style="margin-top:16px">Researched by ${esc(a.model||"AI")}. AI estimates can be wrong.</p>`;
+  $("dlg").showModal();
 }
 
-function renderAll() {
-  if (!ledger) return;
-  const c = compute(ledger);
-  renderStats(c, ledger); renderChart(c, ledger); renderSlip(c); renderBets(c); renderBreakdown(c); renderRuns(ledger); renderMatches();
+function setView(v){
+  document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-selected", String(b.dataset.view===v)));
+  ["lobby","history","stats"].forEach(k=>$("view-"+k).hidden = k!==v);
+  history.replaceState(null,"","#"+v); window.scrollTo({top:0});
+  if (v==="lobby" && L) renderChart(compute(L), L);
 }
 
-async function getJSON(path) {
-  const r = await fetch(path + "?t=" + Date.now(), {cache: "no-store"});
-  if (!r.ok) throw new Error(path + " HTTP " + r.status);
-  return r.json();
-}
-async function load() {
-  try { [ledger, upcoming] = await Promise.all([getJSON("ledger.json"), getJSON("upcoming.json").catch(() => ({matches: []}))]); renderAll(); }
-  catch (e) { document.getElementById("lastrun").textContent = "Could not load data: " + e.message; }
+function renderAll(){
+  if (!L) return; const c = compute(L);
+  renderHero(c,L); renderChart(c,L); renderPicks(c); renderFeed(c); renderUpcoming(); renderHistory(c); renderStats(c,L);
+  $("nextRun").textContent = nextRunText();
 }
 
-function tabs(id, onPick) {
-  document.getElementById(id).addEventListener("click", e => {
-    const b = e.target.closest("button"); if (!b) return;
-    document.querySelectorAll(`#${id} button`).forEach(x => x.setAttribute("aria-pressed", String(x === b)));
-    onPick(b.dataset.v ?? b.dataset.f); renderAll();
-  });
+async function getJSON(p){ const r = await fetch(p+"?t="+Date.now(),{cache:"no-store"}); if(!r.ok) throw new Error(p+" "+r.status); return r.json(); }
+async function load(){
+  try { [L,U] = await Promise.all([getJSON("ledger.json"), getJSON("upcoming.json").catch(()=>({matches:[]}))]); renderAll(); }
+  catch(e){ $("picks").innerHTML = `<div class="card empty" style="grid-column:1/-1"><h3>Couldn't load the simulation</h3>${esc(e.message)}</div>`; }
 }
-tabs("sportNav", v => sport = v);
-tabs("matchTabs", v => matchView = v);
-tabs("betTabs", v => betView = v);
-document.addEventListener("click", e => { const b = e.target.closest("[data-an]"); if (b) openAnalysis(b.dataset.an); });
-document.getElementById("mClose").addEventListener("click", () => document.getElementById("modal").close());
-document.getElementById("modal").addEventListener("click", e => { if (e.target.id === "modal") e.target.close(); });
-window.addEventListener("resize", () => ledger && renderChart(compute(ledger), ledger));
-load(); setInterval(load, 300e3);
+
+function filterGroup(id, set){ $(id).addEventListener("click", e=>{ const b=e.target.closest("button"); if(!b) return;
+  $(id).querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed", String(x===b))); set(b.dataset.f); renderAll(); }); }
+filterGroup("sportF", v=>{sportF=v; showAll=false;});
+filterGroup("histF", v=>{histF=v;});
+document.addEventListener("click", e=>{
+  const t = e.target.closest("[data-view]"); if (t) return setView(t.dataset.view);
+  const g = e.target.closest("[data-goto]"); if (g) return setView(g.dataset.goto);
+  const a = e.target.closest("[data-an]"); if (a) openAnalysis(a.dataset.an);
+});
+$("dlgX").onclick = ()=>$("dlg").close();
+$("dlg").addEventListener("click", e=>{ if (e.target===$("dlg")) $("dlg").close(); });
+window.addEventListener("resize", ()=>L && renderChart(compute(L),L));
+setView(["history","stats"].includes(location.hash.slice(1)) ? location.hash.slice(1) : "lobby");
+load(); setInterval(load, 120e3);
+setInterval(()=>{ if(L){ $("nextRun").textContent = nextRunText(); renderPicks(compute(L)); } }, 60e3);
 </script>
 </body>
 </html>

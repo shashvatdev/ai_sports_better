@@ -27,6 +27,8 @@ BUST_BELOW = 50.0
 
 # Which matches to consider: starting between 15 minutes and this many hours from now
 BET_WINDOW_HOURS = 24
+# Hours after kick-off before we look up a result (saves API credits)
+SETTLE_AFTER_HOURS = {"soccer": 2.5, "cricket": 4.5, "cricket_odi": 9}
 # A pending bet whose match has no result this many days after start is voided
 VOID_AFTER_DAYS = 5
 
