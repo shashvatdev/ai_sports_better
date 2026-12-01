@@ -56,8 +56,8 @@ GEMINI_MODEL = os.getenv("GEMINI_MODEL", "").strip() or "gemini-2.5-flash"
 GEMINI_PAUSE_SECONDS = 8   # gap between Gemini calls to stay under free-tier rate limits
 
 # Analyst settings
-MAX_ANALYSES_PER_RUN = int(os.getenv("MAX_ANALYSES_PER_RUN", "") or 6)   # matches researched per day (cost driver)
+MAX_ANALYSES_PER_RUN = int(os.getenv("MAX_ANALYSES_PER_RUN", "") or 8)   # matches researched per day (cost driver)
 MAX_SEARCHES_PER_MATCH = 8
-SHORTLIST_MIN_FAV_PROB = 0.55   # only research matches with a clear favourite
-MIN_WIN_PROB = 0.70             # bet only if AI rates the pick >= 70% to win
+SHORTLIST_MIN_FAV_PROB = 0.50   # only research matches with a clear favourite
+MIN_WIN_PROB = 0.60             # bet only if AI rates the pick >= 60% to win
 MAX_OVER_MARKET = 0.15          # skip if AI is >15 points more optimistic than the market

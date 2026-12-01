@@ -153,7 +153,8 @@ def main():
             print(f"Analysing {c['match']} ...")
             a = analyse(c)
             if not a:
-                notes.append(f"analysis fail: {c['match']}")
+                why = getattr(gemini_analyst, "LAST_ERROR", "") if mode == "gemini" else ""
+                notes.append(f"analysis failed for {c['match']}" + (f" ({why})" if why else ""))
                 continue
             ok, why = decide(a, c)
             a["decision"] = "BET" if ok else "NO BET"

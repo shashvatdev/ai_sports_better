@@ -17,7 +17,7 @@ Every morning it:
    - key players' form
    - match context
 5. Places a bet only when all of these hold:
-   - the AI rates the pick at **≥ 70%** to win
+   - the AI rates the pick at **≥ 60%** to win
    - confidence is Medium or High
    - the AI is no more than 15 points more optimistic than the market
    - the odds still pay off long-term at that win chance
@@ -63,7 +63,7 @@ Set these in **Settings → Secrets and variables → Actions → Variables**:
 
 **Cost:** with Gemini on the free tier, nothing. Free-tier limits are set by Google and can change; 6 searches a day is far below the published free allowance. Note that on the free tier Google may use API inputs to improve its models (the bet data here contains no personal information). With `PICKER=claude`, expect roughly $0.20–0.40 per match researched on Opus.
 
-All other rules live in `sim/config.py`: the 70% threshold, stake %, max ₹50 per bet and max 5 bets per day.
+All other rules live in `sim/config.py`: the 60% threshold, stake %, max ₹50 per bet and max 5 bets per day.
 
 Odds API credits: about 6 per day for odds plus 2 per sport for results, roughly 400 a month. The free limit is 500.
 

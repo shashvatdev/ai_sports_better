@@ -344,7 +344,7 @@ dialog::backdrop{background:rgba(248,247,244,.55);backdrop-filter:blur(8px);-web
     <div class="how">
       <div><b>One shared bankroll</b><p>The AI started with ₹1,000 of virtual money. Everyone watches the same simulation.</p></div>
       <div><b>Researches every morning</b><p>Form, home and away, head-to-head, injuries, likely XI and bench, for football and cricket.</p></div>
-      <div><b>Bets only when confident</b><p>A pick needs a 70%+ win chance and odds that still make sense. Most matches get skipped.</p></div>
+      <div><b>Bets only when confident</b><p>A pick needs a 60%+ win chance and odds that still make sense. Most matches get skipped.</p></div>
     </div>
     <div class="fine">Virtual money only. No real bets are placed and nothing here is betting advice. No analysis can win every bet.<span id="modelInfo"></span></div>
   </footer>
@@ -427,7 +427,7 @@ function moveInd(nav){
 
 function ring(p, size=86){
   const sw = size > 60 ? 7 : 5, r = (size - sw) / 2, C = 2*Math.PI*r, v = Math.max(0,Math.min(1,p||0));
-  const col = v >= .7 ? "url(#rg)" : "#e2a23b";
+  const col = v >= .6 ? "url(#rg)" : "#e2a23b";
   return `<div class="ring" style="width:${size}px;height:${size}px" aria-label="AI win chance ${Math.round(v*100)}%">
     <svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}"><defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12895a"/><stop offset="1" stop-color="#46c08a"/></linearGradient></defs>
     <circle cx="${size/2}" cy="${size/2}" r="${r}" fill="none" stroke="#f0ede6" stroke-width="${sw}"/>

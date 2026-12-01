@@ -163,7 +163,7 @@ class AnalystTests(unittest.TestCase):
 
     def test_no_bet_when_weak_or_low_conf(self):
         from sim.analyst import decide
-        self.assertFalse(decide(self.a(0.65), self.cand())[0])
+        self.assertFalse(decide(self.a(0.55), self.cand())[0])
         self.assertFalse(decide(self.a(0.80, "Low"), self.cand())[0])
 
     def test_no_bet_when_overconfident(self):
@@ -259,3 +259,32 @@ class SettleOnlyTests(unittest.TestCase):
                     dt.now.return_value = t
                     run.main()
                 self.assertEqual(json.loads(led_path.read_text())["bets"][0]["status"], expect)
+
+
+class GeminiTwoStepTests(unittest.TestCase):
+    def test_plain_report_then_json(self):
+        from sim import gemini_analyst
+        report = {"candidates": [{"content": {"parts": [{"text": "A have won 5 straight at home. B missing defenders. Pick: A, 0.74, High."}]},
+                                  "groundingMetadata": {"groundingChunks": [{"web": {"uri": "https://example.com/a"}}]}}]}
+        calls = []
+        def fake_post(key, body):
+            calls.append(body)
+            return report if len(calls) == 1 else GEMINI_REPLY
+        with mock.patch.object(gemini_analyst, "_post", fake_post), mock.patch.object(gemini_analyst.time, "sleep", lambda s: None):
+            a = gemini_analyst.analyse(AnalystTests().cand(), "key")
+        self.assertEqual(len(calls), 2)
+        self.assertIn("tools", calls[0])
+        self.assertNotIn("tools", calls[1])
+        self.assertEqual(calls[1]["generationConfig"]["responseMimeType"], "application/json")
+        self.assertEqual(a["pick"], "A")
+        self.assertEqual(a["sources"], ["https://example.com/a"])
+
+    def test_http_error_reason_recorded(self):
+        import io, urllib.error
+        from sim import gemini_analyst
+        def boom(key, body):
+            raise urllib.error.HTTPError("u", 400, "bad", {}, io.BytesIO(b'{"error": {"message": "Search grounding is not supported"}}'))
+        with mock.patch.object(gemini_analyst, "_post", boom):
+            self.assertIsNone(gemini_analyst.analyse(AnalystTests().cand(), "key"))
+        self.assertIn("Gemini 400", gemini_analyst.LAST_ERROR)
+        self.assertIn("grounding", gemini_analyst.LAST_ERROR)
