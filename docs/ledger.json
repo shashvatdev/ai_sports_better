@@ -4,6 +4,18 @@
  "bets": [],
  "runs": [
   {
+   "time": "2026-12-01 22:50",
+   "kind": "picks",
+   "settled": 0,
+   "new_bets": 0,
+   "balance": 1000.0,
+   "matches_seen": 12,
+   "analysed": 0,
+   "credits_remaining": 484,
+   "picker": "gemini",
+   "note": "analysis fail: Liverpool vs Sunderland; analysis fail: Barcelona vs Atlético Madrid; analysis fail: Real Sociedad vs Real Madrid; analysis fail: Chelsea vs Crystal Palace; analysis fail: Manchester City vs Leeds United"
+  },
+  {
    "time": "2026-12-01 22:34",
    "kind": "picks",
    "settled": 0,
