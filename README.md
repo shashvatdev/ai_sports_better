@@ -46,7 +46,7 @@ In the repo: **Settings → Secrets and variables → Actions → New repository
 **Settings → Pages → Deploy from a branch → `main` / `/docs`** → Save. The dashboard will be at `https://<username>.github.io/<repo>/`
 
 ### 4. First run
-**Actions → Betting simulation → Run workflow** (owner only, once). After that it runs by itself: **11:00 AM IST** for new picks and results, plus **5:00 PM** and **11:30 PM IST** to settle finished matches.
+**Actions → Betting simulation → Run workflow** (owner only, once). After that it runs by itself: around **11:07 AM IST** for new picks and results, plus around **5:11 PM** and **11:43 PM IST** to settle finished matches (GitHub can run scheduled jobs a few minutes late).
 
 ---
 

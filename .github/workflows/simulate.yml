@@ -2,9 +2,10 @@ name: Betting simulation
 
 on:
   schedule:
-    - cron: "30 5 * * *"    # 11:00 AM IST: settle results + new AI picks
-    - cron: "30 11 * * *"   # 5:00 PM IST: settle results only
-    - cron: "0 18 * * *"    # 11:30 PM IST: settle results only
+    - cron: "37 5 * * *"    # ~11:07 AM IST: settle results + new AI picks
+    - cron: "41 11 * * *"   # ~5:11 PM IST: settle results only
+    - cron: "13 18 * * *"   # ~11:43 PM IST: settle results only
+    # (odd minutes on purpose: GitHub often delays or drops runs scheduled at :00)
   workflow_dispatch:         # run anytime from the Actions tab with "Run workflow"
 
 permissions:
@@ -38,7 +39,7 @@ jobs:
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           MAX_ANALYSES_PER_RUN: ${{ vars.MAX_ANALYSES_PER_RUN }}
-          RUN_MODE: ${{ (github.event_name == 'schedule' && github.event.schedule != '30 5 * * *') && 'settle' || 'full' }}
+          RUN_MODE: ${{ (github.event_name == 'schedule' && github.event.schedule != '37 5 * * *') && 'settle' || 'full' }}
         run: python -m sim.run
 
       - name: Save results

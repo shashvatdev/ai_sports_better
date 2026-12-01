@@ -366,7 +366,7 @@ const safeUrl = u => /^https?:\/\//i.test(u||"") ? u : null;
 const istToDate = s => s ? new Date(String(s).replace(" ","T")+":00+05:30") : null;
 const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const FACT = [["recent_form","📈","Recent form"],["home_away","🏟️","Home / away"],["head_to_head","⚔️","Head to head"],["injuries_suspensions","🩹","Injuries & suspensions"],["expected_lineup","📋","Expected XI"],["key_players","⭐","Key players"],["bench_rotation","🔄","Bench & rotation"],["context","🌦️","Context"]];
-const RUNS_UTC = [[5,30],[11,30],[18,0]];
+const RUNS_UTC = [[5,37],[11,41],[18,13]];
 const STALE_HOURS = 48;
 
 let L = null, U = {matches:[]}, sig = "", sportF = "all", histF = "all", showAll = false, shownBal = 0, chartDrawn = false;
