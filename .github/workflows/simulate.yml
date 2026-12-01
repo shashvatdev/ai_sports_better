@@ -1,0 +1,44 @@
+name: Betting simulation
+
+on:
+  schedule:
+    - cron: "30 5 * * *"   # roz 11:00 AM IST (05:30 UTC)
+  workflow_dispatch:         # Actions tab se "Run workflow" dabake kabhi bhi chala sakte ho
+
+permissions:
+  contents: write
+
+concurrency:
+  group: simulate
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Claude SDK (only for PICKER=claude)
+        if: vars.PICKER == 'claude'
+        run: pip install -r requirements.txt
+
+      - name: Run simulation
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PICKER: ${{ vars.PICKER }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+        run: python -m sim.run
+
+      - name: Save results
+        run: |
+          git config user.name "betting-sim-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/ledger.json docs/upcoming.json
+          git diff --cached --quiet || git commit -m "Simulation run $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
