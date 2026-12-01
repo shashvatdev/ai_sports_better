@@ -38,6 +38,7 @@ header{position:sticky;top:0;z-index:30;background:rgba(250,248,244,.78);backdro
 .live{display:inline-flex;align-items:center;gap:7px;padding:5px 11px;border-radius:999px;background:var(--s1);border:1px solid var(--line);font-size:12.5px;color:var(--muted);white-space:nowrap}
 .live i{width:7px;height:7px;border-radius:50%;background:#22c55e;animation:pulse 2s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(34,197,94,.5)}70%{box-shadow:0 0 0 7px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+.live.paused i{background:#d97706;animation:none}
 .spacer{flex:1}
 .wallet{display:flex;align-items:center;gap:8px;background:var(--text);color:#fff;border-radius:999px;padding:7px 14px 7px 12px;font-weight:650}
 .wallet b{font-size:14.5px;font-weight:700}
@@ -187,6 +188,9 @@ dialog::backdrop{background:rgba(250,248,244,.6);backdrop-filter:blur(6px)}
 .risks{margin:8px 0 0;padding-left:20px}
 .srcs a{display:block;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
+.stale{display:flex;gap:12px;align-items:flex-start;margin:22px 0 0;padding:14px 16px;border-radius:16px;background:var(--amber-bg);border:1px solid #f3d9a8;color:#5a3d06}
+.stale b{display:block;font-size:15px;color:#3d2904}
+.stale .e{font-size:22px;line-height:1}
 footer{color:var(--dim);font-size:13px;padding:28px 0 46px;border-top:1px solid var(--line);margin-top:40px}
 </style>
 </head>
@@ -215,6 +219,7 @@ footer{color:var(--dim);font-size:13px;padding:28px 0 46px;border-top:1px solid 
 </nav>
 
 <main class="wrap">
+  <div class="stale" id="stale" role="status" hidden><span class="e">⏸️</span><div><b id="staleTitle"></b><span class="small" id="staleText"></span></div></div>
   <div id="view-lobby">
     <div class="intro"><h1>An AI with ₹1,000 of play money, <em>betting on sport.</em></h1><p>It researches football and cricket every day and only bets when it’s confident. Watch every pick, its reasoning, and how the bankroll holds up.</p></div>
     <section>
@@ -540,8 +545,25 @@ function setView(v){
   if (v==="lobby" && L) renderChart(compute(L), L);
 }
 
+const STALE_HOURS = 48;
+function renderStale(l){
+  const last = (l.runs||[])[0], t = last ? istToDate(last.time) : null;
+  const hrs = t && !isNaN(t) ? (Date.now() - t) / 3600e3 : null;
+  const show = hrs === null || hrs > STALE_HOURS;
+  $("stale").hidden = !show;
+  document.querySelector(".live").classList.toggle("paused", show);
+  document.querySelector(".live .lt").textContent = show ? "Paused" : "Live simulation";
+  if (!show) return;
+  const ago = hrs === null ? null : hrs < 48 ? `${Math.round(hrs)} hours` : `${Math.floor(hrs/24)} days`;
+  $("staleTitle").textContent = ago ? `Simulation paused: last update was ${ago} ago` : "Simulation hasn't started yet";
+  $("staleText").textContent = ago
+    ? "Normally it updates three times a day. The numbers below are from the last update. Owner: check the Actions tab on GitHub (the workflow may be disabled or failing)."
+    : "The first update hasn't run yet. Owner: run the workflow once from the Actions tab on GitHub.";
+}
+
 function renderAll(){
   if (!L) return; const c = compute(L);
+  renderStale(L);
   renderHero(c,L); renderChart(c,L); renderPicks(c); renderFeed(c); renderUpcoming(); renderHistory(c); renderStats(c,L);
   $("nextRun").textContent = nextRunText();
 }
