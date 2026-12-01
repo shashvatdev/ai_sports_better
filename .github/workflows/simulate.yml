@@ -21,6 +21,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # full history so the rebase-before-push below always works
 
       - uses: actions/setup-python@v5
         with:
@@ -47,5 +49,13 @@ jobs:
           git config user.name "betting-sim-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/ledger.json docs/upcoming.json
-          git diff --cached --quiet || git commit -m "Simulation run $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Simulation run $(date -u +%Y-%m-%dT%H:%MZ)"
+          # Someone may have pushed while we ran (e.g. a code update): rebase onto it and retry.
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase origin main && git push && exit 0
+            echo "Push failed (attempt $attempt), retrying..."
+            git rebase --abort 2>/dev/null || true
+            sleep $((attempt * 5))
+          done
+          echo "Could not push results after 5 attempts"; exit 1
