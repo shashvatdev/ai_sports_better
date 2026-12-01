@@ -5,7 +5,7 @@ A virtual-money sports betting simulator run by AI. No real money is involved. O
 1. Settles yesterday's bets from real results (win = +, loss = −)
 2. Fetches odds for football and cricket matches in the next 24 hours
 3. Shortlists only matches with a clear favourite
-4. **Has Claude research each shortlisted match on the web:**
+4. **Has an AI research each shortlisted match on the web** (Google Gemini with Google Search by default, free):
    - recent form
    - home/away record
    - head-to-head
@@ -23,7 +23,7 @@ A virtual-money sports betting simulator run by AI. No real money is involved. O
 
 > No AI can win every bet. This system is deliberately selective to keep the win rate high. Favourites pay low odds, though, so a high win rate does not automatically mean profit. The dashboard shows win rate and ROI separately.
 
-**Hosting:** the simulation runs on **GitHub Actions** and the dashboard on **GitHub Pages**, both free. The only cost is the Claude API (see below).
+**Hosting:** the simulation runs on **GitHub Actions** and the dashboard on **GitHub Pages**. With the default Gemini model, everything is free.
 
 ---
 
@@ -31,12 +31,14 @@ A virtual-money sports betting simulator run by AI. No real money is involved. O
 
 ### 1. Get API keys
 - **The Odds API (free):** sign up at https://the-odds-api.com (500 credits/month)
-- **Claude API (paid):** create a key at https://console.anthropic.com and add some credit
+- **Gemini API (free):** create a key at https://aistudio.google.com/apikey
+- *(Optional, paid)* **Claude API** for deeper analysis: https://console.anthropic.com
 
 ### 2. Add them as GitHub secrets
 In the repo: **Settings → Secrets and variables → Actions → New repository secret**
 - `ODDS_API_KEY`
-- `ANTHROPIC_API_KEY`
+- `GEMINI_API_KEY`
+- *(optional)* `ANTHROPIC_API_KEY`
 
 ### 3. Turn on the dashboard
 **Settings → Pages → Deploy from a branch → `main` / `/docs`** → Save. The dashboard will be at `https://<username>.github.io/<repo>/`
@@ -52,11 +54,12 @@ Set these in **Settings → Secrets and variables → Actions → Variables**:
 
 | Variable | Default | What it does |
 |---|---|---|
-| `CLAUDE_MODEL` | `claude-opus-5-5` | Best analysis. Cheaper options: `claude-sonnet-5-5` (about half the cost) or `claude-haiku-5-5` (much cheaper, weaker analysis) |
-| `MAX_ANALYSES_PER_RUN` | `6` | Matches researched per day. This is the main cost driver |
-| `PICKER` | `analyst` | Set to `value` for the free odds-only model (no AI) |
+| `PICKER` | `gemini` | `gemini` = free (Gemini + Google Search). `claude` = deeper analysis, paid. `value` = odds-only, no AI |
+| `GEMINI_MODEL` | `gemini-2.5-flash` | Gemini model to use (must support Google Search on your plan) |
+| `CLAUDE_MODEL` | `claude-opus-5-5` | Used only when `PICKER=claude`. Cheaper: `claude-sonnet-5-5` or `claude-haiku-5-5` |
+| `MAX_ANALYSES_PER_RUN` | `6` | Matches researched per day |
 
-**Rough estimate (Opus):** about $0.20–0.40 per match researched (web search plus tokens), so roughly $1–2 per day at 6 matches. Check your actual spend in the Anthropic Console for the first few days.
+**Cost:** with Gemini on the free tier, nothing. Free-tier limits are set by Google and can change; 6 searches a day is far below the published free allowance. Note that on the free tier Google may use API inputs to improve its models (the bet data here contains no personal information). With `PICKER=claude`, expect roughly $0.20–0.40 per match researched on Opus.
 
 All other rules live in `sim/config.py`: the 70% threshold, stake %, max ₹50 per bet and max 5 bets per day.
 
@@ -64,7 +67,7 @@ Odds API credits: about 6 per day for odds plus 2 per sport for results, roughly
 
 ## Run locally
 ```bash
-ODDS_API_KEY=xxx ANTHROPIC_API_KEY=yyy python3 -m sim.run   # one run
+ODDS_API_KEY=xxx GEMINI_API_KEY=yyy python3 -m sim.run      # one run
 python3 -m unittest discover tests                          # tests (no keys needed)
 ```
 To view the dashboard locally, double-click `start-dashboard.command`.

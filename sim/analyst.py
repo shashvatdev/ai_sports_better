@@ -56,7 +56,7 @@ lineup and injury reports, recent results tables):
 - form of key players
 - context: motivation, table position, fixture congestion, travel, weather
 
-Then call submit_analysis once. Facts in the factors must come from your research; if you could
+Then give your final analysis. Facts in the factors must come from your research; if you could
 not find something, say "not found" for that factor instead of guessing. Write factor text and
 the summary in plain English, short and specific, with numbers where possible.
 win_probability is your own estimate for the pick, not the bookmaker's."""
@@ -83,7 +83,7 @@ def analyse(candidate):
             resp = client.beta.messages.create(
                 model=config.CLAUDE_MODEL,
                 max_tokens=16000,
-                system=SYSTEM,
+                system=SYSTEM + "\nSubmit the analysis by calling submit_analysis exactly once.",
                 messages=messages,
                 tools=tools,
                 output_config={"effort": "high"},

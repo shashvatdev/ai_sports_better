@@ -36,12 +36,17 @@ MIN_EDGE = 0.03         # bet only if expected value >= +3%
 MAX_ODDS = 5.0          # skip long shots
 MIN_PROB = 0.20
 
-# Picker:
-#   "analyst" (default) - Claude researches each shortlisted match on the web and only
-#                         bets when it rates the pick a strong favourite. Needs ANTHROPIC_API_KEY (paid).
-#   "value"             - free odds-only model (no research).
-PICKER = os.getenv("PICKER", "").strip().lower() or "analyst"
+# Picker (which AI researches the matches):
+#   "gemini" (default) - Google Gemini + Google Search, free tier. Needs GEMINI_API_KEY.
+#   "claude"           - Claude + web search, deeper but paid. Needs ANTHROPIC_API_KEY.
+#   "value"            - free odds-only model, no research.
+# Both AI pickers only bet when they rate the pick a strong favourite (rules below).
+PICKER = os.getenv("PICKER", "").strip().lower() or "gemini"
+if PICKER == "analyst":   # old name for the Claude picker
+    PICKER = "claude"
 CLAUDE_MODEL = os.getenv("CLAUDE_MODEL", "").strip() or "claude-opus-5-5"
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "").strip() or "gemini-2.5-flash"
+GEMINI_PAUSE_SECONDS = 8   # gap between Gemini calls to stay under free-tier rate limits
 
 # Analyst settings
 MAX_ANALYSES_PER_RUN = int(os.getenv("MAX_ANALYSES_PER_RUN", "") or 6)   # matches researched per day (cost driver)

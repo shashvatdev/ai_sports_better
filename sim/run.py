@@ -5,6 +5,7 @@ Writes docs/ledger.json (all bets) and docs/upcoming.json (matches seen this run
 """
 import json
 import os
+import time
 import urllib.error
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -84,8 +85,9 @@ def main():
             events[ev["id"]] = ev
 
     mode = config.PICKER
-    if mode == "analyst" and not os.getenv("ANTHROPIC_API_KEY", "").strip():
-        notes.append("ANTHROPIC_API_KEY missing, used the value model instead")
+    key_env = {"gemini": "GEMINI_API_KEY", "claude": "ANTHROPIC_API_KEY"}.get(mode)
+    if key_env and not os.getenv(key_env, "").strip():
+        notes.append(f"{key_env} missing, used the value model instead")
         mode = "value"
 
     picks = []
@@ -111,13 +113,21 @@ def main():
                         picks.append(p)
         upcoming.append(entry)
 
-    if mode == "analyst" and slots and bal >= config.BUST_BELOW:
-        from .analyst import analyse, decide
+    if mode in ("gemini", "claude") and slots and bal >= config.BUST_BELOW:
+        from .analyst import decide
+        if mode == "gemini":
+            from . import gemini_analyst
+            gkey = os.getenv("GEMINI_API_KEY", "").strip()
+            analyse = lambda c: gemini_analyst.analyse(c, gkey)  # noqa: E731
+        else:
+            from .analyst import analyse
         shortlist = [c for c in candidates if max(c["probs"].values()) >= config.SHORTLIST_MIN_FAV_PROB]
         shortlist.sort(key=lambda c: max(c["probs"].values()), reverse=True)
-        for c in shortlist[: config.MAX_ANALYSES_PER_RUN]:
+        for i, c in enumerate(shortlist[: config.MAX_ANALYSES_PER_RUN]):
             if len(picks) >= slots:
                 break
+            if mode == "gemini" and i:
+                time.sleep(config.GEMINI_PAUSE_SECONDS)
             print(f"Analysing {c['match']} ...")
             a = analyse(c)
             if not a:
@@ -132,7 +142,7 @@ def main():
                 picks.append({"match_id": c["match_id"], "pick": a["pick"], "odds": round(price, 2),
                               "prob": a["win_probability"], "edge": round(a["win_probability"] * price - 1, 4),
                               "market_prob": round(c["probs"][a["pick"]], 4), "confidence": a["confidence"],
-                              "reason": a["summary"], "model": "analyst", "analysis": a})
+                              "reason": a["summary"], "model": mode, "analysis": a})
         picks.sort(key=lambda p: p["prob"], reverse=True)
     else:
         picks.sort(key=lambda p: p.get("edge") or 0, reverse=True)

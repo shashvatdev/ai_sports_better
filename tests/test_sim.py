@@ -184,7 +184,7 @@ class AnalystTests(unittest.TestCase):
             led_path, up_path = Path(d) / "ledger.json", Path(d) / "upcoming.json"
             with mock.patch.object(run, "LEDGER", led_path), mock.patch.object(run, "UPCOMING", up_path), \
                  mock.patch.object(run, "OddsAPI", lambda k: FakeAPI(evs)), \
-                 mock.patch.object(run.config, "PICKER", "analyst"), \
+                 mock.patch.object(run.config, "PICKER", "claude"), \
                  mock.patch.dict("os.environ", {"ANTHROPIC_API_KEY": "x"}), \
                  mock.patch("sim.analyst.analyse", lambda c: dict(fake)), \
                  mock.patch.object(run, "datetime", wraps=datetime) as dt:
@@ -195,3 +195,47 @@ class AnalystTests(unittest.TestCase):
             self.assertEqual(led["bets"][0]["analysis"]["decision"], "BET")
             up = json.loads(up_path.read_text())
             self.assertEqual(up["matches"][0]["analysis"]["pick"], "A")
+
+
+GEMINI_REPLY = {"candidates": [{
+    "content": {"parts": [{"text": "```json\n" + json.dumps({
+        "pick": "A", "win_probability": 0.77, "confidence": "High", "summary": "A are in great form.",
+        "factors": {"recent_form": "WWWWD", "home_away": "unbeaten at home", "head_to_head": "5-1",
+        "injuries_suspensions": "B missing 2 defenders", "expected_lineup": "full strength",
+        "key_players": "striker 6 goals in 5", "bench_rotation": "deep bench", "context": "title race"},
+        "risks": ["early red card"]}) + "\n```"}]},
+    "groundingMetadata": {"groundingChunks": [{"web": {"uri": "https://example.com/news", "title": "x"}}]}}]}
+
+
+class GeminiTests(unittest.TestCase):
+    def test_parse_reply(self):
+        from sim import gemini_analyst
+        c = AnalystTests().cand()
+        with mock.patch.object(gemini_analyst, "_post", lambda k, b: GEMINI_REPLY):
+            a = gemini_analyst.analyse(c, "key")
+        self.assertEqual(a["pick"], "A")
+        self.assertEqual(a["sources"], ["https://example.com/news"])
+        self.assertEqual(a["factors"]["recent_form"], "WWWWD")
+
+    def test_bad_reply(self):
+        from sim import gemini_analyst
+        with mock.patch.object(gemini_analyst, "_post", lambda k, b: {"candidates": [{"content": {"parts": [{"text": "no json"}]}}]}):
+            self.assertIsNone(gemini_analyst.analyse(AnalystTests().cand(), "key"))
+
+    def test_gemini_run_places_bet(self):
+        from sim import gemini_analyst
+        evs = [event("m1", "A", "B", NOW + timedelta(hours=6),
+                     {f"b{i}": {"A": 1.45, "Draw": 4.6, "B": 7.0} for i in range(5)})]
+        with tempfile.TemporaryDirectory() as d:
+            led_path, up_path = Path(d) / "ledger.json", Path(d) / "upcoming.json"
+            with mock.patch.object(run, "LEDGER", led_path), mock.patch.object(run, "UPCOMING", up_path), \
+                 mock.patch.object(run, "OddsAPI", lambda k: FakeAPI(evs)), \
+                 mock.patch.object(run.config, "PICKER", "gemini"), \
+                 mock.patch.dict("os.environ", {"GEMINI_API_KEY": "x"}), \
+                 mock.patch.object(gemini_analyst, "_post", lambda k, b: GEMINI_REPLY), \
+                 mock.patch.object(run, "datetime", wraps=datetime) as dt:
+                dt.now.return_value = NOW
+                run.main()
+            led = json.loads(led_path.read_text())
+            self.assertEqual(len(led["bets"]), 1)
+            self.assertEqual(led["bets"][0]["model"], "gemini")

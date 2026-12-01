@@ -23,16 +23,18 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install Claude SDK (AI analyst mode)
-        if: vars.PICKER != 'value'
+      - name: Install Claude SDK (only for PICKER=claude)
+        if: vars.PICKER == 'claude'
         run: pip install -r requirements.txt
 
       - name: Run simulation
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           PICKER: ${{ vars.PICKER }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           MAX_ANALYSES_PER_RUN: ${{ vars.MAX_ANALYSES_PER_RUN }}
         run: python -m sim.run
 
