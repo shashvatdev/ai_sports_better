@@ -83,8 +83,14 @@ def main():
             ev.setdefault("sport_title", active[key].get("title", key))
             events[ev["id"]] = ev
 
+    mode = config.PICKER
+    if mode == "analyst" and not os.getenv("ANTHROPIC_API_KEY", "").strip():
+        notes.append("ANTHROPIC_API_KEY nahi mili, isliye value model use hua")
+        mode = "value"
+
     picks = []
     candidates = []
+    analyses = {}
     for ev in events.values():
         c = consensus(ev)
         entry = {"id": ev["id"], "sport": "Cricket" if ev["sport_key"].startswith("cricket") else "Football",
@@ -97,7 +103,7 @@ def main():
             if ev["id"] not in already:
                 candidates.append({"match_id": ev["id"], "match": entry["match"], "league": entry["league"],
                                    "start": entry["start"], "probs": probs, "offered": offered})
-                if config.PICKER != "claude":
+                if mode == "value":
                     p = value_pick(ev)
                     if p:
                         p["match_id"] = ev["id"]
@@ -105,13 +111,31 @@ def main():
                         picks.append(p)
         upcoming.append(entry)
 
-    if config.PICKER == "claude" and slots and bal >= config.BUST_BELOW:
-        from .claude_picker import claude_picks
-        picks = claude_picks(candidates, slots)
-        for p in picks:
-            p["model"] = "claude"
-
-    picks.sort(key=lambda p: p.get("edge") or 0, reverse=True)
+    if mode == "analyst" and slots and bal >= config.BUST_BELOW:
+        from .analyst import analyse, decide
+        shortlist = [c for c in candidates if max(c["probs"].values()) >= config.SHORTLIST_MIN_FAV_PROB]
+        shortlist.sort(key=lambda c: max(c["probs"].values()), reverse=True)
+        for c in shortlist[: config.MAX_ANALYSES_PER_RUN]:
+            if len(picks) >= slots:
+                break
+            print(f"Analysing {c['match']} ...")
+            a = analyse(c)
+            if not a:
+                notes.append(f"analysis fail: {c['match']}")
+                continue
+            ok, why = decide(a, c)
+            a["decision"] = "BET" if ok else "NO BET"
+            a["no_bet_reason"] = why
+            analyses[c["match_id"]] = a
+            if ok:
+                price = c["offered"][a["pick"]]["price"]
+                picks.append({"match_id": c["match_id"], "pick": a["pick"], "odds": round(price, 2),
+                              "prob": a["win_probability"], "edge": round(a["win_probability"] * price - 1, 4),
+                              "market_prob": round(c["probs"][a["pick"]], 4), "confidence": a["confidence"],
+                              "reason": a["summary"], "model": "analyst", "analysis": a})
+        picks.sort(key=lambda p: p["prob"], reverse=True)
+    else:
+        picks.sort(key=lambda p: p.get("edge") or 0, reverse=True)
     placed = 0
     for p in picks:
         if placed >= slots:
@@ -126,16 +150,17 @@ def main():
     bet_by_match = {b["match_id"]: b["id"] for b in ledger["bets"]}
     for u in upcoming:
         u["bet"] = bet_by_match.get(u["id"])
+        u["analysis"] = analyses.get(u["id"])
     upcoming.sort(key=lambda u: u["start"])
 
     bal, locked, _ = balances(ledger)
     ledger.setdefault("runs", []).insert(0, {
         "time": ist(now), "settled": settled, "new_bets": placed, "balance": bal,
-        "matches_seen": len(upcoming), "credits_remaining": api.remaining, "picker": config.PICKER,
+        "matches_seen": len(upcoming), "analysed": len(analyses), "credits_remaining": api.remaining, "picker": mode,
         "note": "; ".join(notes)})
     ledger["runs"] = ledger["runs"][:300]
     write_json(LEDGER, ledger)
-    write_json(UPCOMING, {"generated": ist(now), "picker": config.PICKER,
+    write_json(UPCOMING, {"generated": ist(now), "picker": mode,
                           "credits_remaining": api.remaining, "matches": upcoming})
     print(f"Settled {settled}, placed {placed}, balance ₹{bal:.2f} (locked ₹{locked:.2f}), "
           f"matches {len(upcoming)}, credits left {api.remaining}. {'; '.join(notes)}")

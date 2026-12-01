@@ -15,7 +15,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
 
@@ -23,8 +23,8 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install Claude SDK (only for PICKER=claude)
-        if: vars.PICKER == 'claude'
+      - name: Install Claude SDK (AI analyst mode)
+        if: vars.PICKER != 'value'
         run: pip install -r requirements.txt
 
       - name: Run simulation
@@ -33,6 +33,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           PICKER: ${{ vars.PICKER }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+          MAX_ANALYSES_PER_RUN: ${{ vars.MAX_ANALYSES_PER_RUN }}
         run: python -m sim.run
 
       - name: Save results

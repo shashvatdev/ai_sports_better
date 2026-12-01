@@ -36,6 +36,16 @@ MIN_EDGE = 0.03         # bet only if expected value >= +3%
 MAX_ODDS = 5.0          # skip long shots
 MIN_PROB = 0.20
 
-# Picker: "value" (free, odds-based) or "claude" (needs ANTHROPIC_API_KEY, paid)
-PICKER = os.getenv("PICKER", "value").strip().lower() or "value"
+# Picker:
+#   "analyst" (default) - Claude researches each shortlisted match on the web and only
+#                         bets when it rates the pick a strong favourite. Needs ANTHROPIC_API_KEY (paid).
+#   "value"             - free odds-only model (no research).
+PICKER = os.getenv("PICKER", "").strip().lower() or "analyst"
 CLAUDE_MODEL = os.getenv("CLAUDE_MODEL", "").strip() or "claude-opus-5-5"
+
+# Analyst settings
+MAX_ANALYSES_PER_RUN = int(os.getenv("MAX_ANALYSES_PER_RUN", "") or 6)   # matches researched per day (cost driver)
+MAX_SEARCHES_PER_MATCH = 8
+SHORTLIST_MIN_FAV_PROB = 0.55   # only research matches with a clear favourite
+MIN_WIN_PROB = 0.70             # bet only if AI rates the pick >= 70% to win
+MAX_OVER_MARKET = 0.15          # skip if AI is >15 points more optimistic than the market

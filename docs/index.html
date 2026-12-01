@@ -1,284 +1,437 @@
 <!doctype html>
-<html lang="hi">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Betting Simulation Dashboard</title>
+<title>AI Sports Better: virtual sportsbook simulation</title>
 <style>
   :root {
-    color-scheme: light;
-    --bg: #f6f6f4; --surface-1: #ffffff; --border: #e3e3df;
-    --text-primary: #191919; --text-secondary: #666666; --grid: #ececea;
-    --series-1: #257de0; --good: #008a17; --bad: #d03b3c; --neutral: #8a8a8a;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      color-scheme: dark;
-      --bg: #111111; --surface-1: #191919; --border: #2c2c2c;
-      --text-primary: #efefef; --text-secondary: #9c9c9c; --grid: #262626;
-      --series-1: #338ced; --good: #0aac23; --bad: #eb6263; --neutral: #8a8a8a;
-    }
+    --bg: #0e1a24; --panel: #172734; --panel-2: #1f3443; --panel-3: #27404f; --line: #2c4556;
+    --text: #e8eef3; --muted: #94a8b8; --dim: #6f8798;
+    --accent: #22c55e; --accent-ink: #052e14; --blue: #3b82f6; --bad: #f05252; --warn: #f5a524;
+    --series-1: #4c9ff0; --grid: #22384a;
+    --r: 10px;
   }
   * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--text-primary);
-    font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 1180px; margin: 0 auto; padding: 24px 20px 48px; }
-  header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; }
-  h1 { font-size: 22px; margin: 0; }
-  h2 { font-size: 15px; margin: 0 0 12px; }
-  .muted { color: var(--text-secondary); font-size: 12.5px; }
-  .card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 16px; margin-top: 16px; }
-  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-top: 16px; }
-  .tile { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
-  .tile .label { color: var(--text-secondary); font-size: 12px; }
-  .tile .value { font-size: 24px; font-weight: 600; margin-top: 2px; font-variant-numeric: tabular-nums; }
-  .tile .sub { color: var(--text-secondary); font-size: 12px; font-variant-numeric: tabular-nums; }
-  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-  @media (max-width: 900px) { .grid2 { grid-template-columns: 1fr; } }
-  .grid2 > .card { margin-top: 16px; }
-  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
-  th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--border); vertical-align: top; }
-  th { color: var(--text-secondary); font-weight: 500; font-size: 12px; white-space: nowrap; }
-  td.num, th.num { text-align: right; }
-  .scroll { overflow-x: auto; max-height: 460px; overflow-y: auto; }
-  .badge { display: inline-flex; align-items: center; gap: 5px; font-size: 12.5px; white-space: nowrap; }
-  .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
-  .pos { color: var(--good); } .neg { color: var(--bad); }
-  .empty { color: var(--text-secondary); padding: 18px 8px; text-align: center; }
-  .filters { display: flex; gap: 6px; margin-bottom: 10px; flex-wrap: wrap; }
-  .filters button { background: transparent; color: var(--text-primary); border: 1px solid var(--border);
-    border-radius: 999px; padding: 4px 12px; font: inherit; font-size: 12.5px; cursor: pointer; }
-  .filters button[aria-pressed="true"] { background: var(--text-primary); color: var(--surface-1); border-color: var(--text-primary); }
+  html, body { margin: 0; background: var(--bg); color: var(--text);
+    font: 14px/1.45 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--blue); }
+  button { font: inherit; color: inherit; }
+  .num { font-variant-numeric: tabular-nums; }
+
+  /* Layout */
+  .top { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 16px;
+    height: 60px; padding: 0 20px; background: var(--panel); border-bottom: 1px solid var(--line); }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: .2px; font-size: 17px; }
+  .brand .logo { width: 30px; height: 30px; border-radius: 8px; background: var(--accent); color: var(--accent-ink);
+    display: grid; place-items: center; font-weight: 900; font-size: 14px; }
+  .top .spacer { flex: 1; }
+  .wallet { display: flex; align-items: center; gap: 0; background: var(--bg); border: 1px solid var(--line);
+    border-radius: 8px; overflow: hidden; }
+  .wallet .amt { padding: 8px 14px; font-weight: 700; }
+  .wallet .tag { padding: 8px 12px; background: var(--blue); color: #fff; font-weight: 600; font-size: 12.5px; }
+  .lastrun { color: var(--muted); font-size: 12.5px; }
+
+  .shell { display: grid; grid-template-columns: 220px minmax(0, 1fr) 340px; min-height: calc(100vh - 60px); }
+  @media (max-width: 1200px) { .shell { grid-template-columns: 200px minmax(0, 1fr); } .slip { grid-column: 2; } }
+  @media (max-width: 780px) { .shell { grid-template-columns: 1fr; } .side { display: none; } .slip { grid-column: 1; } }
+
+  .side { background: var(--panel); border-right: 1px solid var(--line); padding: 16px 12px; position: sticky; top: 60px;
+    height: calc(100vh - 60px); overflow-y: auto; }
+  .side h4 { color: var(--dim); font-size: 11px; letter-spacing: .8px; text-transform: uppercase; margin: 16px 8px 8px; }
+  .nav a, .nav button { display: flex; align-items: center; gap: 10px; width: 100%; padding: 9px 10px; border-radius: 8px;
+    color: var(--text); text-decoration: none; background: none; border: 0; cursor: pointer; text-align: left; }
+  .nav a:hover, .nav button:hover { background: var(--panel-2); }
+  .nav button[aria-pressed="true"] { background: var(--panel-3); }
+  .nav .ico { width: 20px; text-align: center; }
+  .nav .count { margin-left: auto; color: var(--muted); font-size: 12px; }
+
+  main { padding: 20px; min-width: 0; }
+  .slip { background: var(--panel); border-left: 1px solid var(--line); padding: 16px; }
+  @media (min-width: 1201px) { .slip { position: sticky; top: 60px; height: calc(100vh - 60px); overflow-y: auto; } }
+
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 16px; margin-bottom: 16px; }
+  .card h2, .slip h2 { font-size: 15px; margin: 0 0 12px; display: flex; align-items: center; gap: 8px; }
+  .muted { color: var(--muted); }
+  .small { font-size: 12.5px; }
+  .notice { background: var(--panel-2); border: 1px solid var(--line); border-radius: var(--r); padding: 10px 14px;
+    color: var(--muted); font-size: 12.5px; margin-bottom: 16px; }
+
+  /* Stats */
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 16px; }
+  .stat { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 14px; }
+  .stat .label { color: var(--muted); font-size: 12px; }
+  .stat .value { font-size: 22px; font-weight: 800; margin-top: 4px; }
+  .stat .sub { color: var(--dim); font-size: 12px; margin-top: 2px; }
+  .pos { color: var(--accent); } .neg { color: var(--bad); }
+
+  /* Chart */
   #chart { position: relative; }
-  #chart svg { display: block; width: 100%; height: 280px; }
-  .tip { position: absolute; pointer-events: none; background: var(--surface-1); border: 1px solid var(--border);
-    border-radius: 8px; padding: 8px 10px; font-size: 12.5px; box-shadow: 0 4px 14px rgba(0,0,0,.12);
-    display: none; min-width: 170px; z-index: 2; }
-  .err { color: var(--bad); font-size: 12.5px; margin-top: 6px; }
-  .reason { color: var(--text-secondary); font-size: 12px; max-width: 280px; }
+  #chart svg { display: block; width: 100%; height: 260px; }
+  .tip { position: absolute; pointer-events: none; background: var(--panel-3); border: 1px solid var(--line);
+    border-radius: 8px; padding: 8px 10px; font-size: 12.5px; box-shadow: 0 8px 24px rgba(0,0,0,.35);
+    display: none; min-width: 180px; z-index: 5; }
+
+  /* Matches */
+  .tabs { display: flex; gap: 6px; margin-bottom: 12px; flex-wrap: wrap; }
+  .tabs button { background: var(--panel-2); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px;
+    cursor: pointer; font-size: 13px; }
+  .tabs button[aria-pressed="true"] { background: var(--text); color: var(--bg); border-color: var(--text); }
+  .league { color: var(--muted); font-size: 12px; font-weight: 600; margin: 14px 0 6px; text-transform: uppercase; letter-spacing: .5px; }
+  .match { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: center;
+    background: var(--panel-2); border-radius: 8px; padding: 12px; margin-bottom: 8px; }
+  @media (max-width: 900px) { .match { grid-template-columns: 1fr; } }
+  .teams { min-width: 0; }
+  .teams .t { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .teams .when { color: var(--muted); font-size: 12px; margin-top: 4px; display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+  .odds { display: flex; gap: 6px; }
+  .odd { min-width: 92px; background: var(--panel-3); border: 1px solid transparent; border-radius: 6px; padding: 7px 10px;
+    display: flex; flex-direction: column; gap: 1px; }
+  .odd .on { color: var(--muted); font-size: 11.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 120px; }
+  .odd .op { font-weight: 800; }
+  .odd .mp { color: var(--dim); font-size: 11px; }
+  .odd.ai { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+  .pill { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; }
+  .pill.ai { background: var(--accent); color: var(--accent-ink); }
+  .pill.nb { background: var(--panel-3); color: var(--muted); }
+  .pill.live { background: var(--blue); color: #fff; }
+  .linkbtn { background: none; border: 0; color: var(--blue); cursor: pointer; padding: 0; font-size: 12px; }
+
+  /* Bet slip */
+  .slipcard { background: var(--panel-2); border-radius: 8px; padding: 12px; margin-bottom: 10px; }
+  .slipcard .row { display: flex; justify-content: space-between; gap: 8px; }
+  .slipcard .pick { font-weight: 700; }
+  .slipcard .meta { color: var(--muted); font-size: 12px; margin-top: 2px; }
+  .slipcard .foot { display: flex; justify-content: space-between; margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--line); font-size: 12.5px; }
+  .bar { height: 6px; background: var(--panel-3); border-radius: 999px; overflow: hidden; margin-top: 8px; }
+  .bar > span { display: block; height: 100%; background: var(--accent); border-radius: 999px; }
+  .res { display: inline-flex; align-items: center; gap: 5px; font-weight: 700; font-size: 12.5px; }
+
+  /* Tables */
+  .scroll { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; padding: 9px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; font-size: 12px; white-space: nowrap; }
+  td.r, th.r { text-align: right; }
+  .empty { color: var(--muted); padding: 18px 8px; text-align: center; }
+
+  /* Modal */
+  dialog { background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 14px; padding: 0;
+    width: min(760px, 94vw); max-height: 88vh; }
+  dialog::backdrop { background: rgba(4, 10, 16, .7); }
+  .mhead { display: flex; justify-content: space-between; align-items: start; gap: 12px; padding: 18px 20px; border-bottom: 1px solid var(--line);
+    position: sticky; top: 0; background: var(--panel); }
+  .mbody { padding: 16px 20px 20px; overflow-y: auto; }
+  .xbtn { background: var(--panel-2); border: 0; border-radius: 8px; width: 32px; height: 32px; cursor: pointer; font-size: 18px; }
+  .verdict { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; margin-bottom: 14px; }
+  .verdict .stat { background: var(--panel-2); }
+  .factors { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  @media (max-width: 640px) { .factors { grid-template-columns: 1fr; } }
+  .factor { background: var(--panel-2); border-radius: 8px; padding: 10px 12px; }
+  .factor .fh { color: var(--muted); font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; margin-bottom: 4px; }
+  ul.risks { margin: 6px 0 0; padding-left: 18px; }
+  .sources a { display: block; font-size: 12.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 </style>
 </head>
 <body>
-<main>
-  <header>
-    <h1>Betting Simulation: ₹1000 virtual wallet</h1>
-    <span class="muted" id="updated">Loading…</span>
-  </header>
-  <p class="muted" style="margin:4px 0 0">Ye sirf simulation hai, koi asli paisa nahi lagta. Roz automatically chalta hai. <span id="runInfo"></span></p>
+<header class="top">
+  <div class="brand"><div class="logo">AI</div>AI Sports Better</div>
+  <span class="lastrun" id="lastrun"></span>
+  <div class="spacer"></div>
+  <div class="wallet"><span class="amt num" id="walletAmt">₹—</span><span class="tag">Virtual</span></div>
+</header>
 
-  <section class="tiles" id="tiles"></section>
+<div class="shell">
+  <aside class="side">
+    <h4>Menu</h4>
+    <nav class="nav">
+      <a href="#overview"><span class="ico">◎</span>Overview</a>
+      <a href="#matches"><span class="ico">⚑</span>Upcoming <span class="count" id="cntUp"></span></a>
+      <a href="#mybets"><span class="ico">≡</span>My bets <span class="count" id="cntBets"></span></a>
+      <a href="#stats"><span class="ico">▤</span>Stats</a>
+      <a href="#runs"><span class="ico">↻</span>Run log</a>
+    </nav>
+    <h4>Sports</h4>
+    <nav class="nav" id="sportNav">
+      <button data-f="all" aria-pressed="true"><span class="ico">★</span>All sports</button>
+      <button data-f="Football" aria-pressed="false"><span class="ico">⚽</span>Football</button>
+      <button data-f="Cricket" aria-pressed="false"><span class="ico">🏏</span>Cricket</button>
+    </nav>
+  </aside>
 
-  <section class="card">
-    <h2>Overall growth: wallet balance (₹)</h2>
-    <div id="chart"></div>
-    <div class="muted" id="chartNote"></div>
-  </section>
+  <main>
+    <div class="notice">Ye virtual-money simulation hai, koi asli bet nahi lagti. AI sirf strong favourites pe bet lagata hai (≥70% jeet ka chance), lekin koi bhi analysis har match nahi jeet sakta.</div>
 
-  <div class="grid2">
-    <section class="card">
-      <h2>Agle 24 ghante ke matches <span class="muted" id="todayDate"></span></h2>
-      <div class="filters" id="sportFilter">
-        <button data-f="all" aria-pressed="true">Sab</button>
-        <button data-f="Cricket" aria-pressed="false">Cricket</button>
-        <button data-f="Football" aria-pressed="false">Football</button>
+    <section id="overview">
+      <div class="stats" id="stats"></div>
+      <div class="card">
+        <h2>Wallet growth</h2>
+        <div id="chart"></div>
+        <div class="muted small" id="chartNote"></div>
       </div>
-      <div class="scroll"><table id="todayTbl"></table></div>
-      <div class="err" id="todayErr"></div>
-      <div class="muted" style="margin-top:8px">Source: The Odds API. "Market chance" = bookmakers ka consensus (margin hata ke). Har run pe update hota hai.</div>
     </section>
 
-    <section class="card">
-      <h2>Pending bets</h2>
-      <div class="scroll"><table id="pendingTbl"></table></div>
+    <section class="card" id="matches">
+      <h2>Upcoming matches <span class="muted small" id="genTime"></span></h2>
+      <div class="tabs" id="matchTabs">
+        <button data-v="all" aria-pressed="true">All</button>
+        <button data-v="analysed" aria-pressed="false">AI analysed</button>
+        <button data-v="bets" aria-pressed="false">AI bets</button>
+      </div>
+      <div id="matchList"></div>
+      <div class="muted small" style="margin-top:8px">Har option pe: decimal odds aur bookmakers ka consensus chance. Green border = AI ka pick.</div>
     </section>
-  </div>
 
-  <section class="card">
-    <h2>Past bets (sabse nayi upar)</h2>
-    <div class="scroll"><table id="settledTbl"></table></div>
-  </section>
+    <section class="card" id="mybets">
+      <h2>My bets</h2>
+      <div class="tabs" id="betTabs">
+        <button data-v="all" aria-pressed="true">All</button>
+        <button data-v="won" aria-pressed="false">Won</button>
+        <button data-v="lost" aria-pressed="false">Lost</button>
+        <button data-v="pending" aria-pressed="false">Open</button>
+      </div>
+      <div class="scroll"><table id="betsTbl"></table></div>
+    </section>
 
-  <section class="card">
-    <h2>Performance by type</h2>
-    <div class="scroll"><table id="breakdownTbl"></table></div>
-  </section>
+    <section class="card" id="stats">
+      <h2>Performance by type</h2>
+      <div class="scroll"><table id="breakdownTbl"></table></div>
+    </section>
 
-  <section class="card">
-    <h2>Run log (sabse naya upar)</h2>
-    <div class="scroll"><table id="runsTbl"></table></div>
-  </section>
-</main>
+    <section class="card" id="runs">
+      <h2>Run log</h2>
+      <div class="scroll"><table id="runsTbl"></table></div>
+    </section>
+  </main>
+
+  <aside class="slip">
+    <h2>Bet slip <span class="muted small" id="slipCount"></span></h2>
+    <div id="openBets"></div>
+    <h2 style="margin-top:18px">Recent results</h2>
+    <div id="recent"></div>
+  </aside>
+</div>
+
+<dialog id="modal"><div class="mhead"><div id="mTitle"></div><button class="xbtn" id="mClose" aria-label="Close">×</button></div><div class="mbody" id="mBody"></div></dialog>
 
 <script>
 const inr = n => "₹" + Number(n).toLocaleString("en-IN", {minimumFractionDigits: 2, maximumFractionDigits: 2});
 const signed = n => (n > 0 ? "+" : n < 0 ? "−" : "") + inr(Math.abs(n));
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const pct = (a, b) => b ? (100 * a / b).toFixed(1) + "%" : "0%";
+const pct = (a, b) => b ? (100 * a / b).toFixed(1) + "%" : "—";
+const cls = n => n > 0 ? "pos" : n < 0 ? "neg" : "";
+const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : null;
 
 const RESULT = {
-  won:  {icon: "✓", label: "Jeet", cls: "pos", color: "var(--good)"},
-  lost: {icon: "✗", label: "Haar", cls: "neg", color: "var(--bad)"},
-  void: {icon: "–", label: "Void", cls: "",    color: "var(--neutral)"},
+  won:     {icon: "✓", label: "Won",  color: "var(--accent)"},
+  lost:    {icon: "✗", label: "Lost", color: "var(--bad)"},
+  void:    {icon: "–", label: "Void", color: "var(--muted)"},
+  pending: {icon: "●", label: "Open", color: "var(--blue)"},
 };
-const badge = s => { const r = RESULT[s]; return r
-  ? `<span class="badge"><span class="dot" style="background:${r.color}"></span>${r.icon} ${r.label}</span>`
-  : esc(s); };
+const badge = s => { const r = RESULT[s] || RESULT.void;
+  return `<span class="res" style="color:${r.color}">${r.icon} ${r.label}</span>`; };
 
-let ledger = null, matches = [], sportFilter = "all";
+const FACTORS = [
+  ["recent_form", "Recent form"], ["home_away", "Home / away"], ["head_to_head", "Head to head"],
+  ["injuries_suspensions", "Injuries & suspensions"], ["expected_lineup", "Expected XI"],
+  ["key_players", "Key players' form"], ["bench_rotation", "Bench & rotation"], ["context", "Match context"],
+];
+
+let ledger = null, upcoming = {matches: []}, sport = "all", matchView = "all", betView = "all";
+const analysisById = new Map();
 
 function compute(l) {
   const bets = l.bets || [];
-  const settled = bets.filter(b => b.status !== "pending")
-    .sort((a, b) => String(a.settled).localeCompare(String(b.settled)));
+  const settled = bets.filter(b => b.status !== "pending").sort((a, b) => String(a.settled).localeCompare(String(b.settled)));
   const pending = bets.filter(b => b.status === "pending");
   let bal = l.start_balance;
-  const series = [{t: l.start_date, v: bal, label: "Start"}];
+  const series = [{t: l.start_date, v: bal}];
   for (const b of settled) { bal += Number(b.pnl || 0); series.push({t: b.settled, v: bal, bet: b}); }
-  const wins = settled.filter(b => b.status === "won").length;
-  const losses = settled.filter(b => b.status === "lost").length;
-  const voids = settled.filter(b => b.status === "void").length;
+  const wins = settled.filter(b => b.status === "won").length, losses = settled.filter(b => b.status === "lost").length;
   const staked = settled.filter(b => b.status !== "void").reduce((s, b) => s + Number(b.stake), 0);
   const locked = pending.reduce((s, b) => s + Number(b.stake), 0);
-  return {bets, settled, pending, series, balance: bal, wins, losses, voids, staked, locked,
-          pnl: bal - l.start_balance};
+  return {bets, settled, pending, series, balance: bal, wins, losses, staked, locked, pnl: bal - l.start_balance};
 }
 
-function renderTiles(c, l) {
+function renderStats(c, l) {
   const decided = c.wins + c.losses;
-  const tiles = [
-    ["Current balance", inr(c.balance), `Start ${inr(l.start_balance)}`],
-    ["Net profit / loss", `<span class="${c.pnl > 0 ? "pos" : c.pnl < 0 ? "neg" : ""}">${signed(c.pnl)}</span>`,
-      `${c.pnl >= 0 ? "+" : ""}${pct(c.pnl, l.start_balance)} total growth`],
-    ["Win rate", decided ? pct(c.wins, decided) : "—", `${c.wins} jeet · ${c.losses} haar · ${c.voids} void`],
-    ["ROI on stakes", c.staked ? pct(c.pnl, c.staked) : "—", `Total staked ${inr(c.staked)}`],
-    ["Pending bets", String(c.pending.length), `${inr(c.locked)} locked`],
+  document.getElementById("walletAmt").textContent = inr(c.balance - c.locked);
+  const items = [
+    ["Balance", inr(c.balance), `${inr(c.locked)} open bets mein`],
+    ["Profit / loss", `<span class="${cls(c.pnl)}">${signed(c.pnl)}</span>`, `${c.pnl >= 0 ? "+" : ""}${pct(c.pnl, l.start_balance)} growth`],
+    ["Win rate", pct(c.wins, decided), `${c.wins} won · ${c.losses} lost`],
+    ["ROI", c.staked ? `<span class="${cls(c.pnl)}">${pct(c.pnl, c.staked)}</span>` : "—", `${inr(c.staked)} staked`],
+    ["Total bets", String(c.bets.length), `${c.pending.length} open`],
   ];
-  document.getElementById("tiles").innerHTML = tiles.map(([a, b, s]) =>
-    `<div class="tile"><div class="label">${a}</div><div class="value">${b}</div><div class="sub">${s}</div></div>`).join("");
+  document.getElementById("stats").innerHTML = items.map(([a, b, s]) =>
+    `<div class="stat"><div class="label">${a}</div><div class="value num">${b}</div><div class="sub">${s}</div></div>`).join("");
+  document.getElementById("cntBets").textContent = c.bets.length || "";
 }
 
 function renderChart(c, l) {
-  const el = document.getElementById("chart");
-  const pts = c.series;
-  const W = Math.max(el.clientWidth, 320), H = 280, m = {l: 64, r: 16, t: 14, b: 30};
+  const el = document.getElementById("chart"), pts = c.series;
+  const W = Math.max(el.clientWidth, 320), H = 260, m = {l: 62, r: 16, t: 16, b: 28};
   const vals = pts.map(p => p.v).concat([l.start_balance]);
   let lo = Math.min(...vals), hi = Math.max(...vals);
   const pad = Math.max((hi - lo) * 0.15, 25); lo -= pad; hi += pad;
   const x = i => m.l + (pts.length === 1 ? (W - m.l - m.r) / 2 : i * (W - m.l - m.r) / (pts.length - 1));
   const y = v => m.t + (hi - v) * (H - m.t - m.b) / (hi - lo);
-  const ticks = 4, step = (hi - lo) / ticks;
   let g = "";
-  for (let i = 0; i <= ticks; i++) {
-    const v = lo + i * step;
-    g += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--grid)"/>`
-       + `<text x="${m.l - 8}" y="${y(v) + 4}" text-anchor="end" font-size="11" fill="var(--text-secondary)">₹${Math.round(v)}</text>`;
+  for (let i = 0; i <= 4; i++) {
+    const v = lo + i * (hi - lo) / 4;
+    g += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--grid)"/>` +
+         `<text x="${m.l - 8}" y="${y(v) + 4}" text-anchor="end" font-size="11" fill="var(--muted)">₹${Math.round(v)}</text>`;
   }
   const by = y(l.start_balance);
-  g += `<line x1="${m.l}" x2="${W - m.r}" y1="${by}" y2="${by}" stroke="var(--text-secondary)" stroke-dasharray="4 4"/>`
-     + `<text x="${W - m.r}" y="${by - 6}" text-anchor="end" font-size="11" fill="var(--text-secondary)">Start ₹${l.start_balance}</text>`;
-  const path = pts.map((p, i) => `${i ? "L" : "M"}${x(i)},${y(p.v)}`).join("");
+  g += `<line x1="${m.l}" x2="${W - m.r}" y1="${by}" y2="${by}" stroke="var(--muted)" stroke-dasharray="4 4"/>` +
+       `<text x="${W - m.r}" y="${by - 6}" text-anchor="end" font-size="11" fill="var(--muted)">Start ₹${l.start_balance}</text>`;
+  const line = pts.map((p, i) => `${i ? "L" : "M"}${x(i)},${y(p.v)}`).join("");
+  const area = pts.length > 1 ? `${line}L${x(pts.length - 1)},${H - m.b}L${x(0)},${H - m.b}Z` : "";
   const last = pts[pts.length - 1];
-  const lbl = (i) => { const t = String(pts[i].t); return t.slice(5, 10); };
-  const xl = pts.length > 1
-    ? `<text x="${x(0)}" y="${H - 8}" font-size="11" fill="var(--text-secondary)">${esc(lbl(0))}</text>`
-      + `<text x="${x(pts.length - 1)}" y="${H - 8}" text-anchor="end" font-size="11" fill="var(--text-secondary)">${esc(lbl(pts.length - 1))}</text>`
-    : "";
-  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Wallet balance over settled bets">
-    ${g}${xl}
-    <path d="${path}" fill="none" stroke="var(--series-1)" stroke-width="2" stroke-linejoin="round"/>
-    <line id="xh" y1="${m.t}" y2="${H - m.b}" stroke="var(--text-secondary)" stroke-width="1" style="display:none"/>
-    <circle id="hp" r="5" fill="var(--series-1)" stroke="var(--surface-1)" stroke-width="2" style="display:none"/>
-    <circle cx="${x(pts.length - 1)}" cy="${y(last.v)}" r="4.5" fill="var(--series-1)" stroke="var(--surface-1)" stroke-width="2"/>
-    <text x="${Math.min(x(pts.length - 1) + 8, W - m.r)}" y="${y(last.v) - 10}" text-anchor="${pts.length > 1 ? "end" : "start"}"
-      font-size="12" font-weight="600" fill="var(--text-primary)">${inr(last.v)}</text>
-    <rect x="${m.l}" y="${m.t}" width="${W - m.l - m.r}" height="${H - m.t - m.b}" fill="transparent" id="hit"/>
-  </svg><div class="tip" id="tip"></div>`;
+  const xl = pts.length > 1 ? `<text x="${x(0)}" y="${H - 8}" font-size="11" fill="var(--muted)">${esc(String(pts[0].t).slice(5, 10))}</text>` +
+    `<text x="${x(pts.length - 1)}" y="${H - 8}" text-anchor="end" font-size="11" fill="var(--muted)">${esc(String(last.t).slice(5, 10))}</text>` : "";
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Wallet balance after each settled bet">
+    <defs><linearGradient id="ga" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="var(--series-1)" stop-opacity=".25"/><stop offset="1" stop-color="var(--series-1)" stop-opacity="0"/></linearGradient></defs>
+    ${g}${xl}<path d="${area}" fill="url(#ga)"/>
+    <path d="${line}" fill="none" stroke="var(--series-1)" stroke-width="2" stroke-linejoin="round"/>
+    <line id="xh" y1="${m.t}" y2="${H - m.b}" stroke="var(--muted)" style="display:none"/>
+    <circle id="hp" r="5" fill="var(--series-1)" stroke="var(--panel)" stroke-width="2" style="display:none"/>
+    <circle cx="${x(pts.length - 1)}" cy="${y(last.v)}" r="4.5" fill="var(--series-1)" stroke="var(--panel)" stroke-width="2"/>
+    <text x="${x(pts.length - 1) + (pts.length > 1 ? -8 : 8)}" y="${Math.abs(y(last.v) - by) < 18 ? y(last.v) + 20 : y(last.v) - 10}" text-anchor="${pts.length > 1 ? "end" : "start"}" font-size="12" font-weight="700" fill="var(--text)">${inr(last.v)}</text>
+    <rect id="hit" x="${m.l}" y="${m.t}" width="${W - m.l - m.r}" height="${H - m.t - m.b}" fill="transparent"/></svg><div class="tip" id="tip"></div>`;
   document.getElementById("chartNote").textContent = pts.length === 1
     ? "Abhi koi bet settle nahi hui. Har settled bet ke baad graph mein ek point judega."
     : `${pts.length - 1} settled bets. Dashed line = starting ₹${l.start_balance}.`;
-  const svg = el.querySelector("svg"), tip = el.querySelector("#tip");
-  const xh = el.querySelector("#xh"), hp = el.querySelector("#hp");
+  const svg = el.querySelector("svg"), tip = el.querySelector("#tip"), xh = el.querySelector("#xh"), hp = el.querySelector("#hp");
   el.querySelector("#hit").addEventListener("mousemove", ev => {
     const r = svg.getBoundingClientRect(), px = (ev.clientX - r.left) * W / r.width;
-    let i = 0, best = Infinity;
-    pts.forEach((p, j) => { const d = Math.abs(x(j) - px); if (d < best) { best = d; i = j; } });
+    let i = 0, best = Infinity; pts.forEach((p, j) => { const d = Math.abs(x(j) - px); if (d < best) { best = d; i = j; } });
     const p = pts[i];
     xh.setAttribute("x1", x(i)); xh.setAttribute("x2", x(i)); xh.style.display = "";
     hp.setAttribute("cx", x(i)); hp.setAttribute("cy", y(p.v)); hp.style.display = "";
     tip.innerHTML = p.bet
-      ? `<b>${esc(p.bet.match)}</b><br>${esc(p.bet.pick)} @ ${p.bet.odds} · ${badge(p.bet.status)}<br>`
-        + `P/L <span class="${p.bet.pnl > 0 ? "pos" : p.bet.pnl < 0 ? "neg" : ""}">${signed(p.bet.pnl)}</span><br>Balance <b>${inr(p.v)}</b><br><span class="muted">${esc(p.t)}</span>`
-      : `<b>Start</b><br>Balance ${inr(p.v)}<br><span class="muted">${esc(p.t)}</span>`;
+      ? `<b>${esc(p.bet.match)}</b><br>${esc(p.bet.pick)} @ ${p.bet.odds} · ${badge(p.bet.status)}<br>P/L <span class="${cls(p.bet.pnl)}">${signed(p.bet.pnl)}</span> · Balance <b>${inr(p.v)}</b><br><span class="muted">${esc(p.t)}</span>`
+      : `<b>Start</b><br>Balance ${inr(p.v)}`;
     tip.style.display = "block";
-    const left = x(i) * r.width / W;
-    tip.style.left = Math.min(left + 12, r.width - tip.offsetWidth - 4) + "px";
+    tip.style.left = Math.min(x(i) * r.width / W + 12, r.width - tip.offsetWidth - 4) + "px";
     tip.style.top = Math.max(y(p.v) * r.height / H - tip.offsetHeight - 12, 0) + "px";
   });
-  el.querySelector("#hit").addEventListener("mouseleave", () => {
-    tip.style.display = "none"; xh.style.display = "none"; hp.style.display = "none";
-  });
+  el.querySelector("#hit").addEventListener("mouseleave", () => { tip.style.display = xh.style.display = hp.style.display = "none"; });
 }
 
-function renderPending(c) {
-  const t = document.getElementById("pendingTbl");
-  if (!c.pending.length) { t.innerHTML = `<tr><td class="empty">Koi pending bet nahi. Agle run mein value mili toh bets lagengi.</td></tr>`; return; }
-  t.innerHTML = `<tr><th>Match</th><th>Start (IST)</th><th>Pick</th><th class="num">Odds</th><th class="num">Stake</th><th class="num">Agar jeete</th></tr>`
-    + c.pending.sort((a, b) => String(a.start).localeCompare(String(b.start))).map(b => `<tr>
-      <td>${esc(b.match)}<div class="muted">${esc(b.sport)} · ${esc(b.league || "")} · ${esc(b.confidence || "")}</div><div class="reason">${esc(b.reason || "")}</div></td>
-      <td>${esc(b.start)}</td><td>${esc(b.pick)}</td><td class="num">${b.odds}</td>
-      <td class="num">${inr(b.stake)}</td><td class="num pos">+${inr(b.stake * (b.odds - 1))}</td></tr>`).join("");
+function renderMatches() {
+  const list = (upcoming.matches || []).filter(m =>
+    (sport === "all" || m.sport === sport) &&
+    (matchView === "all" || (matchView === "analysed" ? m.analysis : m.bet)));
+  document.getElementById("cntUp").textContent = (upcoming.matches || []).length || "";
+  document.getElementById("genTime").textContent = upcoming.generated ? `· ${upcoming.generated} IST pe update` : "";
+  const box = document.getElementById("matchList");
+  if (!list.length) { box.innerHTML = `<div class="empty">Yahan dikhane ke liye koi match nahi.</div>`; return; }
+  let html = "", lastLeague = null;
+  for (const m of list) {
+    if (m.league !== lastLeague) { html += `<div class="league">${m.sport === "Cricket" ? "🏏" : "⚽"} ${esc(m.league)}</div>`; lastLeague = m.league; }
+    const a = m.analysis;
+    if (a) analysisById.set(m.id, {a, m});
+    const names = Object.keys(m.probs || {});
+    const odds = names.length ? names.map(n => `<div class="odd ${a && a.pick === n && m.bet ? "ai" : ""}">
+        <span class="on">${esc(n)}</span><span class="op num">${Number(m.offered[n]).toFixed(2)}</span>
+        <span class="mp num">${(100 * m.probs[n]).toFixed(0)}% market</span></div>`).join("")
+      : `<span class="muted small">Odds kam bookmakers pe</span>`;
+    const tag = m.bet ? `<span class="pill ai">AI BET · ${esc(m.bet)}</span>` : a ? `<span class="pill nb">AI: no bet</span>` : "";
+    html += `<div class="match"><div class="teams"><div class="t">${esc(m.match)}</div>
+      <div class="when"><span>${esc(m.start)} IST</span>${tag}${a ? `<button class="linkbtn" data-an="${esc(m.id)}">Analysis dekho →</button>` : ""}</div></div>
+      <div class="odds">${odds}</div></div>`;
+  }
+  box.innerHTML = html;
 }
 
-function renderSettled(c) {
-  const t = document.getElementById("settledTbl");
-  if (!c.settled.length) { t.innerHTML = `<tr><td class="empty">Abhi koi settled bet nahi.</td></tr>`; return; }
-  let bal = ledger.start_balance; const after = new Map();
-  c.settled.forEach(b => { bal += Number(b.pnl || 0); after.set(b, bal); });
-  t.innerHTML = `<tr><th>Settled</th><th>Sport</th><th>Match</th><th>Pick</th><th class="num">Odds</th><th class="num">Stake</th><th>Score</th><th>Result</th><th class="num">P/L</th><th class="num">Balance</th></tr>`
-    + [...c.settled].reverse().map(b => `<tr>
-      <td>${esc(b.settled)}</td><td>${esc(b.sport)}</td><td>${esc(b.match)}<div class="reason">${esc(b.reason || "")}</div></td>
-      <td>${esc(b.pick)}</td><td class="num">${b.odds}</td><td class="num">${inr(b.stake)}</td><td>${esc(b.score || "")}</td>
-      <td>${badge(b.status)}</td><td class="num ${b.pnl > 0 ? "pos" : b.pnl < 0 ? "neg" : ""}">${signed(b.pnl)}</td>
-      <td class="num">${inr(after.get(b))}</td></tr>`).join("");
+function renderSlip(c) {
+  document.getElementById("slipCount").textContent = c.pending.length ? `${c.pending.length} open` : "";
+  const open = document.getElementById("openBets");
+  open.innerHTML = c.pending.length ? c.pending.sort((a, b) => String(a.start).localeCompare(String(b.start))).map(b => {
+    if (b.analysis) analysisById.set("bet:" + b.id, {a: b.analysis, m: b});
+    const p = b.prob != null ? Math.round(100 * b.prob) : null;
+    return `<div class="slipcard"><div class="row"><span class="pick">${esc(b.pick)}</span><span class="num" style="font-weight:800">${Number(b.odds).toFixed(2)}</span></div>
+      <div class="meta">${esc(b.match)}</div><div class="meta">${esc(b.league || b.sport)} · ${esc(b.start)} IST</div>
+      ${p != null ? `<div class="meta" style="margin-top:6px">AI win chance ${p}% · ${esc(b.confidence)}</div><div class="bar"><span style="width:${p}%"></span></div>` : ""}
+      ${b.analysis ? `<button class="linkbtn" style="margin-top:8px" data-an="bet:${esc(b.id)}">Analysis →</button>` : ""}
+      <div class="foot"><span>Stake <b class="num">${inr(b.stake)}</b></span><span>Return <b class="num pos">${inr(b.stake * b.odds)}</b></span></div></div>`;
+  }).join("") : `<div class="empty">Koi open bet nahi. Agle run mein AI strong picks dhoondhega.</div>`;
+  const rec = [...c.settled].reverse().slice(0, 8);
+  document.getElementById("recent").innerHTML = rec.length ? rec.map(b => `<div class="slipcard"><div class="row"><span class="pick">${esc(b.pick)}</span>${badge(b.status)}</div>
+      <div class="meta">${esc(b.match)} · ${esc(b.score || "")}</div>
+      <div class="foot"><span>@ ${Number(b.odds).toFixed(2)} · ${inr(b.stake)}</span><b class="num ${cls(b.pnl)}">${signed(b.pnl)}</b></div></div>`).join("")
+    : `<div class="empty">Abhi koi result nahi.</div>`;
+}
+
+function renderBets(c) {
+  const t = document.getElementById("betsTbl");
+  const rows = [...c.bets].reverse().filter(b => betView === "all" || b.status === betView);
+  if (!rows.length) { t.innerHTML = `<tr><td class="empty">Koi bet nahi.</td></tr>`; return; }
+  t.innerHTML = `<tr><th>Bet</th><th>Match</th><th>Pick</th><th class="r">Odds</th><th class="r">AI chance</th><th class="r">Stake</th><th>Score</th><th>Result</th><th class="r">P/L</th></tr>` +
+    rows.map(b => { if (b.analysis) analysisById.set("bet:" + b.id, {a: b.analysis, m: b});
+      return `<tr><td>${esc(b.id)}<div class="muted small">${esc(b.placed)}</div></td>
+      <td>${esc(b.match)}<div class="muted small">${esc(b.league || b.sport)}${b.analysis ? ` · <button class="linkbtn" data-an="bet:${esc(b.id)}">analysis</button>` : ""}</div></td>
+      <td>${esc(b.pick)}</td><td class="r num">${Number(b.odds).toFixed(2)}</td>
+      <td class="r num">${b.prob != null ? Math.round(100 * b.prob) + "%" : "—"}</td><td class="r num">${inr(b.stake)}</td>
+      <td class="small">${esc(b.score || "")}</td><td>${badge(b.status)}</td>
+      <td class="r num ${cls(b.pnl)}">${b.status === "pending" ? "—" : signed(b.pnl)}</td></tr>`; }).join("");
 }
 
 function renderBreakdown(c) {
   const t = document.getElementById("breakdownTbl");
-  if (!c.settled.length) { t.innerHTML = `<tr><td class="empty">Bets settle hone ke baad yahan sport aur confidence ke hisaab se performance dikhegi.</td></tr>`; return; }
+  if (!c.settled.length) { t.innerHTML = `<tr><td class="empty">Bets settle hone ke baad sport, confidence aur odds range ke hisaab se performance yahan dikhegi.</td></tr>`; return; }
   const groups = {};
+  const band = o => o < 1.4 ? "< 1.40" : o < 1.7 ? "1.40–1.69" : o < 2.2 ? "1.70–2.19" : "2.20+";
   const add = (k, b) => { const g = groups[k] ||= {n: 0, w: 0, l: 0, staked: 0, pnl: 0};
-    g.n++; if (b.status === "won") g.w++; if (b.status === "lost") g.l++;
-    if (b.status !== "void") g.staked += Number(b.stake); g.pnl += Number(b.pnl || 0); };
-  c.settled.forEach(b => { add("Sport: " + b.sport, b); add("Confidence: " + (b.confidence || "—"), b); });
-  t.innerHTML = `<tr><th>Type</th><th class="num">Bets</th><th class="num">Win rate</th><th class="num">Staked</th><th class="num">P/L</th><th class="num">ROI</th></tr>`
-    + Object.entries(groups).sort().map(([k, g]) => `<tr><td>${esc(k)}</td><td class="num">${g.n}</td>
-      <td class="num">${pct(g.w, g.w + g.l)}</td><td class="num">${inr(g.staked)}</td>
-      <td class="num ${g.pnl > 0 ? "pos" : g.pnl < 0 ? "neg" : ""}">${signed(g.pnl)}</td><td class="num">${pct(g.pnl, g.staked)}</td></tr>`).join("");
-}
-
-function renderToday() {
-  const t = document.getElementById("todayTbl");
-  const list = matches.filter(m => sportFilter === "all" || m.sport === sportFilter);
-  if (!list.length) { t.innerHTML = `<tr><td class="empty">Is run mein koi match nahi mila.</td></tr>`; return; }
-  t.innerHTML = `<tr><th>Start (IST)</th><th>Match</th><th>Market chance · odds</th><th>Bet?</th></tr>`
-    + list.map(m => {
-      const opts = Object.keys(m.probs || {}).map(n =>
-        `${esc(n)}: ${(100 * m.probs[n]).toFixed(0)}% · ${Number(m.offered[n]).toFixed(2)}`).join("<br>");
-      return `<tr><td>${esc(m.start)}</td>
-      <td>${esc(m.match)}<div class="muted">${esc(m.sport)} · ${esc(m.league)}</div></td>
-      <td class="muted">${opts || "Kam bookmakers, skip"}</td><td>${m.bet ? "✓ " + esc(m.bet) : ""}</td></tr>`;
-    }).join("");
+    g.n++; if (b.status === "won") g.w++; if (b.status === "lost") g.l++; if (b.status !== "void") g.staked += +b.stake; g.pnl += +(b.pnl || 0); };
+  c.settled.forEach(b => { add("Sport · " + b.sport, b); add("Confidence · " + (b.confidence || "—"), b); add("Odds · " + band(b.odds), b); });
+  t.innerHTML = `<tr><th>Type</th><th class="r">Bets</th><th class="r">Win rate</th><th class="r">Staked</th><th class="r">P/L</th><th class="r">ROI</th></tr>` +
+    Object.entries(groups).sort().map(([k, g]) => `<tr><td>${esc(k)}</td><td class="r num">${g.n}</td><td class="r num">${pct(g.w, g.w + g.l)}</td>
+      <td class="r num">${inr(g.staked)}</td><td class="r num ${cls(g.pnl)}">${signed(g.pnl)}</td><td class="r num">${pct(g.pnl, g.staked)}</td></tr>`).join("");
 }
 
 function renderRuns(l) {
-  const t = document.getElementById("runsTbl");
-  const runs = l.runs || [];
+  const t = document.getElementById("runsTbl"), runs = l.runs || [];
+  const last = runs[0];
+  document.getElementById("lastrun").textContent = last ? `Last run ${last.time} IST` : "Abhi tak koi run nahi";
   if (!runs.length) { t.innerHTML = `<tr><td class="empty">Abhi tak koi run nahi hua.</td></tr>`; return; }
-  t.innerHTML = `<tr><th>Run (IST)</th><th class="num">Settled</th><th class="num">New bets</th><th class="num">Matches</th><th class="num">Balance</th><th class="num">API credits left</th><th>Note</th></tr>`
-    + runs.slice(0, 60).map(r => `<tr><td>${esc(r.time)}</td><td class="num">${r.settled ?? ""}</td>
-      <td class="num">${r.new_bets ?? ""}</td><td class="num">${r.matches_seen ?? ""}</td>
-      <td class="num">${r.balance != null ? inr(r.balance) : ""}</td><td class="num">${r.credits_remaining ?? ""}</td>
-      <td class="muted">${esc(r.note || "")}</td></tr>`).join("");
+  t.innerHTML = `<tr><th>Run (IST)</th><th>Mode</th><th class="r">Matches</th><th class="r">Analysed</th><th class="r">New bets</th><th class="r">Settled</th><th class="r">Balance</th><th class="r">Credits</th><th>Note</th></tr>` +
+    runs.slice(0, 60).map(r => `<tr><td>${esc(r.time)}</td><td>${esc(r.picker || "")}</td><td class="r num">${r.matches_seen ?? ""}</td>
+      <td class="r num">${r.analysed ?? ""}</td><td class="r num">${r.new_bets ?? ""}</td><td class="r num">${r.settled ?? ""}</td>
+      <td class="r num">${r.balance != null ? inr(r.balance) : ""}</td><td class="r num">${r.credits_remaining ?? ""}</td><td class="muted small">${esc(r.note || "")}</td></tr>`).join("");
+}
+
+function openAnalysis(key) {
+  const item = analysisById.get(key); if (!item) return;
+  const {a, m} = item;
+  const p = Math.round(100 * a.win_probability);
+  const odds = m.offered ? m.offered[a.pick] : m.odds;
+  const market = m.probs ? m.probs[a.pick] : m.market_prob;
+  const decision = a.decision === "NO BET" ? `<span class="pill nb">NO BET</span>` : `<span class="pill ai">BET</span>`;
+  document.getElementById("mTitle").innerHTML = `<div style="font-weight:800;font-size:16px">${esc(m.match)}</div>
+    <div class="muted small">${esc(m.league || m.sport || "")} · ${esc(m.start)} IST</div>`;
+  const srcs = (a.sources || []).map(safeUrl).filter(Boolean);
+  document.getElementById("mBody").innerHTML = `
+    <div class="verdict">
+      <div class="stat"><div class="label">AI pick</div><div class="value" style="font-size:17px">${esc(a.pick)}</div><div class="sub">${decision}</div></div>
+      <div class="stat"><div class="label">AI win chance</div><div class="value num">${p}%</div><div class="bar"><span style="width:${p}%"></span></div></div>
+      <div class="stat"><div class="label">Market chance</div><div class="value num">${market != null ? Math.round(100 * market) + "%" : "—"}</div><div class="sub">bookmakers</div></div>
+      <div class="stat"><div class="label">Odds · confidence</div><div class="value num">${odds != null ? Number(odds).toFixed(2) : "—"}</div><div class="sub">${esc(a.confidence)}</div></div>
+    </div>
+    ${a.no_bet_reason ? `<div class="notice">Bet kyun nahi lagi: ${esc(a.no_bet_reason)}</div>` : ""}
+    <p style="margin:0 0 14px">${esc(a.summary)}</p>
+    <div class="factors">${FACTORS.map(([k, label]) => `<div class="factor"><div class="fh">${label}</div>${esc((a.factors || {})[k] || "—")}</div>`).join("")}</div>
+    ${(a.risks || []).length ? `<h3 style="font-size:14px;margin:16px 0 0">Kya galat ho sakta hai</h3><ul class="risks">${a.risks.map(r => `<li>${esc(r)}</li>`).join("")}</ul>` : ""}
+    ${srcs.length ? `<h3 style="font-size:14px;margin:16px 0 6px">Sources</h3><div class="sources">${srcs.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(u)}</a>`).join("")}</div>` : ""}
+    <div class="muted small" style="margin-top:14px">Model: ${esc(a.model || "")}</div>`;
+  document.getElementById("modal").showModal();
+}
+
+function renderAll() {
+  if (!ledger) return;
+  const c = compute(ledger);
+  renderStats(c, ledger); renderChart(c, ledger); renderSlip(c); renderBets(c); renderBreakdown(c); renderRuns(ledger); renderMatches();
 }
 
 async function getJSON(path) {
@@ -286,38 +439,26 @@ async function getJSON(path) {
   if (!r.ok) throw new Error(path + " HTTP " + r.status);
   return r.json();
 }
-
-async function loadLedger() {
-  ledger = await getJSON("ledger.json");
-  const c = compute(ledger);
-  renderTiles(c, ledger); renderChart(c, ledger); renderPending(c); renderSettled(c); renderBreakdown(c); renderRuns(ledger); renderToday();
-  const last = (ledger.runs || [])[0];
-  document.getElementById("updated").textContent = last ? "Last run " + last.time + " IST" : "Abhi tak koi run nahi";
+async function load() {
+  try { [ledger, upcoming] = await Promise.all([getJSON("ledger.json"), getJSON("upcoming.json").catch(() => ({matches: []}))]); renderAll(); }
+  catch (e) { document.getElementById("lastrun").textContent = "Data load nahi hua: " + e.message; }
 }
 
-async function loadToday() {
-  try {
-    const r = await getJSON("upcoming.json");
-    matches = r.matches || [];
-    document.getElementById("todayDate").textContent = r.generated ? "(" + r.generated + " pe dekhe)" : "";
-    document.getElementById("runInfo").textContent = "Picker: " + (r.picker === "claude" ? "Claude AI" : "Value model (odds-based)") + ".";
-    document.getElementById("todayErr").textContent = "";
-  } catch (e) { document.getElementById("todayErr").textContent = "Matches load nahi hue: " + e.message; }
-  renderToday();
+function tabs(id, onPick) {
+  document.getElementById(id).addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b) return;
+    document.querySelectorAll(`#${id} button`).forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+    onPick(b.dataset.v ?? b.dataset.f); renderAll();
+  });
 }
-
-document.getElementById("sportFilter").addEventListener("click", e => {
-  const b = e.target.closest("button"); if (!b) return;
-  sportFilter = b.dataset.f;
-  document.querySelectorAll("#sportFilter button").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
-  renderToday();
-});
+tabs("sportNav", v => sport = v);
+tabs("matchTabs", v => matchView = v);
+tabs("betTabs", v => betView = v);
+document.addEventListener("click", e => { const b = e.target.closest("[data-an]"); if (b) openAnalysis(b.dataset.an); });
+document.getElementById("mClose").addEventListener("click", () => document.getElementById("modal").close());
+document.getElementById("modal").addEventListener("click", e => { if (e.target.id === "modal") e.target.close(); });
 window.addEventListener("resize", () => ledger && renderChart(compute(ledger), ledger));
-
-loadLedger().catch(e => { document.getElementById("updated").textContent = "ledger.json load nahi hua: " + e.message; });
-loadToday();
-setInterval(() => loadLedger().catch(() => {}), 300e3);
-setInterval(loadToday, 300e3);
+load(); setInterval(load, 300e3);
 </script>
 </body>
 </html>

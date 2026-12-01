@@ -146,3 +146,52 @@ class EndToEndTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class AnalystTests(unittest.TestCase):
+    def cand(self):
+        return {"match_id": "m", "match": "A vs B", "league": "EPL", "start": "x",
+                "probs": {"A": 0.72, "Draw": 0.17, "B": 0.11},
+                "offered": {"A": {"price": 1.45}, "Draw": {"price": 5.5}, "B": {"price": 9.0}}}
+
+    def a(self, p, conf="High"):
+        return {"pick": "A", "win_probability": p, "confidence": conf}
+
+    def test_bet_when_strong(self):
+        from sim.analyst import decide
+        self.assertTrue(decide(self.a(0.76), self.cand())[0])
+
+    def test_no_bet_when_weak_or_low_conf(self):
+        from sim.analyst import decide
+        self.assertFalse(decide(self.a(0.65), self.cand())[0])
+        self.assertFalse(decide(self.a(0.80, "Low"), self.cand())[0])
+
+    def test_no_bet_when_overconfident(self):
+        from sim.analyst import decide
+        self.assertFalse(decide(self.a(0.95), self.cand())[0])
+
+    def test_no_bet_when_odds_too_low(self):
+        from sim.analyst import decide
+        c = self.cand(); c["offered"]["A"]["price"] = 1.2
+        self.assertFalse(decide(self.a(0.78), c)[0])
+
+    def test_analyst_run_places_bet(self):
+        evs = [event("m1", "A", "B", NOW + timedelta(hours=6),
+                     {f"b{i}": {"A": 1.45, "Draw": 4.6, "B": 7.0} for i in range(5)})]
+        fake = {"pick": "A", "win_probability": 0.78, "confidence": "High", "summary": "s",
+                "factors": {}, "risks": [], "sources": [], "model": "test"}
+        with tempfile.TemporaryDirectory() as d:
+            led_path, up_path = Path(d) / "ledger.json", Path(d) / "upcoming.json"
+            with mock.patch.object(run, "LEDGER", led_path), mock.patch.object(run, "UPCOMING", up_path), \
+                 mock.patch.object(run, "OddsAPI", lambda k: FakeAPI(evs)), \
+                 mock.patch.object(run.config, "PICKER", "analyst"), \
+                 mock.patch.dict("os.environ", {"ANTHROPIC_API_KEY": "x"}), \
+                 mock.patch("sim.analyst.analyse", lambda c: dict(fake)), \
+                 mock.patch.object(run, "datetime", wraps=datetime) as dt:
+                dt.now.return_value = NOW
+                run.main()
+            led = json.loads(led_path.read_text())
+            self.assertEqual(len(led["bets"]), 1)
+            self.assertEqual(led["bets"][0]["analysis"]["decision"], "BET")
+            up = json.loads(up_path.read_text())
+            self.assertEqual(up["matches"][0]["analysis"]["pick"], "A")

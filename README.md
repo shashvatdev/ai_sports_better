@@ -1,76 +1,75 @@
-# Betting Simulation: ₹1000 virtual wallet
+# AI Sports Better
 
-Ye ek paper-betting simulation hai, isme koi asli paisa nahi lagta. Roz ek baar ye apne-aap chalta hai:
+Ye AI se chalne wala ek virtual-money sports betting simulator hai, aur isme koi asli paisa nahi lagta. Roz ye apne-aap chalta hai:
 
-1. Pichli bets ke results laata hai aur unhe settle karta hai (jeet = +, haar = −)
+1. Pichli bets ke results laata hai aur settle karta hai (jeet = +, haar = −)
 2. Agle 24 ghante ke football aur cricket matches ke odds laata hai
-3. Jahan "value" mile, wahan virtual bet lagata hai (ek din mein max 5)
-4. `docs/ledger.json` update karta hai. Dashboard ise padh ke growth, past bets aur aane wale matches dikhata hai.
+3. Sirf un matches ko shortlist karta hai jahan ek clear favourite ho
+4. **Claude AI har shortlisted match pe web research karta hai.** Ye cheezein dekhi jaati hain:
+   - recent form
+   - home/away record
+   - head-to-head
+   - injuries aur suspensions
+   - expected playing XI
+   - bench aur rotation
+   - key players ki form
+   - match ka context
+5. Bet sirf tab lagti hai jab:
+   - AI ke hisaab se jeet ka chance **≥ 70%** ho
+   - confidence Medium ya High ho
+   - AI market se bahut zyada optimistic na ho (15 points tak hi upar)
+   - odds itne kam na hon ki jeet ke bhi lambe time mein loss ho
+6. Dashboard pe har match ki poori analysis, AI ka pick, bet slip, results aur wallet growth dikhta hai
 
-Ye poora setup free chalta hai. **GitHub Actions** simulation chalata hai, aur **GitHub Pages** dashboard dikhata hai. Koi server nahi chahiye.
+> Koi bhi AI har bet nahi jeet sakta. Ye system jaan-boojh ke selective hai, taaki win rate high rahe. Lekin favourites ke odds kam hote hain, isliye high win rate ka matlab automatically profit nahi hota. Dashboard dono numbers alag dikhata hai.
 
----
-
-## Setup (ek baar, ~15 min)
-
-### 1. Free odds API key
-1. https://the-odds-api.com pe jao aur free plan lo (500 credits/month)
-2. Email pe API key aayegi, use copy kar lo
-
-### 2. GitHub repo
-1. https://github.com pe account banao aur **New repository** pe click karo
-   - **Public** repo rakhoge toh Pages free hai
-   - **Private** repo pe Pages ke liye paid plan chahiye (alternative neeche dekho)
-2. Is folder ko push karo (Terminal mein):
-   ```bash
-   cd ~/Desktop/betting-sim
-   git remote add origin https://github.com/<USERNAME>/<REPO>.git
-   git push -u origin main
-   ```
-
-### 3. API key GitHub mein daalo
-Repo kholo → **Settings → Secrets and variables → Actions → New repository secret**
-- Name: `ODDS_API_KEY`
-- Value: apni odds API key
-
-### 4. Dashboard on karo
-**Settings → Pages → Source: Deploy from a branch → Branch: `main`, folder: `/docs`** → Save
-
-Thodi der mein dashboard yahan khulega: `https://<USERNAME>.github.io/<REPO>/`
-
-### 5. Pehla run
-**Actions** tab → **Betting simulation** → **Run workflow** dabao. Iske baad ye roz **11:00 AM IST** pe khud chalega.
+**Hosting:** simulation **GitHub Actions** pe chalta hai aur dashboard **GitHub Pages** pe. Dono free hain. Bas Claude API ka kharcha lagta hai (neeche dekho).
 
 ---
 
-## Private rakhna hai?
-Repo private rakho aur dashboard ke liye **Cloudflare Pages** (free) use karo: GitHub repo connect karo, build command khaali chhodo, output directory `docs` rakho. Ek dhyaan ki baat: Cloudflare Pages ka link bhi jis kisi ke paas hoga woh dashboard dekh payega. Usme sirf bets ka data hai, koi personal jaankari nahi.
+## Setup
 
-## Claude AI se picks (optional, paid)
-By default **value model** chalta hai, jo free hai. Ye bookmakers ke consensus se odds compare karta hai. Agar Claude se picks karwani hain:
-1. https://console.anthropic.com se API key lo (iska paisa lagta hai, har run ke kuch cents)
-2. Secret banao: `ANTHROPIC_API_KEY`
-3. **Settings → Secrets and variables → Actions → Variables** mein variable banao: `PICKER` = `claude`
+### 1. Keys
+- **Odds API (free):** https://the-odds-api.com se free plan lo (500 credits/month)
+- **Claude API (paid):** https://console.anthropic.com se API key lo aur thoda credit daalo
 
-Model `claude-opus-5-5` hai. Badalna ho toh `CLAUDE_MODEL` variable set karo, jaise `claude-haiku-5-5` (sasta) ya `claude-sonnet-5-5`. Refusal aane pe server-side fallback on hai.
+### 2. GitHub secrets
+Repo kholo → **Settings → Secrets and variables → Actions → New repository secret**:
+- `ODDS_API_KEY`
+- `ANTHROPIC_API_KEY`
 
-## Laptop pe chalana
+### 3. Dashboard on karo
+**Settings → Pages → Deploy from a branch → `main` / `/docs`** → Save. Dashboard yahan khulega: `https://<username>.github.io/<repo>/`
+
+### 4. Pehla run
+**Actions → Betting simulation → Run workflow**. Iske baad ye roz **11:00 AM IST** pe khud chalega.
+
+---
+
+## Kharcha aur settings (Settings → Secrets and variables → Actions → **Variables**)
+
+| Variable | Default | Matlab |
+|---|---|---|
+| `CLAUDE_MODEL` | `claude-opus-5-5` | Sabse achhi analysis. Sasta chahiye toh `claude-sonnet-5-5` (~aadha kharcha) ya `claude-haiku-5-5` (bahut sasta, lekin kamzor analysis) |
+| `MAX_ANALYSES_PER_RUN` | `6` | Roz kitne matches research honge. Kharcha isi pe sabse zyada depend karta hai |
+| `PICKER` | `analyst` | `value` = bina AI ka free odds-model |
+
+**Andaaza (Opus):** ek match ki research ~$0.2-0.4 ki padti hai (web search + tokens). 6 matches/din pe ~$1-2/din. Pehle kuch din Console mein asli kharcha dekh lena.
+
+Baaki saare rules `sim/config.py` mein hain: 70% threshold, stake %, max ₹50 per bet, roz max 5 bets.
+
+API credits: odds roz ~6 credits + results ~2 credits per sport. Mahine mein ~400 credits lagte hain, aur free limit 500 hai.
+
+## Laptop pe
 ```bash
-cd ~/Desktop/betting-sim
-ODDS_API_KEY=xxxx python3 -m sim.run      # ek run
-python3 -m unittest discover tests        # tests (API key nahi chahiye)
+ODDS_API_KEY=xxx ANTHROPIC_API_KEY=yyy python3 -m sim.run   # ek run
+python3 -m unittest discover tests                          # tests (keys nahi chahiye)
 ```
 Dashboard dekhne ke liye `start-dashboard.command` pe double-click karo.
 
-## Settings
-Saari settings `sim/config.py` mein hain: kaunse sports scan honge, stake %, max ₹50 per bet, roz max 5 bets, minimum +3% edge, aur max odds 5.0.
-
-**API credits ka hisaab:** roz ~6 sports ke odds (6 credits) + pending bets ke results (2 credits per sport). Isse mahine mein ~400 credits lagte hain, aur free limit 500 hai. Credits kam hone pe script khud ruk jaati hai.
-
 ## Dhyaan rakhne wali baatein
-- **Ye sirf simulation hai.** Achha result bhi asli betting mein profit ki guarantee nahi hai. Asli mein us bookmaker tak pahunch, limits, aur kai jagah legal rok bhi hoti hai.
-- Value model **second-best price** use karta hai. Asli duniya mein shayad aap woh bookmaker use hi na kar sako.
+- Ye sirf simulation hai. Achhe results bhi asli betting mein profit ki guarantee nahi hain.
 - **Cricket:** zyada runs wali team ko winner maana jaata hai. DLS/no-result wale matches galat settle ho sakte hain. Tie hone pe bet void hoti hai.
-- Kisi match ka 5 din tak result na aaye toh bet void ho jaati hai (stake wapas).
-- 20-30 bets se pehle win rate pe bharosa mat karna, kyunki chhota sample zyada luck dikhata hai.
-- Agar GitHub scheduled workflow band kar de (lambe time tak repo inactive rahe toh), toh Actions tab se usse dobara enable kar do.
+- 5 din tak result na mile toh bet void ho jaati hai.
+- 30+ bets ke baad hi win rate aur ROI pe bharosa karna.
+- Public repo mein bets ka data sabko dikhta hai. Usme koi personal jaankari nahi hai.
