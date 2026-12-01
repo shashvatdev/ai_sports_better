@@ -2,5 +2,18 @@
  "start_balance": 1000.0,
  "start_date": "2026-12-01",
  "bets": [],
- "runs": []
+ "runs": [
+  {
+   "time": "2026-12-01 22:34",
+   "kind": "picks",
+   "settled": 0,
+   "new_bets": 0,
+   "balance": 1000.0,
+   "matches_seen": 2,
+   "analysed": 0,
+   "credits_remaining": 494,
+   "picker": "gemini",
+   "note": ""
+  }
+ ]
 }

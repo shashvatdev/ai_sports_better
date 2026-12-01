@@ -1,1 +1,45 @@
-{"generated": null, "picker": "value", "credits_remaining": null, "matches": []}
+{
+ "generated": "2026-12-01 22:34",
+ "picker": "gemini",
+ "credits_remaining": 494,
+ "matches": [
+  {
+   "id": "c7aff6bfea3ca1c4b177694977831b85",
+   "sport": "Football",
+   "league": "EPL",
+   "match": "Coventry City vs Ipswich Town",
+   "start": "2026-12-02 01:30",
+   "probs": {
+    "Draw": 0.2764,
+    "Ipswich Town": 0.3336,
+    "Coventry City": 0.39
+   },
+   "offered": {
+    "Draw": 3.6,
+    "Ipswich Town": 3.0,
+    "Coventry City": 2.56
+   },
+   "n_books": 25,
+   "bet": null,
+   "analysis": null
+  },
+  {
+   "id": "1c17267f77d11a1f1d72fe83ae1fd092",
+   "sport": "Cricket",
+   "league": "International Twenty20",
+   "match": "Australia vs England",
+   "start": "2026-12-02 13:45",
+   "probs": {
+    "England": 0.4943,
+    "Australia": 0.5057
+   },
+   "offered": {
+    "England": 2.08,
+    "Australia": 1.94
+   },
+   "n_books": 9,
+   "bet": null,
+   "analysis": null
+  }
+ ]
+}
