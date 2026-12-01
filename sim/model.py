@@ -72,6 +72,6 @@ def value_pick(event):
                     "bookmaker": offered[name]["bookmaker"], "n_books": n_books}
     if best:
         best["confidence"] = confidence_for(best["edge"])
-        best["reason"] = (f"{best['n_books']} bookmakers ka consensus {best['prob']:.0%} chance deta hai; "
-                          f"{best['odds']} odds ({best['bookmaker']}) pe expected value +{best['edge']:.1%}.")
+        best["reason"] = (f"Consensus of {best['n_books']} bookmakers gives a {best['prob']:.0%} chance; "
+                          f"at {best['odds']} odds ({best['bookmaker']}) the expected value is +{best['edge']:.1%}.")
     return best

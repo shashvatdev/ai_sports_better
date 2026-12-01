@@ -9,7 +9,7 @@ BASE = "https://api.the-odds-api.com/v4"
 class OddsAPI:
     def __init__(self, api_key):
         if not api_key:
-            raise SystemExit("ODDS_API_KEY set nahi hai. README dekho.")
+            raise SystemExit("ODDS_API_KEY is not set. See README.")
         self.key = api_key
         self.remaining = None
         self.used = None

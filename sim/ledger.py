@@ -133,6 +133,6 @@ def settle_from_results(ledger, results_by_id, now):
             settle(bet, status, text, now)
             n += 1
         elif now - parse_iso(bet["commence_time"]) > timedelta(days=config.VOID_AFTER_DAYS):
-            settle(bet, "void", "result nahi mila", now)
+            settle(bet, "void", "no result found", now)
             n += 1
     return n

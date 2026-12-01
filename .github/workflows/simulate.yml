@@ -2,8 +2,8 @@ name: Betting simulation
 
 on:
   schedule:
-    - cron: "30 5 * * *"   # roz 11:00 AM IST (05:30 UTC)
-  workflow_dispatch:         # Actions tab se "Run workflow" dabake kabhi bhi chala sakte ho
+    - cron: "30 5 * * *"   # daily at 11:00 AM IST (05:30 UTC)
+  workflow_dispatch:         # run anytime from the Actions tab with "Run workflow"
 
 permissions:
   contents: write

@@ -17,7 +17,7 @@ ANALYSIS_TOOL = {
             "pick": {"type": "string", "description": "Exactly one of the outcome names given."},
             "win_probability": {"type": "number", "description": "Your honest probability (0-1) that the pick wins."},
             "confidence": {"type": "string", "enum": ["Low", "Medium", "High"]},
-            "summary": {"type": "string", "description": "2-3 sentence verdict in simple Hinglish."},
+            "summary": {"type": "string", "description": "2-3 sentence verdict in plain English."},
             "factors": {
                 "type": "object",
                 "properties": {
@@ -58,7 +58,7 @@ lineup and injury reports, recent results tables):
 
 Then call submit_analysis once. Facts in the factors must come from your research; if you could
 not find something, say "not found" for that factor instead of guessing. Write factor text and
-the summary in simple Hinglish (Roman script), short and specific, with numbers where possible.
+the summary in plain English, short and specific, with numbers where possible.
 win_probability is your own estimate for the pick, not the bookmaker's."""
 
 
@@ -91,13 +91,13 @@ def analyse(candidate):
                 fallbacks="default",
             )
         except anthropic.RateLimitError:
-            print("Claude rate limit; is match ka analysis skip.")
+            print("Claude rate limit; skipping analysis for this match.")
             return None
         except anthropic.APIStatusError as e:
             print(f"Claude API error {e.status_code}: {e.message}")
             return None
         except anthropic.APIConnectionError:
-            print("Claude API se connect nahi hua.")
+            print("Could not connect to the Claude API.")
             return None
 
         for block in resp.content:
@@ -136,11 +136,11 @@ def decide(analysis, candidate):
     odds = candidate["offered"][pick]["price"]
     market = candidate["probs"][pick]
     if analysis["confidence"] == "Low":
-        return False, "AI confidence Low"
+        return False, "AI confidence is Low"
     if p < config.MIN_WIN_PROB:
-        return False, f"Jeet ka chance {p:.0%} hai, jo {config.MIN_WIN_PROB:.0%} se kam hai"
+        return False, f"Win chance {p:.0%} is below the {config.MIN_WIN_PROB:.0%} threshold"
     if p - market > config.MAX_OVER_MARKET:
-        return False, f"AI ({p:.0%}) market ({market:.0%}) se bahut zyada optimistic hai, isliye risky"
+        return False, f"AI ({p:.0%}) is far more optimistic than the market ({market:.0%}), too risky"
     if p * odds < 1.0:
-        return False, f"Odds {odds:.2f} itne kam hain ki {p:.0%} chance pe bhi lambe time mein loss hoga"
+        return False, f"Odds of {odds:.2f} are too low: even at a {p:.0%} win chance this loses money long-term"
     return True, ""

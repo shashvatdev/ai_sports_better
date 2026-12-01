@@ -1,75 +1,77 @@
 # AI Sports Better
 
-Ye AI se chalne wala ek virtual-money sports betting simulator hai, aur isme koi asli paisa nahi lagta. Roz ye apne-aap chalta hai:
+A virtual-money sports betting simulator run by AI. No real money is involved. Once a day it:
 
-1. Pichli bets ke results laata hai aur settle karta hai (jeet = +, haar = −)
-2. Agle 24 ghante ke football aur cricket matches ke odds laata hai
-3. Sirf un matches ko shortlist karta hai jahan ek clear favourite ho
-4. **Claude AI har shortlisted match pe web research karta hai.** Ye cheezein dekhi jaati hain:
+1. Settles yesterday's bets from real results (win = +, loss = −)
+2. Fetches odds for football and cricket matches in the next 24 hours
+3. Shortlists only matches with a clear favourite
+4. **Has Claude research each shortlisted match on the web:**
    - recent form
    - home/away record
    - head-to-head
-   - injuries aur suspensions
-   - expected playing XI
-   - bench aur rotation
-   - key players ki form
-   - match ka context
-5. Bet sirf tab lagti hai jab:
-   - AI ke hisaab se jeet ka chance **≥ 70%** ho
-   - confidence Medium ya High ho
-   - AI market se bahut zyada optimistic na ho (15 points tak hi upar)
-   - odds itne kam na hon ki jeet ke bhi lambe time mein loss ho
-6. Dashboard pe har match ki poori analysis, AI ka pick, bet slip, results aur wallet growth dikhta hai
+   - injuries and suspensions
+   - expected starting XI / playing XI
+   - bench depth and rotation
+   - key players' form
+   - match context
+5. Places a bet only when all of these hold:
+   - the AI rates the pick at **≥ 70%** to win
+   - confidence is Medium or High
+   - the AI is no more than 15 points more optimistic than the market
+   - the odds still pay off long-term at that win chance
+6. Shows everything on a sportsbook-style dashboard: every match analysis, the AI's picks, a bet slip, results and wallet growth
 
-> Koi bhi AI har bet nahi jeet sakta. Ye system jaan-boojh ke selective hai, taaki win rate high rahe. Lekin favourites ke odds kam hote hain, isliye high win rate ka matlab automatically profit nahi hota. Dashboard dono numbers alag dikhata hai.
+> No AI can win every bet. This system is deliberately selective to keep the win rate high. Favourites pay low odds, though, so a high win rate does not automatically mean profit. The dashboard shows win rate and ROI separately.
 
-**Hosting:** simulation **GitHub Actions** pe chalta hai aur dashboard **GitHub Pages** pe. Dono free hain. Bas Claude API ka kharcha lagta hai (neeche dekho).
+**Hosting:** the simulation runs on **GitHub Actions** and the dashboard on **GitHub Pages**, both free. The only cost is the Claude API (see below).
 
 ---
 
 ## Setup
 
-### 1. Keys
-- **Odds API (free):** https://the-odds-api.com se free plan lo (500 credits/month)
-- **Claude API (paid):** https://console.anthropic.com se API key lo aur thoda credit daalo
+### 1. Get API keys
+- **The Odds API (free):** sign up at https://the-odds-api.com (500 credits/month)
+- **Claude API (paid):** create a key at https://console.anthropic.com and add some credit
 
-### 2. GitHub secrets
-Repo kholo → **Settings → Secrets and variables → Actions → New repository secret**:
+### 2. Add them as GitHub secrets
+In the repo: **Settings → Secrets and variables → Actions → New repository secret**
 - `ODDS_API_KEY`
 - `ANTHROPIC_API_KEY`
 
-### 3. Dashboard on karo
-**Settings → Pages → Deploy from a branch → `main` / `/docs`** → Save. Dashboard yahan khulega: `https://<username>.github.io/<repo>/`
+### 3. Turn on the dashboard
+**Settings → Pages → Deploy from a branch → `main` / `/docs`** → Save. The dashboard will be at `https://<username>.github.io/<repo>/`
 
-### 4. Pehla run
-**Actions → Betting simulation → Run workflow**. Iske baad ye roz **11:00 AM IST** pe khud chalega.
+### 4. First run
+**Actions → Betting simulation → Run workflow**. After that it runs automatically every day at **11:00 AM IST**.
 
 ---
 
-## Kharcha aur settings (Settings → Secrets and variables → Actions → **Variables**)
+## Cost and settings
 
-| Variable | Default | Matlab |
+Set these in **Settings → Secrets and variables → Actions → Variables**:
+
+| Variable | Default | What it does |
 |---|---|---|
-| `CLAUDE_MODEL` | `claude-opus-5-5` | Sabse achhi analysis. Sasta chahiye toh `claude-sonnet-5-5` (~aadha kharcha) ya `claude-haiku-5-5` (bahut sasta, lekin kamzor analysis) |
-| `MAX_ANALYSES_PER_RUN` | `6` | Roz kitne matches research honge. Kharcha isi pe sabse zyada depend karta hai |
-| `PICKER` | `analyst` | `value` = bina AI ka free odds-model |
+| `CLAUDE_MODEL` | `claude-opus-5-5` | Best analysis. Cheaper options: `claude-sonnet-5-5` (about half the cost) or `claude-haiku-5-5` (much cheaper, weaker analysis) |
+| `MAX_ANALYSES_PER_RUN` | `6` | Matches researched per day. This is the main cost driver |
+| `PICKER` | `analyst` | Set to `value` for the free odds-only model (no AI) |
 
-**Andaaza (Opus):** ek match ki research ~$0.2-0.4 ki padti hai (web search + tokens). 6 matches/din pe ~$1-2/din. Pehle kuch din Console mein asli kharcha dekh lena.
+**Rough estimate (Opus):** about $0.20–0.40 per match researched (web search plus tokens), so roughly $1–2 per day at 6 matches. Check your actual spend in the Anthropic Console for the first few days.
 
-Baaki saare rules `sim/config.py` mein hain: 70% threshold, stake %, max ₹50 per bet, roz max 5 bets.
+All other rules live in `sim/config.py`: the 70% threshold, stake %, max ₹50 per bet and max 5 bets per day.
 
-API credits: odds roz ~6 credits + results ~2 credits per sport. Mahine mein ~400 credits lagte hain, aur free limit 500 hai.
+Odds API credits: about 6 per day for odds plus 2 per sport for results, roughly 400 a month. The free limit is 500.
 
-## Laptop pe
+## Run locally
 ```bash
-ODDS_API_KEY=xxx ANTHROPIC_API_KEY=yyy python3 -m sim.run   # ek run
-python3 -m unittest discover tests                          # tests (keys nahi chahiye)
+ODDS_API_KEY=xxx ANTHROPIC_API_KEY=yyy python3 -m sim.run   # one run
+python3 -m unittest discover tests                          # tests (no keys needed)
 ```
-Dashboard dekhne ke liye `start-dashboard.command` pe double-click karo.
+To view the dashboard locally, double-click `start-dashboard.command`.
 
-## Dhyaan rakhne wali baatein
-- Ye sirf simulation hai. Achhe results bhi asli betting mein profit ki guarantee nahi hain.
-- **Cricket:** zyada runs wali team ko winner maana jaata hai. DLS/no-result wale matches galat settle ho sakte hain. Tie hone pe bet void hoti hai.
-- 5 din tak result na mile toh bet void ho jaati hai.
-- 30+ bets ke baad hi win rate aur ROI pe bharosa karna.
-- Public repo mein bets ka data sabko dikhta hai. Usme koi personal jaankari nahi hai.
+## Limitations
+- This is a simulation only. Good results here are no guarantee of real-world profit.
+- **Cricket:** the team with more runs is treated as the winner, so DLS or no-result matches can settle wrongly. Ties are voided.
+- Bets with no result 5 days after the start are voided.
+- Don't trust the win rate or ROI until there are 30+ settled bets.
+- In a public repo, the bet data is visible to everyone. It contains no personal information.

@@ -50,7 +50,7 @@ def main():
     results = {}
     for key in pending_keys:
         if not credits_ok(api, 2):
-            notes.append("credits kam, settlement baad mein")
+            notes.append("low API credits, settlement postponed")
             break
         try:
             for r in api.scores(key, days_from=3):
@@ -68,7 +68,7 @@ def main():
     events, upcoming = {}, []
     for key in sport_keys:
         if not credits_ok(api, 1):
-            notes.append("credits kam, odds skip")
+            notes.append("low API credits, odds skipped")
             break
         try:
             data = api.odds(key, config.ODDS_REGIONS)
@@ -85,7 +85,7 @@ def main():
 
     mode = config.PICKER
     if mode == "analyst" and not os.getenv("ANTHROPIC_API_KEY", "").strip():
-        notes.append("ANTHROPIC_API_KEY nahi mili, isliye value model use hua")
+        notes.append("ANTHROPIC_API_KEY missing, used the value model instead")
         mode = "value"
 
     picks = []
@@ -145,7 +145,7 @@ def main():
             ledger["bets"].append(bet)
             placed += 1
     if bal < config.BUST_BELOW:
-        notes.append("BUST: balance bahut kam, nayi bets band")
+        notes.append("BUST: balance too low, no new bets")
 
     bet_by_match = {b["match_id"]: b["id"] for b in ledger["bets"]}
     for u in upcoming:
