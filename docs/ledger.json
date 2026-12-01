@@ -4,6 +4,18 @@
  "bets": [],
  "runs": [
   {
+   "time": "2026-12-02 01:57",
+   "kind": "picks",
+   "settled": 0,
+   "new_bets": 0,
+   "balance": 1000.0,
+   "matches_seen": 11,
+   "analysed": 0,
+   "credits_remaining": 474,
+   "picker": "gemini",
+   "note": "analysis failed for Liverpool vs Sunderland (Gemini 404 (This model models/gemini-2.5-flash is no longer available to new users. Please update your)); analysis failed for Barcelona vs Atlético Madrid (Gemini 404 (This model models/gemini-2.5-flash is no longer available to new users. Please update your)); analysis failed for Real Sociedad vs Real Madrid (Gemini 404 (This model models/gemini-2.5-flash is no longer available to new users. Please update your)); analysis failed for Chelsea vs Crystal Palace (Gemini 404 (This model models/gemini-2.5-flash is no longer available to new users. Please update your)); analysis failed for Manchester City vs Leeds United (Gemini 404 (This model models/gemini-2.5-flash is no longer available to new users. Please update your)); analysis failed for Australia vs England (Gemini 404 (This model models/gemini-2.5-flash is no longer available to new users. Please update your))"
+  },
+  {
    "time": "2026-12-01 22:50",
    "kind": "picks",
    "settled": 0,

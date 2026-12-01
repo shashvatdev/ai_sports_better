@@ -1,28 +1,8 @@
 {
- "generated": "2026-12-01 22:50",
+ "generated": "2026-12-02 01:57",
  "picker": "gemini",
- "credits_remaining": 484,
+ "credits_remaining": 474,
  "matches": [
-  {
-   "id": "c7aff6bfea3ca1c4b177694977831b85",
-   "sport": "Football",
-   "league": "EPL",
-   "match": "Coventry City vs Ipswich Town",
-   "start": "2026-12-02 01:30",
-   "probs": {
-    "Ipswich Town": 0.3321,
-    "Draw": 0.2762,
-    "Coventry City": 0.3917
-   },
-   "offered": {
-    "Ipswich Town": 3.03,
-    "Draw": 3.6,
-    "Coventry City": 2.54
-   },
-   "n_books": 25,
-   "bet": null,
-   "analysis": null
-  },
   {
    "id": "1c17267f77d11a1f1d72fe83ae1fd092",
    "sport": "Cricket",
@@ -30,12 +10,12 @@
    "match": "Australia vs England",
    "start": "2026-12-02 13:45",
    "probs": {
-    "England": 0.494,
-    "Australia": 0.506
+    "Australia": 0.5192,
+    "England": 0.4808
    },
    "offered": {
-    "England": 2.08,
-    "Australia": 1.94
+    "Australia": 1.9,
+    "England": 2.08
    },
    "n_books": 9,
    "bet": null,
@@ -48,14 +28,14 @@
    "match": "Real Sociedad vs Real Madrid",
    "start": "2026-12-02 23:30",
    "probs": {
-    "Draw": 0.176,
-    "Real Madrid": 0.6743,
-    "Real Sociedad": 0.1497
+    "Real Sociedad": 0.1501,
+    "Draw": 0.175,
+    "Real Madrid": 0.6749
    },
    "offered": {
-    "Draw": 5.7,
-    "Real Madrid": 1.45,
-    "Real Sociedad": 7.0
+    "Real Sociedad": 7.0,
+    "Draw": 5.9,
+    "Real Madrid": 1.45
    },
    "n_books": 20,
    "bet": null,
@@ -68,14 +48,14 @@
    "match": "Chelsea vs Crystal Palace",
    "start": "2026-12-03 01:00",
    "probs": {
-    "Crystal Palace": 0.1824,
-    "Draw": 0.2104,
-    "Chelsea": 0.6072
+    "Chelsea": 0.6072,
+    "Draw": 0.2105,
+    "Crystal Palace": 0.1823
    },
    "offered": {
-    "Crystal Palace": 5.7,
+    "Chelsea": 1.63,
     "Draw": 4.8,
-    "Chelsea": 1.63
+    "Crystal Palace": 5.7
    },
    "n_books": 24,
    "bet": null,
@@ -88,14 +68,14 @@
    "match": "Hull City vs Nottingham Forest",
    "start": "2026-12-03 01:00",
    "probs": {
-    "Hull City": 0.2454,
+    "Hull City": 0.2449,
     "Draw": 0.2684,
-    "Nottingham Forest": 0.4862
+    "Nottingham Forest": 0.4866
    },
    "offered": {
     "Hull City": 4.1,
     "Draw": 3.7,
-    "Nottingham Forest": 2.04
+    "Nottingham Forest": 2.02
    },
    "n_books": 24,
    "bet": null,
@@ -108,14 +88,14 @@
    "match": "Manchester City vs Leeds United",
    "start": "2026-12-03 01:00",
    "probs": {
-    "Leeds United": 0.1969,
-    "Manchester City": 0.5767,
-    "Draw": 0.2265
+    "Manchester City": 0.5805,
+    "Draw": 0.2262,
+    "Leeds United": 0.1933
    },
    "offered": {
-    "Leeds United": 5.3,
-    "Manchester City": 1.72,
-    "Draw": 4.4
+    "Manchester City": 1.7,
+    "Draw": 4.4,
+    "Leeds United": 5.3
    },
    "n_books": 24,
    "bet": null,
@@ -128,14 +108,14 @@
    "match": "Liverpool vs Sunderland",
    "start": "2026-12-03 01:00",
    "probs": {
-    "Sunderland": 0.0992,
-    "Liverpool": 0.7334,
-    "Draw": 0.1674
+    "Liverpool": 0.7348,
+    "Draw": 0.1671,
+    "Sunderland": 0.0981
    },
    "offered": {
-    "Sunderland": 11.0,
     "Liverpool": 1.33,
-    "Draw": 6.2
+    "Draw": 6.2,
+    "Sunderland": 11.0
    },
    "n_books": 24,
    "bet": null,
@@ -148,14 +128,14 @@
    "match": "Brentford vs Arsenal",
    "start": "2026-12-03 01:45",
    "probs": {
+    "Brentford": 0.2499,
     "Draw": 0.2615,
-    "Brentford": 0.2458,
-    "Arsenal": 0.4927
+    "Arsenal": 0.4886
    },
    "offered": {
-    "Draw": 3.75,
     "Brentford": 4.1,
-    "Arsenal": 2.04
+    "Draw": 3.75,
+    "Arsenal": 2.02
    },
    "n_books": 24,
    "bet": null,
@@ -168,13 +148,13 @@
    "match": "Aston Villa vs Everton",
    "start": "2026-12-03 01:45",
    "probs": {
-    "Draw": 0.2579,
-    "Aston Villa": 0.4869,
-    "Everton": 0.2552
+    "Aston Villa": 0.4867,
+    "Draw": 0.2583,
+    "Everton": 0.255
    },
    "offered": {
-    "Draw": 3.85,
     "Aston Villa": 2.02,
+    "Draw": 3.8,
     "Everton": 4.0
    },
    "n_books": 24,
@@ -188,14 +168,14 @@
    "match": "Bournemouth vs Brighton and Hove Albion",
    "start": "2026-12-03 01:45",
    "probs": {
-    "Draw": 0.2657,
-    "Brighton and Hove Albion": 0.2939,
-    "Bournemouth": 0.4404
+    "Bournemouth": 0.4413,
+    "Draw": 0.2643,
+    "Brighton and Hove Albion": 0.2944
    },
    "offered": {
-    "Draw": 3.8,
-    "Brighton and Hove Albion": 3.5,
-    "Bournemouth": 2.23
+    "Bournemouth": 2.23,
+    "Draw": 3.85,
+    "Brighton and Hove Albion": 3.5
    },
    "n_books": 24,
    "bet": null,
@@ -208,14 +188,14 @@
    "match": "Newcastle United vs Manchester United",
    "start": "2026-12-03 01:45",
    "probs": {
-    "Draw": 0.2495,
-    "Newcastle United": 0.4144,
-    "Manchester United": 0.3361
+    "Newcastle United": 0.4137,
+    "Draw": 0.2499,
+    "Manchester United": 0.3364
    },
    "offered": {
+    "Newcastle United": 2.4,
     "Draw": 4.0,
-    "Newcastle United": 2.38,
-    "Manchester United": 2.96
+    "Manchester United": 3.0
    },
    "n_books": 24,
    "bet": null,
@@ -228,14 +208,14 @@
    "match": "Barcelona vs Atlético Madrid",
    "start": "2026-12-03 02:00",
    "probs": {
-    "Barcelona": 0.6816,
-    "Atlético Madrid": 0.1479,
-    "Draw": 0.1705
+    "Barcelona": 0.6824,
+    "Draw": 0.1705,
+    "Atlético Madrid": 0.1471
    },
    "offered": {
     "Barcelona": 1.44,
-    "Atlético Madrid": 7.0,
-    "Draw": 6.0
+    "Draw": 6.0,
+    "Atlético Madrid": 7.0
    },
    "n_books": 19,
    "bet": null,
