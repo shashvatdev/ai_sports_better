@@ -122,6 +122,11 @@ def main():
                  "start": ist(parse_iso(ev["commence_time"])), "probs": {}, "offered": {}, "n_books": 0}
         if c:
             probs, offered, n = c
+            # Always show outcomes as home, draw, away (consensus() returns them in arbitrary order)
+            order = [x for x in (ev["home_team"], "Draw", ev["away_team"]) if x in probs] + \
+                    [x for x in probs if x not in (ev["home_team"], "Draw", ev["away_team"])]
+            probs = {k: probs[k] for k in order}
+            offered = {k: offered[k] for k in order}
             entry.update(probs={k: round(v, 4) for k, v in probs.items()},
                          offered={k: v["price"] for k, v in offered.items()}, n_books=n)
             if ev["id"] not in already:

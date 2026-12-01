@@ -288,3 +288,18 @@ class GeminiTwoStepTests(unittest.TestCase):
             self.assertIsNone(gemini_analyst.analyse(AnalystTests().cand(), "key"))
         self.assertIn("Gemini 400", gemini_analyst.LAST_ERROR)
         self.assertIn("grounding", gemini_analyst.LAST_ERROR)
+
+
+class OrderTests(unittest.TestCase):
+    def test_outcomes_home_draw_away(self):
+        books = {f"b{i}": {"B": 3.6, "Draw": 3.4, "A": 2.0} for i in range(5)}
+        evs = [event("m1", "A", "B", NOW + timedelta(hours=6), books)]
+        with tempfile.TemporaryDirectory() as d:
+            with mock.patch.object(run, "LEDGER", Path(d) / "l.json"), mock.patch.object(run, "UPCOMING", Path(d) / "u.json"), \
+                 mock.patch.object(run, "OddsAPI", lambda k: FakeAPI(evs)), mock.patch.object(run.config, "PICKER", "value"), \
+                 mock.patch.object(run, "datetime", wraps=datetime) as dt:
+                dt.now.return_value = NOW
+                run.main()
+            u = json.loads((Path(d) / "u.json").read_text())
+        self.assertEqual(list(u["matches"][0]["probs"]), ["A", "Draw", "B"])
+        self.assertEqual(list(u["matches"][0]["offered"]), ["A", "Draw", "B"])

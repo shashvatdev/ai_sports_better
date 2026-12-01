@@ -53,7 +53,7 @@ if PICKER == "analyst":   # old name for the Claude picker
     PICKER = "claude"
 CLAUDE_MODEL = os.getenv("CLAUDE_MODEL", "").strip() or "claude-opus-5-5"
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "").strip() or "gemini-2.5-flash"
-GEMINI_PAUSE_SECONDS = 8   # gap between Gemini calls to stay under free-tier rate limits
+GEMINI_PAUSE_SECONDS = 12  # gap between Gemini calls to stay under free-tier rate limits
 
 # Analyst settings
 MAX_ANALYSES_PER_RUN = int(os.getenv("MAX_ANALYSES_PER_RUN", "") or 8)   # matches researched per day (cost driver)
