@@ -11,9 +11,8 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from . import config
-from .ledger import (balances, bets_placed_on, ist, make_bet, new_ledger, parse_iso,
-                     settle_from_results)
-from .model import consensus, value_pick
+from .ledger import balances, ist, make_bet, new_ledger, parse_iso, settle_from_results
+from .model import consensus, favourite_pick
 from .odds_api import OddsAPI
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -84,8 +83,6 @@ def main():
 
     # 2) Fetch odds and place new bets
     bal, _, _ = balances(ledger)
-    today = ist(now)[:10]
-    slots = max(0, config.MAX_BETS_PER_DAY - bets_placed_on(ledger, today))
     already = {b["match_id"] for b in ledger["bets"]}
     window_end = now + timedelta(hours=config.BET_WINDOW_HOURS)
     events, upcoming = {}, []
@@ -112,7 +109,7 @@ def main():
         notes.append(f"{key_env} missing, used the value model instead")
         mode = "value"
 
-    picks = []
+    picks = {}        # match_id -> pick; every match with odds gets exactly one
     candidates = []
     analyses = {}
     for ev in events.values():
@@ -133,62 +130,64 @@ def main():
                 candidates.append({"match_id": ev["id"], "match": entry["match"], "league": entry["league"],
                                    "sport": entry["sport"],
                                    "start": entry["start"], "probs": probs, "offered": offered})
-                if mode == "value":
-                    p = value_pick(ev)
-                    if p:
-                        p["match_id"] = ev["id"]
-                        p["model"] = "value"
-                        picks.append(p)
+                # Default pick: the bookmakers' favourite. The AI below replaces it where it researches.
+                p = favourite_pick(ev)
+                if p:
+                    p["match_id"] = ev["id"]
+                    p["model"] = "market"
+                    picks[ev["id"]] = p
         upcoming.append(entry)
 
-    if mode in ("gemini", "claude") and slots and bal >= config.BUST_BELOW:
-        from .analyst import decide
+    if mode in ("gemini", "claude") and candidates and bal >= config.BUST_BELOW:
         if mode == "gemini":
             from . import gemini_analyst
             gkey = os.getenv("GEMINI_API_KEY", "").strip()
             analyse = lambda c: gemini_analyst.analyse(c, gkey)  # noqa: E731
         else:
             from .analyst import analyse
-        shortlist = [c for c in candidates if max(c["probs"].values()) >= config.SHORTLIST_MIN_FAV_PROB]
-        shortlist.sort(key=lambda c: max(c["probs"].values()), reverse=True)
-        for i, c in enumerate(shortlist[: config.MAX_ANALYSES_PER_RUN]):
-            if len(picks) >= slots:
-                break
+        # Research the soonest matches first (freshest team news); the rest bet the favourite.
+        order = sorted(candidates, key=lambda c: c["start"])
+        for i, c in enumerate(order[: config.MAX_ANALYSES_PER_RUN]):
             if mode == "gemini" and i:
                 time.sleep(config.GEMINI_PAUSE_SECONDS)
             print(f"Analysing {c['match']} ...")
             a = analyse(c)
             if not a:
                 why = getattr(gemini_analyst, "LAST_ERROR", "") if mode == "gemini" else ""
-                notes.append(f"analysis failed for {c['match']}" + (f" ({why})" if why else ""))
+                notes.append(f"analysis failed for {c['match']}, bet the favourite" + (f" ({why})" if why else ""))
                 continue
-            ok, why = decide(a, c)
-            a["decision"] = "BET" if ok else "NO BET"
-            a["no_bet_reason"] = why
+            a["decision"] = "BET"
+            a["no_bet_reason"] = ""
             analyses[c["match_id"]] = a
-            if ok:
-                price = c["offered"][a["pick"]]["price"]
-                picks.append({"match_id": c["match_id"], "pick": a["pick"], "odds": round(price, 2),
-                              "prob": a["win_probability"], "edge": round(a["win_probability"] * price - 1, 4),
-                              "market_prob": round(c["probs"][a["pick"]], 4), "confidence": a["confidence"],
-                              "reason": a["summary"], "model": mode, "analysis": a})
-        picks.sort(key=lambda p: p["prob"], reverse=True)
-    else:
-        picks.sort(key=lambda p: p.get("edge") or 0, reverse=True)
+            price = c["offered"][a["pick"]]["price"]
+            p = a["win_probability"]
+            picks[c["match_id"]] = {"match_id": c["match_id"], "pick": a["pick"], "odds": round(price, 2),
+                                    "prob": p, "edge": round(p * price - 1, 4),
+                                    "market_prob": round(c["probs"][a["pick"]], 4), "confidence": a["confidence"],
+                                    "reason": a["summary"], "model": mode, "analysis": a}
+        if len(order) > config.MAX_ANALYSES_PER_RUN:
+            notes.append(f"{len(order) - config.MAX_ANALYSES_PER_RUN} matches bet on the bookmakers' favourite "
+                         f"without AI research")
+
+    # Place one bet per match, soonest kick-off first
+    picks = sorted(picks.values(), key=lambda p: events[p["match_id"]]["commence_time"])
     placed = 0
     for p in picks:
-        if placed >= slots:
-            break
         bet = make_bet(ledger, events[p["match_id"]], p, now)
         if bet:
             ledger["bets"].append(bet)
             placed += 1
+        elif bal >= config.BUST_BELOW:
+            ev = events[p["match_id"]]
+            notes.append(f"not enough free balance to bet on {ev['home_team']} vs {ev['away_team']}")
     if bal < config.BUST_BELOW:
         notes.append("BUST: balance too low, no new bets")
 
-    bet_by_match = {b["match_id"]: b["id"] for b in ledger["bets"]}
+    bet_by_match = {b["match_id"]: b for b in ledger["bets"]}
     for u in upcoming:
-        u["bet"] = bet_by_match.get(u["id"])
+        b = bet_by_match.get(u["id"])
+        u["bet"] = b["id"] if b else None
+        u["pick"] = b["pick"] if b else None
         u["analysis"] = analyses.get(u["id"])
     upcoming.sort(key=lambda u: u["start"])
 

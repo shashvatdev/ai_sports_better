@@ -3,7 +3,7 @@
 For each shortlisted match Claude researches recent form, home/away record, head to
 head, injuries and suspensions, the expected starting XI / playing XI, bench and
 rotation, key players' form and match context, then calls `submit_analysis` with a
-structured report. The bet decision itself is made in code (see decide()).
+structured report. A bet is always placed on the pick: there are no thresholds.
 """
 from . import config
 
@@ -14,7 +14,7 @@ ANALYSIS_TOOL = {
     "input_schema": {
         "type": "object",
         "properties": {
-            "pick": {"type": "string", "description": "Exactly one of the outcome names given."},
+            "pick": {"type": "string", "description": "Exactly one of the outcome names given: the one most likely to happen."},
             "win_probability": {"type": "number", "description": "Your honest probability (0-1) that the pick wins."},
             "confidence": {"type": "string", "enum": ["Low", "Medium", "High"]},
             "summary": {"type": "string", "description": "2-3 sentence verdict in plain English."},
@@ -43,8 +43,9 @@ ANALYSIS_TOOL = {
 }
 
 SYSTEM = """You are a professional sports betting analyst running a virtual-money simulation.
-The goal is to WIN the bets that get placed, so be strict and honest: a bet is only placed when
-the evidence clearly points one way. Inflated probabilities lose money.
+A bet is placed on EVERY match, always on your pick, so the pick must be the single outcome
+most likely to happen (highest real probability), not the one with the best odds or value.
+The goal is to win as many bets as possible. Be honest and calibrated with win_probability.
 
 For the match given, research using what you have (prefer the latest news, official team news,
 lineup and injury reports, recent results):
@@ -127,20 +128,3 @@ def _clean(a, c):
     a["risks"] = [str(r)[:300] for r in a.get("risks", [])][:6]
     a["model"] = config.CLAUDE_MODEL
     return a
-
-
-def decide(analysis, candidate):
-    """Apply the 'only bet when it looks like a winner' rules. Returns (bet?, reason)."""
-    pick = analysis["pick"]
-    p = analysis["win_probability"]
-    odds = candidate["offered"][pick]["price"]
-    market = candidate["probs"][pick]
-    if analysis["confidence"] == "Low":
-        return False, "AI confidence is Low"
-    if p < config.MIN_WIN_PROB:
-        return False, f"Win chance {p:.0%} is below the {config.MIN_WIN_PROB:.0%} threshold"
-    if p - market > config.MAX_OVER_MARKET:
-        return False, f"AI ({p:.0%}) is far more optimistic than the market ({market:.0%}), too risky"
-    if p * odds < 1.0:
-        return False, f"Odds of {odds:.2f} are too low: even at a {p:.0%} win chance this loses money long-term"
-    return True, ""

@@ -33,28 +33,24 @@ class ModelTests(unittest.TestCase):
         self.assertEqual(n, 5)
         self.assertEqual(offered["A"]["price"], 2.3)  # second-best price
 
-    def test_value_pick_found(self):
-        p = model.value_pick(event("e", "A", "B", NOW, VALUE_BOOKS))
-        self.assertEqual(p["pick"], "A")
-        self.assertGreaterEqual(p["edge"], config.MIN_EDGE)
+    def test_favourite_always_picked(self):
+        p = model.favourite_pick(event("e", "A", "B", NOW, NO_VALUE_BOOKS))
+        self.assertEqual(p["pick"], "A")          # highest probability, even with no value
+        self.assertEqual(p["confidence"], "Medium")
 
-    def test_no_value_no_pick(self):
-        self.assertIsNone(model.value_pick(event("e", "A", "B", NOW, NO_VALUE_BOOKS)))
+    def test_single_book_is_enough(self):
+        p = model.favourite_pick(event("e", "A", "B", NOW, {"b1": {"A": 4.0, "Draw": 3.5, "B": 1.9}}))
+        self.assertEqual(p["pick"], "B")
 
-    def test_too_few_books(self):
-        self.assertIsNone(model.consensus(event("e", "A", "B", NOW, {"b1": FAIR, "b2": FAIR})))
-
-    def test_best_price_outlier_ignored(self):
-        # A single book with a big outlier should not create a bet (second-best price used).
-        books = {**NO_VALUE_BOOKS, "odd": {**FAIR, "A": 3.0}}
-        self.assertIsNone(model.value_pick(event("e", "A", "B", NOW, books)))
+    def test_no_odds_no_pick(self):
+        self.assertIsNone(model.favourite_pick(event("e", "A", "B", NOW, {})))
 
 
 class LedgerTests(unittest.TestCase):
     def setUp(self):
         self.led = L.new_ledger()
         ev = event("e1", "A", "B", NOW + timedelta(hours=5), VALUE_BOOKS)
-        pick = model.value_pick(ev)
+        pick = model.favourite_pick(ev)
         self.bet = L.make_bet(self.led, ev, pick, NOW)
         self.led["bets"].append(self.bet)
 
@@ -114,7 +110,7 @@ class EndToEndTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             led_path, up_path = Path(d) / "ledger.json", Path(d) / "upcoming.json"
             evs = [event("m1", "A", "B", NOW + timedelta(hours=6), VALUE_BOOKS),
-                   event("m2", "C", "D", NOW + timedelta(hours=7), NO_VALUE_BOOKS)]
+                   event("m2", "C", "D", NOW + timedelta(hours=7), {f"b{i}": {"C": 2.0, "Draw": 3.4, "D": 3.6} for i in range(5)})]
             for e in evs:
                 e.pop("sport_key"); e.pop("sport_title")  # the real API response has these differently
             with mock.patch.object(run, "LEDGER", led_path), mock.patch.object(run, "UPCOMING", up_path), \
@@ -123,11 +119,12 @@ class EndToEndTests(unittest.TestCase):
                 dt.now.return_value = NOW
                 run.main()
             led = json.loads(led_path.read_text())
-            self.assertEqual(len(led["bets"]), 1)
-            self.assertEqual(led["bets"][0]["pick"], "A")
+            self.assertEqual(len(led["bets"]), 2)      # every match gets a bet
+            self.assertEqual([b["pick"] for b in led["bets"]], ["A", "C"])
             up = json.loads(up_path.read_text())
             self.assertEqual(len(up["matches"]), 2)
             self.assertEqual(up["matches"][0]["bet"], "B0001")
+            self.assertEqual(up["matches"][1]["pick"], "C")
 
             # Next day: m1 finished 2-0 for A -> won; m1 not bet again.
             later = NOW + timedelta(days=1)
@@ -157,23 +154,41 @@ class AnalystTests(unittest.TestCase):
     def a(self, p, conf="High"):
         return {"pick": "A", "win_probability": p, "confidence": conf}
 
-    def test_bet_when_strong(self):
-        from sim.analyst import decide
-        self.assertTrue(decide(self.a(0.76), self.cand())[0])
+    def test_many_matches_all_bet(self):
+        evs = [event(f"m{i}", f"H{i}", f"A{i}", NOW + timedelta(hours=2 + i),
+                     {f"b{j}": {f"H{i}": 2.0, "Draw": 3.4, f"A{i}": 3.6} for j in range(5)}) for i in range(12)]
+        with tempfile.TemporaryDirectory() as d:
+            led_path, up_path = Path(d) / "ledger.json", Path(d) / "upcoming.json"
+            with mock.patch.object(run, "LEDGER", led_path), mock.patch.object(run, "UPCOMING", up_path), \
+                 mock.patch.object(run, "OddsAPI", lambda k: FakeAPI(evs)), \
+                 mock.patch.object(run.config, "PICKER", "value"), \
+                 mock.patch.object(run, "datetime", wraps=datetime) as dt:
+                dt.now.return_value = NOW
+                run.main()
+            led = json.loads(led_path.read_text())
+        self.assertEqual(len(led["bets"]), 12)
+        self.assertTrue(all(b["pick"].startswith("H") for b in led["bets"]))
 
-    def test_no_bet_when_weak_or_low_conf(self):
-        from sim.analyst import decide
-        self.assertFalse(decide(self.a(0.55), self.cand())[0])
-        self.assertFalse(decide(self.a(0.80, "Low"), self.cand())[0])
-
-    def test_no_bet_when_overconfident(self):
-        from sim.analyst import decide
-        self.assertFalse(decide(self.a(0.95), self.cand())[0])
-
-    def test_no_bet_when_odds_too_low(self):
-        from sim.analyst import decide
-        c = self.cand(); c["offered"]["A"]["price"] = 1.2
-        self.assertFalse(decide(self.a(0.78), c)[0])
+    def test_weak_ai_pick_still_bet_and_failed_analysis_uses_favourite(self):
+        evs = [event("m1", "A", "B", NOW + timedelta(hours=6), {f"b{i}": {"A": 1.45, "Draw": 4.6, "B": 7.0} for i in range(5)}),
+               event("m2", "C", "D", NOW + timedelta(hours=7), {f"b{i}": {"C": 3.0, "Draw": 3.2, "D": 2.4} for i in range(5)})]
+        weak = {"pick": "A", "win_probability": 0.41, "confidence": "Low", "summary": "s",
+                "factors": {}, "risks": [], "sources": [], "model": "test"}
+        with tempfile.TemporaryDirectory() as d:
+            led_path, up_path = Path(d) / "ledger.json", Path(d) / "upcoming.json"
+            with mock.patch.object(run, "LEDGER", led_path), mock.patch.object(run, "UPCOMING", up_path), \
+                 mock.patch.object(run, "OddsAPI", lambda k: FakeAPI(evs)), \
+                 mock.patch.object(run.config, "PICKER", "claude"), \
+                 mock.patch.dict("os.environ", {"ANTHROPIC_API_KEY": "x"}), \
+                 mock.patch("sim.analyst.analyse", lambda c: dict(weak) if c["match_id"] == "m1" else None), \
+                 mock.patch.object(run, "datetime", wraps=datetime) as dt:
+                dt.now.return_value = NOW
+                run.main()
+            led = json.loads(led_path.read_text())
+        bets = {b["match_id"]: b for b in led["bets"]}
+        self.assertEqual(bets["m1"]["model"], "claude")
+        self.assertEqual(bets["m2"]["pick"], "D")
+        self.assertEqual(bets["m2"]["model"], "market")
 
     def test_analyst_run_places_bet(self):
         evs = [event("m1", "A", "B", NOW + timedelta(hours=6),
@@ -310,7 +325,7 @@ class SettleOnlyTests(unittest.TestCase):
     def test_settle_mode_skips_odds_and_waits_for_match_end(self):
         led = L.new_ledger()
         ev = event("e1", "A", "B", NOW + timedelta(hours=1), VALUE_BOOKS)
-        led["bets"].append(L.make_bet(led, ev, model.value_pick(ev), NOW))
+        led["bets"].append(L.make_bet(led, ev, model.favourite_pick(ev), NOW))
         scores = [{"id": "e1", "completed": True, "scores": [{"name": "A", "score": "3"}, {"name": "B", "score": "0"}]}]
         with tempfile.TemporaryDirectory() as d:
             led_path = Path(d) / "ledger.json"

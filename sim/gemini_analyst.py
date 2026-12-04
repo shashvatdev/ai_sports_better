@@ -6,7 +6,7 @@ new users, so it's opt-in (GEMINI_GROUNDING=1, needs a billing-enabled Gemini pr
 
 The model is discovered at run time: GEMINI_MODEL if set, otherwise the newest available Flash
 model. If a model is retired or has no free quota, the next candidate is tried automatically.
-Output matches sim/analyst.py, so the bet rules (analyst.decide) and dashboard are shared.
+Output matches sim/analyst.py, so the dashboard is shared.
 """
 import json
 import re
@@ -166,7 +166,7 @@ def _analyse_with(api_key, model, candidate, news):
     data = _call(api_key, model, {
         "systemInstruction": {"parts": [{"text": SYSTEM + ("" if config.GEMINI_GROUNDING else NEWS_RULES)}]},
         "contents": [{"role": "user", "parts": [{"text":
-            _prompt(candidate) + f"\n\n{material}\n\nReturn the analysis as JSON. The pick must be exactly one of: "
+            _prompt(candidate) + f"\n\n{material}\n\nReturn the analysis as JSON. The pick must be the most likely outcome, exactly one of: "
             f"{', '.join(outcomes)}. Keep each factor to 1-2 short sentences in plain English."}]}],
         "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json",
                              "responseSchema": _schema(outcomes)}})

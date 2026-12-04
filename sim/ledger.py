@@ -29,13 +29,10 @@ def balances(ledger):
 
 
 def stake_for(available, confidence):
+    """% of available balance, at least MIN_STAKE (so every match still gets a bet), at most MAX_STAKE."""
     stake = min(config.MAX_STAKE, available * config.STAKE_PCT.get(confidence, 2.0) / 100)
-    stake = round(stake, 2)
-    return stake if stake >= config.MIN_STAKE and stake <= available else 0.0
-
-
-def bets_placed_on(ledger, date_ist):
-    return sum(1 for b in ledger["bets"] if b["placed"].startswith(date_ist))
+    stake = round(max(stake, config.MIN_STAKE), 2)
+    return stake if stake <= available else 0.0
 
 
 def make_bet(ledger, event, pick, now):

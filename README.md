@@ -6,8 +6,8 @@ Every morning it:
 
 1. Settles yesterday's bets from real results (win = +, loss = −)
 2. Fetches odds for football and cricket matches in the next 24 hours
-3. Shortlists only matches with a clear favourite
-4. **Has an AI research each shortlisted match**: the latest Google News headlines for the match and both teams are collected (free, no key), and Google Gemini reads them (free tier) to assess:
+3. Places a bet on **every** match that has odds, always on the most probable outcome
+4. **Has an AI research the soonest matches** (up to `MAX_ANALYSES_PER_RUN`): the latest Google News headlines for the match and both teams are collected (free, no key), and Google Gemini reads them (free tier) to assess:
    - recent form
    - home/away record
    - head-to-head
@@ -16,14 +16,10 @@ Every morning it:
    - bench depth and rotation
    - key players' form
    - match context
-5. Places a bet only when all of these hold:
-   - the AI rates the pick at **≥ 60%** to win
-   - confidence is Medium or High
-   - the AI is no more than 15 points more optimistic than the market
-   - the odds still pay off long-term at that win chance
+5. Bets the AI's pick (the result it rates most likely) on researched matches, and the bookmakers' favourite on the rest. No thresholds, no daily limit: every match gets a bet
 6. Shows everything on a sportsbook-style dashboard: every match analysis, the AI's picks, a bet slip, results and wallet growth
 
-> No AI can win every bet. This system is deliberately selective to keep the win rate high. Favourites pay low odds, though, so a high win rate does not automatically mean profit. The dashboard shows win rate and ROI separately.
+> No AI can win every bet. This system bets every match on the most likely result. Favourites pay low odds, so a decent win rate does not automatically mean profit. The dashboard shows win rate and ROI separately.
 
 **Hosting:** the simulation runs on **GitHub Actions** and the dashboard on **GitHub Pages**. With the default Gemini model, everything is free.
 
@@ -60,11 +56,11 @@ Set these in **Settings → Secrets and variables → Actions → Variables**:
 | `GEMINI_MODEL` | *(empty = auto)* | Leave empty: the newest available Flash model is picked each run, and retired models are skipped automatically |
 | `GEMINI_GROUNDING` | *(off)* | Set to `1` to let Gemini use Google Search itself. Needs billing enabled on your Gemini project (Google gives a monthly free allowance of searches) |
 | `CLAUDE_MODEL` | `claude-opus-5-5` | Used only when `PICKER=claude`. Cheaper: `claude-sonnet-5-5` or `claude-haiku-5-5` |
-| `MAX_ANALYSES_PER_RUN` | `6` | Matches researched per day |
+| `MAX_ANALYSES_PER_RUN` | `15` | Matches researched by the AI per run (the rest still get a bet, on the favourite) |
 
 **Cost:** with Gemini on the free tier, nothing. Research comes from Google News headlines, so no paid search is needed. Free-tier limits are set by Google and can change. Note that on the free tier Google may use API inputs to improve its models (the bet data here contains no personal information). With `PICKER=claude`, expect roughly $0.20–0.40 per match researched on Opus.
 
-All other rules live in `sim/config.py`: the 60% threshold, stake %, max ₹50 per bet and max 5 bets per day.
+All other rules live in `sim/config.py`: stake % (1–3% of free balance by confidence), min ₹1 and max ₹50 per bet.
 
 Odds API credits: about 6 per day for odds plus 2 per sport for results, roughly 400 a month. The free limit is 500.
 

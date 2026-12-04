@@ -1,10 +1,9 @@
-"""Free 'value' model: compare an offered price against the bookmakers' consensus.
+"""Free market model: the bookmakers' consensus and their favourite for each match.
 
-For each match we strip the bookmaker margin from every bookmaker's prices, average
-the resulting probabilities (the consensus), and look at the price on offer. If
-consensus probability x price > 1 + MIN_EDGE, the bet has positive expected value
-by the market's own estimate. To avoid chasing one bookmaker's stale outlier, the
-price used is the second-best available, not the best.
+For each match we strip the bookmaker margin from every bookmaker's prices and average the
+resulting probabilities (the consensus). The outcome with the highest consensus probability
+is the most probable result, and that is the pick: every match gets a bet, no thresholds.
+To avoid one bookmaker's stale outlier, the price used is the second-best available.
 """
 from . import config
 
@@ -47,31 +46,26 @@ def consensus(event):
     return probs, offered, len(books)
 
 
-def confidence_for(edge):
-    if edge >= 0.08:
+def confidence_for(prob):
+    """Stake size bucket from the pick's win probability."""
+    if prob >= 0.65:
         return "High"
-    if edge >= 0.05:
+    if prob >= 0.45:
         return "Medium"
     return "Low"
 
 
-def value_pick(event):
-    """Best positive-value outcome for one event, or None."""
+def favourite_pick(event):
+    """The most probable outcome for one event (always a pick when it has odds), or None."""
     c = consensus(event)
     if not c:
         return None
     probs, offered, n_books = c
-    best = None
-    for name, p in probs.items():
-        price = offered[name]["price"]
-        if price > config.MAX_ODDS or p < config.MIN_PROB:
-            continue
-        edge = p * price - 1.0
-        if edge >= config.MIN_EDGE and (best is None or edge > best["edge"]):
-            best = {"pick": name, "odds": round(price, 2), "prob": round(p, 4), "edge": round(edge, 4),
-                    "bookmaker": offered[name]["bookmaker"], "n_books": n_books}
-    if best:
-        best["confidence"] = confidence_for(best["edge"])
-        best["reason"] = (f"Consensus of {best['n_books']} bookmakers gives a {best['prob']:.0%} chance; "
-                          f"at {best['odds']} odds ({best['bookmaker']}) the expected value is +{best['edge']:.1%}.")
-    return best
+    name = max(probs, key=probs.get)
+    p, price = probs[name], offered[name]["price"]
+    return {"pick": name, "odds": round(price, 2), "prob": round(p, 4), "market_prob": round(p, 4),
+            "edge": round(p * price - 1.0, 4), "bookmaker": offered[name]["bookmaker"], "n_books": n_books,
+            "confidence": confidence_for(p),
+            "reason": (f"Bookmakers' favourite: a consensus of {n_books} bookmaker{'s' if n_books != 1 else ''} "
+                       f"gives {name} a {p:.0%} chance, the most likely result. Odds {price:.2f} "
+                       f"({offered[name]['bookmaker']}).")}

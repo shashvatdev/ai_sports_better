@@ -22,12 +22,12 @@ MAX_SPORTS_PER_RUN = int(os.getenv("MAX_SPORTS_PER_RUN", "") or 10)
 ODDS_REGIONS = "eu"            # 1 region = 1 credit per sport
 CREDITS_RESERVE = 20           # stop calling the API when fewer credits remain
 
-# Betting rules
+# Betting rules: a bet is placed on EVERY match in the window that has odds, always on the
+# most probable outcome. There are no thresholds and no daily bet limit.
 START_BALANCE = 1000.0
-STAKE_PCT = {"Low": 2.0, "Medium": 3.0, "High": 5.0}   # % of available balance
+STAKE_PCT = {"Low": 1.0, "Medium": 2.0, "High": 3.0}   # % of available balance
 MAX_STAKE = 50.0
-MIN_STAKE = 5.0
-MAX_BETS_PER_DAY = 5
+MIN_STAKE = 1.0
 BUST_BELOW = 50.0
 
 # Which matches to consider: starting between 15 minutes and this many hours from now
@@ -37,17 +37,15 @@ SETTLE_AFTER_HOURS = {"soccer": 2.5, "cricket": 4.5, "cricket_odi": 9}
 # A pending bet whose match has no result this many days after start is voided
 VOID_AFTER_DAYS = 5
 
-# Value model
-MIN_BOOKMAKERS = 4      # need enough bookmakers for a reliable consensus
-MIN_EDGE = 0.03         # bet only if expected value >= +3%
-MAX_ODDS = 5.0          # skip long shots
-MIN_PROB = 0.20
+# Market model: one bookmaker is enough to know the favourite
+MIN_BOOKMAKERS = 1
 
 # Picker (which AI researches the matches):
 #   "gemini" (default) - Google Gemini + Google Search, free tier. Needs GEMINI_API_KEY.
 #   "claude"           - Claude + web search, deeper but paid. Needs ANTHROPIC_API_KEY.
-#   "value"            - free odds-only model, no research.
-# Both AI pickers only bet when they rate the pick a strong favourite (rules below).
+#   "value"            - free odds-only model: bets the bookmakers' favourite, no research.
+# Every match gets a bet. Matches the AI does not research (or whose research fails) are bet on
+# the bookmakers' favourite instead.
 PICKER = os.getenv("PICKER", "").strip().lower() or "gemini"
 if PICKER == "analyst":   # old name for the Claude picker
     PICKER = "claude"
@@ -60,9 +58,6 @@ GEMINI_FALLBACK_MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest"]
 GEMINI_GROUNDING = os.getenv("GEMINI_GROUNDING", "").strip().lower() in ("1", "true", "yes")
 GEMINI_PAUSE_SECONDS = 12  # gap between Gemini calls to stay under free-tier rate limits
 
-# Analyst settings
-MAX_ANALYSES_PER_RUN = int(os.getenv("MAX_ANALYSES_PER_RUN", "") or 8)   # matches researched per day (cost driver)
+# Analyst settings (cost control only: this limits research, never which matches get a bet)
+MAX_ANALYSES_PER_RUN = int(os.getenv("MAX_ANALYSES_PER_RUN", "") or 15)   # matches researched per run
 MAX_SEARCHES_PER_MATCH = 8
-SHORTLIST_MIN_FAV_PROB = 0.50   # only research matches with a clear favourite
-MIN_WIN_PROB = 0.60             # bet only if AI rates the pick >= 60% to win
-MAX_OVER_MARKET = 0.15          # skip if AI is >15 points more optimistic than the market

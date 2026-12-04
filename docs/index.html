@@ -344,7 +344,7 @@ dialog::backdrop{background:rgba(248,247,244,.55);backdrop-filter:blur(8px);-web
     <div class="how">
       <div><b>One shared bankroll</b><p>The AI started with ₹1,000 of virtual money. Everyone watches the same simulation.</p></div>
       <div><b>Researches every morning</b><p>Form, home and away, head-to-head, injuries, likely XI and bench, for football and cricket.</p></div>
-      <div><b>Bets only when confident</b><p>A pick needs a 60%+ win chance and odds that still make sense. Most matches get skipped.</p></div>
+      <div><b>Bets every match</b><p>Every match gets a bet on the most likely result: the AI's pick where it researched, otherwise the bookmakers' favourite.</p></div>
     </div>
     <div class="fine">Virtual money only. No real bets are placed and nothing here is betting advice. No analysis can win every bet.<span id="modelInfo"></span></div>
   </footer>
@@ -546,10 +546,10 @@ function renderUpcoming(){
   const list = showAll ? all : all.slice(0,6), box = $("upcoming");
   if (!all.length){ box.innerHTML = `<div class="tempty">Nothing scheduled in the next day.</div>`; return; }
   box.innerHTML = list.map(m=>{ if (m.analysis) lookup.set("u:"+m.id,{a:m.analysis,m});
-    const names = Object.keys(m.probs||{}), ai = m.bet && m.analysis ? m.analysis.pick : null;
+    const names = Object.keys(m.probs||{}), ai = m.bet ? (m.pick || (m.analysis && m.analysis.pick)) : null;
     return `<div class="li" ${m.analysis?`data-an="u:${esc(m.id)}" style="cursor:pointer"`:""}>
       <div class="tm">${esc(countdown(m.start).c==="on"?"Live":timeOf(m.start))}</div>
-      <div style="min-width:0"><div class="m">${esc(m.match)}</div><div class="lg">${m.sport==="Cricket"?"🏏":"⚽"} ${esc(m.league)}${m.bet?" · AI bet":m.analysis?" · AI passed":""}</div></div>
+      <div style="min-width:0"><div class="m">${esc(m.match)}</div><div class="lg">${m.sport==="Cricket"?"🏏":"⚽"} ${esc(m.league)}${m.bet?(m.analysis?" · AI bet":" · Bet on favourite"):m.analysis?" · AI passed":""}</div></div>
       <div class="o">${names.map(n=>`<span class="num ${n===ai?"ai":""}" title="${esc(n)}">${(+m.offered[n]).toFixed(2)}</span>`).join("")}</div></div>`;}).join("")
     + (all.length>6 ? `<button class="more" id="moreBtn">${showAll?"Show less":`Show all ${all.length}`}</button>` : "");
   const mb = $("moreBtn"); if (mb) mb.onclick = ()=>{showAll=!showAll; renderUpcoming();};
