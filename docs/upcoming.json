@@ -1,224 +1,310 @@
 {
- "generated": "2026-12-02 01:57",
+ "generated": "2026-12-04 12:35",
  "picker": "gemini",
- "credits_remaining": 474,
+ "credits_remaining": 424,
  "matches": [
   {
-   "id": "1c17267f77d11a1f1d72fe83ae1fd092",
+   "id": "d003f52d8a4b00654c263fd0162d8c0d",
    "sport": "Cricket",
-   "league": "International Twenty20",
-   "match": "Australia vs England",
-   "start": "2026-12-02 13:45",
+   "league": "One Day Internationals",
+   "match": "South Africa vs Bangladesh",
+   "start": "2026-12-04 17:00",
    "probs": {
-    "Australia": 0.5192,
-    "England": 0.4808
+    "South Africa": 0.8439,
+    "Bangladesh": 0.1561
    },
    "offered": {
-    "Australia": 1.9,
-    "England": 2.08
+    "South Africa": 1.12,
+    "Bangladesh": 6.2
    },
-   "n_books": 9,
-   "bet": null,
+   "n_books": 5,
+   "bet": "B0001",
+   "pick": "South Africa",
    "analysis": null
   },
   {
-   "id": "dc10f5ff4125d724e0fbfe7efe6d86aa",
+   "id": "992217cc628328f9d2cd16b8e670ddb1",
    "sport": "Football",
-   "league": "La Liga - Spain",
-   "match": "Real Sociedad vs Real Madrid",
-   "start": "2026-12-02 23:30",
+   "league": "Dutch Eredivisie",
+   "match": "SC Telstar vs Groningen",
+   "start": "2026-12-05 00:30",
    "probs": {
-    "Real Sociedad": 0.1501,
-    "Draw": 0.175,
-    "Real Madrid": 0.6749
+    "SC Telstar": 0.3142,
+    "Draw": 0.2543,
+    "Groningen": 0.4315
    },
    "offered": {
-    "Real Sociedad": 7.0,
-    "Draw": 5.9,
-    "Real Madrid": 1.45
+    "SC Telstar": 3.15,
+    "Draw": 3.95,
+    "Groningen": 2.28
+   },
+   "n_books": 21,
+   "bet": "B0002",
+   "pick": "Groningen",
+   "analysis": null
+  },
+  {
+   "id": "4535d59d6670cc8342d5e6b40ce76fb4",
+   "sport": "Football",
+   "league": "Bundesliga - Germany",
+   "match": "Bayern Munich vs SC Paderborn",
+   "start": "2026-12-05 01:00",
+   "probs": {
+    "Bayern Munich": 0.8315,
+    "Draw": 0.1038,
+    "SC Paderborn": 0.0647
+   },
+   "offered": {
+    "Bayern Munich": 1.17,
+    "Draw": 10.25,
+    "SC Paderborn": 19.0
+   },
+   "n_books": 22,
+   "bet": "B0003",
+   "pick": "Bayern Munich",
+   "analysis": null
+  },
+  {
+   "id": "7a3763ed676aa657abff78f841bb851c",
+   "sport": "Football",
+   "league": "Serie A - Italy",
+   "match": "Bologna vs AS Roma",
+   "start": "2026-12-05 01:15",
+   "probs": {
+    "Bologna": 0.1957,
+    "Draw": 0.2467,
+    "AS Roma": 0.5576
+   },
+   "offered": {
+    "Bologna": 5.4,
+    "Draw": 4.0,
+    "AS Roma": 1.75
+   },
+   "n_books": 24,
+   "bet": "B0004",
+   "pick": "AS Roma",
+   "analysis": null
+  },
+  {
+   "id": "2d7a5b011f0c4376e6b5ecf66eb23c38",
+   "sport": "Football",
+   "league": "Ligue 1 - France",
+   "match": "Toulouse vs Paris Saint Germain",
+   "start": "2026-12-05 01:15",
+   "probs": {
+    "Toulouse": 0.1489,
+    "Draw": 0.1882,
+    "Paris Saint Germain": 0.6629
+   },
+   "offered": {
+    "Toulouse": 6.98,
+    "Draw": 5.28,
+    "Paris Saint Germain": 1.49
+   },
+   "n_books": 21,
+   "bet": "B0005",
+   "pick": "Paris Saint Germain",
+   "analysis": null
+  },
+  {
+   "id": "ae879dadcd548f1a496b6751b4d85bff",
+   "sport": "Football",
+   "league": "La Liga - Spain",
+   "match": "Alavés vs Espanyol",
+   "start": "2026-12-05 01:30",
+   "probs": {
+    "Alavés": 0.4921,
+    "Draw": 0.2764,
+    "Espanyol": 0.2315
+   },
+   "offered": {
+    "Alavés": 2.02,
+    "Draw": 3.6,
+    "Espanyol": 4.4
    },
    "n_books": 20,
-   "bet": null,
+   "bet": "B0006",
+   "pick": "Alavés",
    "analysis": null
   },
   {
-   "id": "836ad618789e171f7357649ce8e62b49",
+   "id": "bb7e0cbeb7030e0c954aa0aeb5d1e8ee",
    "sport": "Football",
-   "league": "EPL",
-   "match": "Chelsea vs Crystal Palace",
-   "start": "2026-12-03 01:00",
+   "league": "Championship",
+   "match": "Sheffield United vs West Ham United",
+   "start": "2026-12-05 01:30",
    "probs": {
-    "Chelsea": 0.6072,
-    "Draw": 0.2105,
-    "Crystal Palace": 0.1823
+    "Sheffield United": 0.3153,
+    "Draw": 0.2788,
+    "West Ham United": 0.4059
    },
    "offered": {
-    "Chelsea": 1.63,
-    "Draw": 4.8,
-    "Crystal Palace": 5.7
+    "Sheffield United": 3.15,
+    "Draw": 3.5,
+    "West Ham United": 2.48
    },
-   "n_books": 24,
-   "bet": null,
+   "n_books": 21,
+   "bet": "B0007",
+   "pick": "West Ham United",
    "analysis": null
   },
   {
-   "id": "4bd9a6fe4abb6774b3e8700b3dbe8d00",
+   "id": "04d179c8e39e54b01cb2a4477a92b5f5",
    "sport": "Football",
    "league": "EPL",
-   "match": "Hull City vs Nottingham Forest",
-   "start": "2026-12-03 01:00",
+   "match": "Chelsea vs Liverpool",
+   "start": "2026-12-05 18:00",
    "probs": {
-    "Hull City": 0.2449,
-    "Draw": 0.2684,
-    "Nottingham Forest": 0.4866
+    "Chelsea": 0.2871,
+    "Draw": 0.2482,
+    "Liverpool": 0.4647
    },
    "offered": {
-    "Hull City": 4.1,
-    "Draw": 3.7,
-    "Nottingham Forest": 2.02
-   },
-   "n_books": 24,
-   "bet": null,
-   "analysis": null
-  },
-  {
-   "id": "10abd18165c999264777913e42c9f96c",
-   "sport": "Football",
-   "league": "EPL",
-   "match": "Manchester City vs Leeds United",
-   "start": "2026-12-03 01:00",
-   "probs": {
-    "Manchester City": 0.5805,
-    "Draw": 0.2262,
-    "Leeds United": 0.1933
-   },
-   "offered": {
-    "Manchester City": 1.7,
-    "Draw": 4.4,
-    "Leeds United": 5.3
-   },
-   "n_books": 24,
-   "bet": null,
-   "analysis": null
-  },
-  {
-   "id": "9629fcc970336d106d144eaa25cec853",
-   "sport": "Football",
-   "league": "EPL",
-   "match": "Liverpool vs Sunderland",
-   "start": "2026-12-03 01:00",
-   "probs": {
-    "Liverpool": 0.7348,
-    "Draw": 0.1671,
-    "Sunderland": 0.0981
-   },
-   "offered": {
-    "Liverpool": 1.33,
-    "Draw": 6.2,
-    "Sunderland": 11.0
-   },
-   "n_books": 24,
-   "bet": null,
-   "analysis": null
-  },
-  {
-   "id": "5f5235df01a384e23ff224101ff175e1",
-   "sport": "Football",
-   "league": "EPL",
-   "match": "Brentford vs Arsenal",
-   "start": "2026-12-03 01:45",
-   "probs": {
-    "Brentford": 0.2499,
-    "Draw": 0.2615,
-    "Arsenal": 0.4886
-   },
-   "offered": {
-    "Brentford": 4.1,
-    "Draw": 3.75,
-    "Arsenal": 2.02
-   },
-   "n_books": 24,
-   "bet": null,
-   "analysis": null
-  },
-  {
-   "id": "2198fb9aab762e9e1c8c6af4113a1d31",
-   "sport": "Football",
-   "league": "EPL",
-   "match": "Aston Villa vs Everton",
-   "start": "2026-12-03 01:45",
-   "probs": {
-    "Aston Villa": 0.4867,
-    "Draw": 0.2583,
-    "Everton": 0.255
-   },
-   "offered": {
-    "Aston Villa": 2.02,
-    "Draw": 3.8,
-    "Everton": 4.0
-   },
-   "n_books": 24,
-   "bet": null,
-   "analysis": null
-  },
-  {
-   "id": "28546d4aefd5efb320c2d2ceee11b66d",
-   "sport": "Football",
-   "league": "EPL",
-   "match": "Bournemouth vs Brighton and Hove Albion",
-   "start": "2026-12-03 01:45",
-   "probs": {
-    "Bournemouth": 0.4413,
-    "Draw": 0.2643,
-    "Brighton and Hove Albion": 0.2944
-   },
-   "offered": {
-    "Bournemouth": 2.23,
-    "Draw": 3.85,
-    "Brighton and Hove Albion": 3.5
-   },
-   "n_books": 24,
-   "bet": null,
-   "analysis": null
-  },
-  {
-   "id": "0c405290d0f977236962e55ba90c2c04",
-   "sport": "Football",
-   "league": "EPL",
-   "match": "Newcastle United vs Manchester United",
-   "start": "2026-12-03 01:45",
-   "probs": {
-    "Newcastle United": 0.4137,
-    "Draw": 0.2499,
-    "Manchester United": 0.3364
-   },
-   "offered": {
-    "Newcastle United": 2.4,
+    "Chelsea": 3.55,
     "Draw": 4.0,
-    "Manchester United": 3.0
+    "Liverpool": 2.12
    },
    "n_books": 24,
-   "bet": null,
+   "bet": "B0008",
+   "pick": "Liverpool",
    "analysis": null
   },
   {
-   "id": "b8a455b28ca30fd95640228161c7c5c5",
+   "id": "9473461a334be2eeb784cd2bf45636ca",
+   "sport": "Football",
+   "league": "Championship",
+   "match": "Bolton Wanderers vs Blackburn Rovers",
+   "start": "2026-12-05 18:00",
+   "probs": {
+    "Bolton Wanderers": 0.4042,
+    "Draw": 0.2659,
+    "Blackburn Rovers": 0.3298
+   },
+   "offered": {
+    "Bolton Wanderers": 2.4,
+    "Draw": 3.65,
+    "Blackburn Rovers": 2.98
+   },
+   "n_books": 21,
+   "bet": "B0009",
+   "pick": "Bolton Wanderers",
+   "analysis": {
+    "pick": "Bolton Wanderers",
+    "win_probability": 0.4,
+    "confidence": "Low",
+    "summary": "Bolton Wanderers hold home advantage in this Lancashire derby, supported by a favorable historical record in recent head-to-head fixtures. While derbies tend to be tight affairs with low goal totals, Bolton are the slight favorites to secure the three points.",
+    "factors": {
+     "recent_form": "Bolton enter with positive momentum following a recent 4-2 victory, while both teams have had fluctuating Championship campaigns.",
+     "home_away": "Bolton are playing at the Toughsheet Community Stadium, though Blackburn will be backed by a strong away contingent of over 5,000 traveling fans.",
+     "head_to_head": "Bolton have won 8 of the last 14 meetings against Blackburn, and the last 5 encounters between them have each seen under 2.5 goals.",
+     "injuries_suspensions": "Both sides carry minor injury concerns into the December fixture rush, though key updates remain tightly managed ahead of kick-off.",
+     "expected_lineup": "Bolton are managed by Steven Schumacher with defender Ben Davies expected to anchor the backline.",
+     "key_players": "Ben Davies leads the defense for Bolton, while Blackburn's attack carries significant derby-day threat.",
+     "bench_rotation": "Fixture congestion in early December could force both managers into late rotation and impactful second-half substitutions.",
+     "context": "High-stakes local Lancashire derby where bragging rights and table position are on the line, typically leading to a cagey, tightly-contested match."
+    },
+    "risks": [
+     "Local derbies are notoriously unpredictable and often finish in low-scoring draws.",
+     "Blackburn's massive away following of over 5,000 supporters could neutralize Bolton's home-field advantage."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyTFcwOTlqMFlfajI5MnFpdDBwYVk5dTVBZi1jTWhkQVFqdkhlNUFDSlAzZzhNZ25LZmpsTzFpNy0tdEZDeUl2N1FCSzFyWVk?oc=5",
+     "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wdHZQTVQ3VzBNNVJ1VFhvQnpGUXBzNy0xd1p5QXJ4NEgzbUZKUkZqbkJncUtYYWdYcXZfdUhjZkloWmhxN1FfejdSWGxMdzVMYV8xcTFPUGhBa0VoYVJIU2Vn?oc=5",
+     "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTjE5Yll6dzZWNlhZZnNtY2RZeHU5bG8yUTJ6TGMtYlkzVXBYdDBOWG1JS1lFby02bV9LVEgyYlZWMTJhR3I2TEdqbm1kdzNBSVBhNDJoMzRmVGtYeS1Na2ZMaGNsNlh3LU9PeUt4VHFCYzJwdWpVN0N5SW84OVpfZDhOUXNXWjlsMUc1U3l3ancwVTNydTBJOEtJWQ?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGVWpxQVpuLU4ySmhHRWphYko3TEE1dW45VmIzOF9MU1pLRFJhanR4bmtPT1JFTjdSZUR6YzYxLXBCckxzV1h6c1VtSzV1dU0?oc=5",
+     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYTdqWlMxbk5PdnI2Vy1LOVBGM29CX1VGVG1vRDltVDc0bTh1NFBYTTNZV2RadU1DaDBDTmxRS0UzTl9rOGJaWEFINkNVQXR0YWoweXJQbXFkUDctMFpXN25hdTZHVl9JVVdwZ3pGakE2R1o3NGJRbHhwUzFlLVlkN1hHWl9OVE41c1hB?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DNHp1RFY0YUdTb3dyQkVxa2NmcHVfcU0tNDlJSDFkNVNxZDB0OEpFeXQzLTAzYm4ybUc0T1k0OVdqYmlaa0NoZTlTMkRpR3c?oc=5",
+     "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkNzUlZkYkZXTU9UOFZUTE84empFTF80eXRUTzFLeXVza2JuSnI0eXk5aGJGSG1JVVBtWkFmemxCdlF0NzFQLUNuMnZFZG1CTUFIYkRxcFB1Ul90ZEVzbkoyUk5nYV9oZUZFRGhQbXB2RlA5WEcwQ0lMc1B4RmZnQzRYN3lSUGtuaEtrWk5CUHpvaVhHRFVCQVd4MlRldzk1bHlN?oc=5",
+     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZUs1V2Robi05bWRXWUFXNUdOV1hGNWUzVjJ6Q3h6c1ZCQzhHakppWThVRlc3NGtFcVhpRjlRak9WRHlrM2dSMmxQQjNIX2tzdWhDeFFia0hqVEJ2dGI0TGZFQld6N3E0N2J2Z3R4N0V0X1BaU2FmSG5DU0w1MkQ2NF9jY1I1aW4xY2J4MUNGXzg4MW41aGRZbGd0ei1UVTA?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBleU9kNmJONWMzam03YzJLb1NhTm9DbzFBNjhDb3hwNndVQUU4UHZwTlNTR1l4TWozVm4yRDU5RDdYMWZUWkRiUE1pbWRYLUE?oc=5"
+    ],
+    "model": "gemini-3.8-flash",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
+  },
+  {
+   "id": "d3a7232e9d207b1417c35aa3c1b8cfcd",
+   "sport": "Football",
+   "league": "Championship",
+   "match": "Bristol City vs Swansea City",
+   "start": "2026-12-05 18:00",
+   "probs": {
+    "Bristol City": 0.3525,
+    "Draw": 0.2769,
+    "Swansea City": 0.3706
+   },
+   "offered": {
+    "Bristol City": 2.8,
+    "Draw": 3.6,
+    "Swansea City": 2.68
+   },
+   "n_books": 21,
+   "bet": "B0010",
+   "pick": "Swansea City",
+   "analysis": null
+  },
+  {
+   "id": "1cebdfac10276220d4f277893d8399dd",
+   "sport": "Football",
+   "league": "Championship",
+   "match": "Middlesbrough vs Derby County",
+   "start": "2026-12-05 18:00",
+   "probs": {
+    "Middlesbrough": 0.7615,
+    "Draw": 0.1506,
+    "Derby County": 0.088
+   },
+   "offered": {
+    "Middlesbrough": 1.26,
+    "Draw": 7.0,
+    "Derby County": 13.5
+   },
+   "n_books": 21,
+   "bet": "B0011",
+   "pick": "Middlesbrough",
+   "analysis": null
+  },
+  {
+   "id": "e49121e6a96f140ee8b4381766962f61",
+   "sport": "Football",
+   "league": "Championship",
+   "match": "Watford vs Millwall",
+   "start": "2026-12-05 18:00",
+   "probs": {
+    "Watford": 0.3185,
+    "Draw": 0.2763,
+    "Millwall": 0.4052
+   },
+   "offered": {
+    "Watford": 3.1,
+    "Draw": 3.5,
+    "Millwall": 2.44
+   },
+   "n_books": 20,
+   "bet": "B0012",
+   "pick": "Millwall",
+   "analysis": null
+  },
+  {
+   "id": "48c892928774ec33befa04f76c52cb4a",
    "sport": "Football",
    "league": "La Liga - Spain",
-   "match": "Barcelona vs Atlético Madrid",
-   "start": "2026-12-03 02:00",
+   "match": "Real Racing Club de Santander vs Deportivo La Coruña",
+   "start": "2026-12-05 18:30",
    "probs": {
-    "Barcelona": 0.6824,
-    "Draw": 0.1705,
-    "Atlético Madrid": 0.1471
+    "Real Racing Club de Santander": 0.407,
+    "Draw": 0.2571,
+    "Deportivo La Coruña": 0.336
    },
    "offered": {
-    "Barcelona": 1.44,
-    "Draw": 6.0,
-    "Atlético Madrid": 7.0
+    "Real Racing Club de Santander": 2.42,
+    "Draw": 3.95,
+    "Deportivo La Coruña": 2.95
    },
-   "n_books": 19,
-   "bet": null,
+   "n_books": 20,
+   "bet": "B0013",
+   "pick": "Real Racing Club de Santander",
    "analysis": null
   }
  ]
