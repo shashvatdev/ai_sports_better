@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-04 12:35",
- "picker": "gemini",
- "credits_remaining": 424,
+ "generated": "2026-12-04 13:17",
+ "picker": "groq",
+ "credits_remaining": 414,
  "matches": [
   {
    "id": "d003f52d8a4b00654c263fd0162d8c0d",
@@ -29,14 +29,14 @@
    "match": "SC Telstar vs Groningen",
    "start": "2026-12-05 00:30",
    "probs": {
-    "SC Telstar": 0.3142,
-    "Draw": 0.2543,
-    "Groningen": 0.4315
+    "SC Telstar": 0.3102,
+    "Draw": 0.2538,
+    "Groningen": 0.436
    },
    "offered": {
-    "SC Telstar": 3.15,
+    "SC Telstar": 3.3,
     "Draw": 3.95,
-    "Groningen": 2.28
+    "Groningen": 2.24
    },
    "n_books": 21,
    "bet": "B0002",
@@ -50,14 +50,14 @@
    "match": "Bayern Munich vs SC Paderborn",
    "start": "2026-12-05 01:00",
    "probs": {
-    "Bayern Munich": 0.8315,
-    "Draw": 0.1038,
-    "SC Paderborn": 0.0647
+    "Bayern Munich": 0.8336,
+    "Draw": 0.1031,
+    "SC Paderborn": 0.0633
    },
    "offered": {
     "Bayern Munich": 1.17,
     "Draw": 10.25,
-    "SC Paderborn": 19.0
+    "SC Paderborn": 19.5
    },
    "n_books": 22,
    "bet": "B0003",
@@ -71,9 +71,9 @@
    "match": "Bologna vs AS Roma",
    "start": "2026-12-05 01:15",
    "probs": {
-    "Bologna": 0.1957,
-    "Draw": 0.2467,
-    "AS Roma": 0.5576
+    "Bologna": 0.1922,
+    "Draw": 0.2468,
+    "AS Roma": 0.561
    },
    "offered": {
     "Bologna": 5.4,
@@ -92,12 +92,12 @@
    "match": "Toulouse vs Paris Saint Germain",
    "start": "2026-12-05 01:15",
    "probs": {
-    "Toulouse": 0.1489,
-    "Draw": 0.1882,
-    "Paris Saint Germain": 0.6629
+    "Toulouse": 0.1446,
+    "Draw": 0.1861,
+    "Paris Saint Germain": 0.6693
    },
    "offered": {
-    "Toulouse": 6.98,
+    "Toulouse": 7.1,
     "Draw": 5.28,
     "Paris Saint Germain": 1.49
    },
@@ -113,12 +113,12 @@
    "match": "Alavés vs Espanyol",
    "start": "2026-12-05 01:30",
    "probs": {
-    "Alavés": 0.4921,
-    "Draw": 0.2764,
-    "Espanyol": 0.2315
+    "Alavés": 0.4913,
+    "Draw": 0.2783,
+    "Espanyol": 0.2305
    },
    "offered": {
-    "Alavés": 2.02,
+    "Alavés": 2.0,
     "Draw": 3.6,
     "Espanyol": 4.4
    },
@@ -155,9 +155,9 @@
    "match": "Chelsea vs Liverpool",
    "start": "2026-12-05 18:00",
    "probs": {
-    "Chelsea": 0.2871,
-    "Draw": 0.2482,
-    "Liverpool": 0.4647
+    "Chelsea": 0.2851,
+    "Draw": 0.2485,
+    "Liverpool": 0.4664
    },
    "offered": {
     "Chelsea": 3.55,
@@ -176,52 +176,19 @@
    "match": "Bolton Wanderers vs Blackburn Rovers",
    "start": "2026-12-05 18:00",
    "probs": {
-    "Bolton Wanderers": 0.4042,
-    "Draw": 0.2659,
-    "Blackburn Rovers": 0.3298
+    "Bolton Wanderers": 0.404,
+    "Draw": 0.266,
+    "Blackburn Rovers": 0.33
    },
    "offered": {
-    "Bolton Wanderers": 2.4,
+    "Bolton Wanderers": 2.42,
     "Draw": 3.65,
     "Blackburn Rovers": 2.98
    },
    "n_books": 21,
    "bet": "B0009",
    "pick": "Bolton Wanderers",
-   "analysis": {
-    "pick": "Bolton Wanderers",
-    "win_probability": 0.4,
-    "confidence": "Low",
-    "summary": "Bolton Wanderers hold home advantage in this Lancashire derby, supported by a favorable historical record in recent head-to-head fixtures. While derbies tend to be tight affairs with low goal totals, Bolton are the slight favorites to secure the three points.",
-    "factors": {
-     "recent_form": "Bolton enter with positive momentum following a recent 4-2 victory, while both teams have had fluctuating Championship campaigns.",
-     "home_away": "Bolton are playing at the Toughsheet Community Stadium, though Blackburn will be backed by a strong away contingent of over 5,000 traveling fans.",
-     "head_to_head": "Bolton have won 8 of the last 14 meetings against Blackburn, and the last 5 encounters between them have each seen under 2.5 goals.",
-     "injuries_suspensions": "Both sides carry minor injury concerns into the December fixture rush, though key updates remain tightly managed ahead of kick-off.",
-     "expected_lineup": "Bolton are managed by Steven Schumacher with defender Ben Davies expected to anchor the backline.",
-     "key_players": "Ben Davies leads the defense for Bolton, while Blackburn's attack carries significant derby-day threat.",
-     "bench_rotation": "Fixture congestion in early December could force both managers into late rotation and impactful second-half substitutions.",
-     "context": "High-stakes local Lancashire derby where bragging rights and table position are on the line, typically leading to a cagey, tightly-contested match."
-    },
-    "risks": [
-     "Local derbies are notoriously unpredictable and often finish in low-scoring draws.",
-     "Blackburn's massive away following of over 5,000 supporters could neutralize Bolton's home-field advantage."
-    ],
-    "sources": [
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyTFcwOTlqMFlfajI5MnFpdDBwYVk5dTVBZi1jTWhkQVFqdkhlNUFDSlAzZzhNZ25LZmpsTzFpNy0tdEZDeUl2N1FCSzFyWVk?oc=5",
-     "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wdHZQTVQ3VzBNNVJ1VFhvQnpGUXBzNy0xd1p5QXJ4NEgzbUZKUkZqbkJncUtYYWdYcXZfdUhjZkloWmhxN1FfejdSWGxMdzVMYV8xcTFPUGhBa0VoYVJIU2Vn?oc=5",
-     "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTjE5Yll6dzZWNlhZZnNtY2RZeHU5bG8yUTJ6TGMtYlkzVXBYdDBOWG1JS1lFby02bV9LVEgyYlZWMTJhR3I2TEdqbm1kdzNBSVBhNDJoMzRmVGtYeS1Na2ZMaGNsNlh3LU9PeUt4VHFCYzJwdWpVN0N5SW84OVpfZDhOUXNXWjlsMUc1U3l3ancwVTNydTBJOEtJWQ?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGVWpxQVpuLU4ySmhHRWphYko3TEE1dW45VmIzOF9MU1pLRFJhanR4bmtPT1JFTjdSZUR6YzYxLXBCckxzV1h6c1VtSzV1dU0?oc=5",
-     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYTdqWlMxbk5PdnI2Vy1LOVBGM29CX1VGVG1vRDltVDc0bTh1NFBYTTNZV2RadU1DaDBDTmxRS0UzTl9rOGJaWEFINkNVQXR0YWoweXJQbXFkUDctMFpXN25hdTZHVl9JVVdwZ3pGakE2R1o3NGJRbHhwUzFlLVlkN1hHWl9OVE41c1hB?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DNHp1RFY0YUdTb3dyQkVxa2NmcHVfcU0tNDlJSDFkNVNxZDB0OEpFeXQzLTAzYm4ybUc0T1k0OVdqYmlaa0NoZTlTMkRpR3c?oc=5",
-     "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkNzUlZkYkZXTU9UOFZUTE84empFTF80eXRUTzFLeXVza2JuSnI0eXk5aGJGSG1JVVBtWkFmemxCdlF0NzFQLUNuMnZFZG1CTUFIYkRxcFB1Ul90ZEVzbkoyUk5nYV9oZUZFRGhQbXB2RlA5WEcwQ0lMc1B4RmZnQzRYN3lSUGtuaEtrWk5CUHpvaVhHRFVCQVd4MlRldzk1bHlN?oc=5",
-     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZUs1V2Robi05bWRXWUFXNUdOV1hGNWUzVjJ6Q3h6c1ZCQzhHakppWThVRlc3NGtFcVhpRjlRak9WRHlrM2dSMmxQQjNIX2tzdWhDeFFia0hqVEJ2dGI0TGZFQld6N3E0N2J2Z3R4N0V0X1BaU2FmSG5DU0w1MkQ2NF9jY1I1aW4xY2J4MUNGXzg4MW41aGRZbGd0ei1UVTA?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBleU9kNmJONWMzam03YzJLb1NhTm9DbzFBNjhDb3hwNndVQUU4UHZwTlNTR1l4TWozVm4yRDU5RDdYMWZUWkRiUE1pbWRYLUE?oc=5"
-    ],
-    "model": "gemini-3.8-flash",
-    "decision": "BET",
-    "no_bet_reason": ""
-   }
+   "analysis": null
   },
   {
    "id": "d3a7232e9d207b1417c35aa3c1b8cfcd",
@@ -230,14 +197,14 @@
    "match": "Bristol City vs Swansea City",
    "start": "2026-12-05 18:00",
    "probs": {
-    "Bristol City": 0.3525,
-    "Draw": 0.2769,
-    "Swansea City": 0.3706
+    "Bristol City": 0.3519,
+    "Draw": 0.2772,
+    "Swansea City": 0.3709
    },
    "offered": {
     "Bristol City": 2.8,
     "Draw": 3.6,
-    "Swansea City": 2.68
+    "Swansea City": 2.66
    },
    "n_books": 21,
    "bet": "B0010",
@@ -272,14 +239,14 @@
    "match": "Watford vs Millwall",
    "start": "2026-12-05 18:00",
    "probs": {
-    "Watford": 0.3185,
-    "Draw": 0.2763,
-    "Millwall": 0.4052
+    "Watford": 0.3186,
+    "Draw": 0.2761,
+    "Millwall": 0.4053
    },
    "offered": {
-    "Watford": 3.1,
+    "Watford": 3.07,
     "Draw": 3.5,
-    "Millwall": 2.44
+    "Millwall": 2.42
    },
    "n_books": 20,
    "bet": "B0012",

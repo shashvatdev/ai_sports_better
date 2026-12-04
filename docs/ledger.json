@@ -389,6 +389,18 @@
  ],
  "runs": [
   {
+   "time": "2026-12-04 13:17",
+   "kind": "picks",
+   "settled": 0,
+   "new_bets": 0,
+   "balance": 1000.0,
+   "matches_seen": 13,
+   "analysed": 0,
+   "credits_remaining": 414,
+   "picker": "groq",
+   "note": ""
+  },
+  {
    "time": "2026-12-04 12:35",
    "kind": "picks",
    "settled": 0,
