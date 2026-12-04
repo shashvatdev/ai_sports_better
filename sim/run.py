@@ -104,7 +104,10 @@ def main():
             events[ev["id"]] = ev
 
     mode = config.PICKER
-    key_env = {"gemini": "GEMINI_API_KEY", "claude": "ANTHROPIC_API_KEY"}.get(mode)
+    if mode == "groq" and not os.getenv("GROQ_API_KEY", "").strip() and os.getenv("GEMINI_API_KEY", "").strip():
+        notes.append("GROQ_API_KEY missing, used Gemini instead")
+        mode = "gemini"
+    key_env = {"gemini": "GEMINI_API_KEY", "claude": "ANTHROPIC_API_KEY", "groq": "GROQ_API_KEY"}.get(mode)
     if key_env and not os.getenv(key_env, "").strip():
         notes.append(f"{key_env} missing, used the value model instead")
         mode = "value"
@@ -138,13 +141,16 @@ def main():
                     picks[ev["id"]] = p
         upcoming.append(entry)
 
-    if mode in ("gemini", "claude") and candidates and bal >= config.BUST_BELOW:
-        if mode == "gemini":
-            from . import gemini_analyst
-            gkey = os.getenv("GEMINI_API_KEY", "").strip()
-            analyse = lambda c: gemini_analyst.analyse(c, gkey)  # noqa: E731
+    if mode in ("gemini", "claude", "groq") and candidates and bal >= config.BUST_BELOW:
+        ai_module = None
+        if mode in ("gemini", "groq"):
+            from . import gemini_analyst, groq_analyst
+            ai_module = gemini_analyst if mode == "gemini" else groq_analyst
+            akey = os.getenv(key_env, "").strip()
+            analyse = lambda c: ai_module.analyse(c, akey)  # noqa: E731
         else:
             from .analyst import analyse
+        pause = {"gemini": config.GEMINI_PAUSE_SECONDS, "groq": config.GROQ_PAUSE_SECONDS}.get(mode, 0)
         # Research the soonest matches first (freshest team news); the rest bet the favourite.
         order = sorted(candidates, key=lambda c: c["start"])
         deadline = time.monotonic() + config.ANALYSIS_TIME_BUDGET_MIN * 60
@@ -152,18 +158,18 @@ def main():
             if time.monotonic() > deadline:
                 notes.append("research time budget used up, remaining matches bet the favourite")
                 break
-            if mode == "gemini" and i:
-                time.sleep(config.GEMINI_PAUSE_SECONDS)
+            if pause and i:
+                time.sleep(pause)
             print(f"Analysing {c['match']} ...")
             try:
                 a = analyse(c)
             except Exception as e:   # never let one match's research crash the run
                 print(f"Analysis crashed for {c['match']}: {e!r}")
                 a = None
-                if mode == "gemini":
-                    gemini_analyst.LAST_ERROR = f"{type(e).__name__}"
+                if ai_module:
+                    ai_module.LAST_ERROR = f"{type(e).__name__}"
             if not a:
-                why = getattr(gemini_analyst, "LAST_ERROR", "") if mode == "gemini" else ""
+                why = getattr(ai_module, "LAST_ERROR", "") if ai_module else ""
                 notes.append(f"analysis failed for {c['match']}, bet the favourite" + (f" ({why})" if why else ""))
                 continue
             a["decision"] = "BET"

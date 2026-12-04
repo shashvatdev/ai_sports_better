@@ -329,6 +329,74 @@ class GeminiTests(unittest.TestCase):
         self.assertEqual(led["bets"][0]["analysis"]["model"], "a")
 
 
+def groq_json(pick="A"):
+    return {"choices": [{"message": {"content": gem_json(pick)["candidates"][0]["content"]["parts"][0]["text"]}}]}
+
+
+class GroqTests(unittest.TestCase):
+    def setUp(self):
+        from sim import groq_analyst as g
+        self.g = g
+        g._models, g._dead = None, set()
+        self.p = [mock.patch.object(g, "match_news", lambda h, a, s: NEWS), mock.patch.object(g.time, "sleep", lambda s: None)]
+        for x in self.p: x.start()
+
+    def tearDown(self):
+        for x in self.p: x.stop()
+        self.g._models, self.g._dead = None, set()
+
+    def test_analyse_parses_json(self):
+        bodies = []
+        def post(key, body):
+            bodies.append(body); return groq_json("a")    # case-insensitive pick
+        self.g._models = ["m1"]
+        with mock.patch.object(self.g, "_post", post):
+            a = self.g.analyse(AnalystTests().cand(), "key")
+        self.assertEqual(a["pick"], "A")
+        self.assertEqual(a["model"], "m1")
+        self.assertEqual(a["sources"], ["https://news.test/2"])
+        self.assertIn("B without two centre-backs", bodies[0]["messages"][1]["content"])
+
+    def test_daily_limit_moves_to_next_model(self):
+        import io, urllib.error
+        calls = []
+        def post(key, body):
+            calls.append(body["model"])
+            if body["model"] == "m1":
+                raise urllib.error.HTTPError("u", 429, "x", {}, io.BytesIO(b'{"error":{"message":"Rate limit reached: tokens per day (TPD)"}}'))
+            return groq_json()
+        self.g._models = ["m1", "m2"]
+        with mock.patch.object(self.g, "_post", post):
+            self.assertEqual(self.g.analyse(AnalystTests().cand(), "key")["model"], "m2")
+            self.g.analyse(AnalystTests().cand(), "key")
+        self.assertEqual(calls, ["m1", "m2", "m2"])
+
+    def test_model_ranking(self):
+        listing = {"data": [{"id": i} for i in ["whisper-large-v3", "llama-3.1-8b-instant", "openai/gpt-oss-120b",
+                                                  "llama-3.3-70b-versatile", "meta-llama/llama-guard-4-12b"]]}
+        with mock.patch.object(self.g, "_request", lambda k, p, b=None: listing), \
+             mock.patch.object(self.g.config, "GROQ_MODEL", ""):
+            self.assertEqual(self.g.candidate_models("k"), ["openai/gpt-oss-120b", "llama-3.3-70b-versatile", "llama-3.1-8b-instant"])
+
+    def test_groq_run_places_bet(self):
+        evs = [event("m1", "A", "B", NOW + timedelta(hours=6), {f"b{i}": {"A": 1.45, "Draw": 4.6, "B": 7.0} for i in range(5)})]
+        self.g._models = ["m1"]
+        with tempfile.TemporaryDirectory() as d:
+            led_path, up_path = Path(d) / "ledger.json", Path(d) / "upcoming.json"
+            with mock.patch.object(run, "LEDGER", led_path), mock.patch.object(run, "UPCOMING", up_path), \
+                 mock.patch.object(run, "OddsAPI", lambda k: FakeAPI(evs)), \
+                 mock.patch.object(run.config, "PICKER", "groq"), \
+                 mock.patch.dict("os.environ", {"GROQ_API_KEY": "x"}), \
+                 mock.patch.object(self.g, "_post", lambda k, b: groq_json()), \
+                 mock.patch.object(run.time, "sleep", lambda s: None), \
+                 mock.patch.object(run, "datetime", wraps=datetime) as dt:
+                dt.now.return_value = NOW
+                run.main()
+            led = json.loads(led_path.read_text())
+        self.assertEqual(led["bets"][0]["model"], "groq")
+        self.assertEqual(led["bets"][0]["analysis"]["model"], "m1")
+
+
 class SettleOnlyTests(unittest.TestCase):
     def test_settle_mode_skips_odds_and_waits_for_match_end(self):
         led = L.new_ledger()

@@ -41,12 +41,14 @@ VOID_AFTER_DAYS = 5
 MIN_BOOKMAKERS = 1
 
 # Picker (which AI researches the matches):
-#   "gemini" (default) - Google Gemini + Google Search, free tier. Needs GEMINI_API_KEY.
+#   "groq" (default)   - Groq (fast open models) + free Google News headlines, free tier. Needs GROQ_API_KEY.
+#   "gemini"           - Google Gemini + free Google News headlines, free tier. Needs GEMINI_API_KEY.
 #   "claude"           - Claude + web search, deeper but paid. Needs ANTHROPIC_API_KEY.
 #   "value"            - free odds-only model: bets the bookmakers' favourite, no research.
+# If the picker's key is missing, groq falls back to gemini, then to "value".
 # Every match gets a bet. Matches the AI does not research (or whose research fails) are bet on
 # the bookmakers' favourite instead.
-PICKER = os.getenv("PICKER", "").strip().lower() or "gemini"
+PICKER = os.getenv("PICKER", "").strip().lower() or "groq"
 if PICKER == "analyst":   # old name for the Claude picker
     PICKER = "claude"
 CLAUDE_MODEL = os.getenv("CLAUDE_MODEL", "").strip() or "claude-opus-5-5"
@@ -56,6 +58,9 @@ GEMINI_MODEL = GEMINI_MODEL_OVERRIDE or "auto"
 GEMINI_FALLBACK_MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest"]
 # Google Search grounding needs a billing-enabled Gemini project; off = free Google News research.
 GEMINI_GROUNDING = os.getenv("GEMINI_GROUNDING", "").strip().lower() in ("1", "true", "yes")
+# Leave GROQ_MODEL empty to auto-pick the best available model (recommended).
+GROQ_MODEL = os.getenv("GROQ_MODEL", "").strip()
+GROQ_PAUSE_SECONDS = 3     # gap between Groq calls (free tier has per-minute token limits)
 GEMINI_PAUSE_SECONDS = 12  # gap between Gemini calls to stay under free-tier rate limits
 
 # Analyst settings (cost control only: this limits research, never which matches get a bet)
