@@ -147,11 +147,21 @@ def main():
             from .analyst import analyse
         # Research the soonest matches first (freshest team news); the rest bet the favourite.
         order = sorted(candidates, key=lambda c: c["start"])
+        deadline = time.monotonic() + config.ANALYSIS_TIME_BUDGET_MIN * 60
         for i, c in enumerate(order[: config.MAX_ANALYSES_PER_RUN]):
+            if time.monotonic() > deadline:
+                notes.append("research time budget used up, remaining matches bet the favourite")
+                break
             if mode == "gemini" and i:
                 time.sleep(config.GEMINI_PAUSE_SECONDS)
             print(f"Analysing {c['match']} ...")
-            a = analyse(c)
+            try:
+                a = analyse(c)
+            except Exception as e:   # never let one match's research crash the run
+                print(f"Analysis crashed for {c['match']}: {e!r}")
+                a = None
+                if mode == "gemini":
+                    gemini_analyst.LAST_ERROR = f"{type(e).__name__}"
             if not a:
                 why = getattr(gemini_analyst, "LAST_ERROR", "") if mode == "gemini" else ""
                 notes.append(f"analysis failed for {c['match']}, bet the favourite" + (f" ({why})" if why else ""))

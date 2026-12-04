@@ -34,7 +34,7 @@ def _request(api_key, path, body=None):
     req = urllib.request.Request(BASE + path, method="POST" if body is not None else "GET",
                                  data=json.dumps(body).encode() if body is not None else None,
                                  headers={"Content-Type": "application/json", "x-goog-api-key": api_key})
-    with urllib.request.urlopen(req, timeout=120) as r:
+    with urllib.request.urlopen(req, timeout=90) as r:
         return json.load(r)
 
 
@@ -93,6 +93,11 @@ def _call(api_key, model, body):
             raise RuntimeError(f"Gemini {e.code}" + (f" ({msg.group(1)})" if msg else ""))
         except urllib.error.URLError as e:
             raise RuntimeError(f"Gemini unreachable ({e.reason})")
+        except (TimeoutError, OSError) as e:   # slow answer / dropped connection: retry once
+            if attempt < 1:
+                time.sleep(10)
+                continue
+            raise RuntimeError(f"Gemini timed out ({type(e).__name__})")
     raise RuntimeError("Gemini retries exhausted")
 
 

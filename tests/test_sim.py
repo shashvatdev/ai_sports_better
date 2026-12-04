@@ -284,6 +284,14 @@ class GeminiTests(unittest.TestCase):
             self.assertIsNone(self.g.analyse(AnalystTests().cand(), "key"))
         self.assertIn("no usable Gemini model", self.g.LAST_ERROR)
 
+    def test_read_timeout_does_not_crash(self):
+        def post(key, model, body):
+            raise TimeoutError("The read operation timed out")
+        self.g._models = ["a"]
+        with mock.patch.object(self.g, "_post", post):
+            self.assertIsNone(self.g.analyse(AnalystTests().cand(), "key"))
+        self.assertIn("timed out", self.g.LAST_ERROR)
+
     def test_bad_json(self):
         self.g._models = ["a"]
         with mock.patch.object(self.g, "_post", lambda k, m, b: {"candidates": [{"content": {"parts": [{"text": "nope"}]}}]}):

@@ -61,3 +61,4 @@ GEMINI_PAUSE_SECONDS = 12  # gap between Gemini calls to stay under free-tier ra
 # Analyst settings (cost control only: this limits research, never which matches get a bet)
 MAX_ANALYSES_PER_RUN = int(os.getenv("MAX_ANALYSES_PER_RUN", "") or 15)   # matches researched per run
 MAX_SEARCHES_PER_MATCH = 8
+ANALYSIS_TIME_BUDGET_MIN = 25   # stop researching after this long (the job has a 45 min limit)
