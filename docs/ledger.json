@@ -213,10 +213,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 24 bookmakers gives Liverpool a 46% chance, the most likely result. Odds 2.12 (Matchbook).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-06 01:00",
+   "score": "Chelsea 3 - 0 Liverpool",
+   "pnl": -17.18
   },
   {
    "id": "B0009",
@@ -273,10 +273,10 @@
    "confidence": "Low",
    "reason": "Bolton Wanderers hold home advantage in this Lancashire derby, supported by a favorable historical record in recent head-to-head fixtures. While derbies tend to be tight affairs with low goal totals, Bolton are the slight favorites to secure the three points.",
    "model": "gemini",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-06 01:00",
+   "score": "Bolton Wanderers 3 - 1 Blackburn Rovers",
+   "pnl": 11.79
   },
   {
    "id": "B0010",
@@ -300,10 +300,10 @@
    "confidence": "Low",
    "reason": "Bookmakers' favourite: a consensus of 21 bookmakers gives Swansea City a 37% chance, the most likely result. Odds 2.68 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-06 01:00",
+   "score": "Bristol City 2 - 4 Swansea City",
+   "pnl": 13.99
   },
   {
    "id": "B0011",
@@ -327,10 +327,10 @@
    "confidence": "High",
    "reason": "Bookmakers' favourite: a consensus of 21 bookmakers gives Middlesbrough a 76% chance, the most likely result. Odds 1.26 (Coolbet).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-06 01:00",
+   "score": "Middlesbrough 1 - 1 Derby County",
+   "pnl": -24.75
   },
   {
    "id": "B0012",
@@ -354,10 +354,10 @@
    "confidence": "Low",
    "reason": "Bookmakers' favourite: a consensus of 20 bookmakers gives Millwall a 41% chance, the most likely result. Odds 2.44 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-06 01:00",
+   "score": "Watford 1 - 2 Millwall",
+   "pnl": 11.52
   },
   {
    "id": "B0013",
@@ -381,10 +381,10 @@
    "confidence": "Low",
    "reason": "Bookmakers' favourite: a consensus of 20 bookmakers gives Real Racing Club de Santander a 41% chance, the most likely result. Odds 2.42 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-06 01:00",
+   "score": "Real Racing Club de Santander 1 - 2 Deportivo La Coruña",
+   "pnl": -7.92
   },
   {
    "id": "B0014",
@@ -443,10 +443,10 @@
    "confidence": "Low",
    "reason": "Without concrete data on form, injuries or line‑ups, the only clear indicator is that Villa are playing at home and are the clear favourites in the market (odds 1.63). This suggests a higher real‑world chance of a Villa win, but the lack of specific information lowers confidence.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-06 01:00",
+   "score": "Aston Villa 3 - 3 Crystal Palace",
+   "pnl": -8.59
   },
   {
    "id": "B0015",
@@ -501,10 +501,10 @@
    "confidence": "Medium",
    "reason": "Bournemouth are the clear favorites, having won their most recent league game and enjoying home advantage. Hull City have no recent positive news and are heavily out‑odds. With limited injury information, the balance still tips strongly toward a Bournemouth win.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-06 01:00",
+   "score": "Bournemouth 0 - 2 Hull City",
+   "pnl": -17.01
   },
   {
    "id": "B0016",
@@ -556,10 +556,10 @@
    "confidence": "Medium",
    "reason": "United are the clear favorites and the manager has labelled the game a must‑win, but recent comments about mental struggles and fan protests add a modest uncertainty.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-06 01:00",
+   "score": "Manchester United 3 - 1 Coventry City",
+   "pnl": 10.84
   },
   {
    "id": "B0017",
@@ -614,10 +614,10 @@
    "confidence": "Medium",
    "reason": "Multiple recent predictions (2‑0 scoreline, -1.25 Asian handicap) and expert comments label Leeds as the clear favourite, and the expected lineup includes key starters. With limited concrete data on form or injuries, the estimate remains cautious but leans heavily toward a Leeds win.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-06 01:00",
+   "score": "Leeds United 2 - 1 Ipswich Town",
+   "pnl": 7.84
   },
   {
    "id": "B0018",
@@ -672,10 +672,10 @@
    "confidence": "Medium",
    "reason": "Birmingham enter as slight favorites. Their striker Priske has a goal per game streak, and recent betting previews and predictions lean toward a Birmingham win. Charlton’s recent form is mixed and the head‑to‑head record is even, making a Birmingham victory the most probable single outcome.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-06 01:00",
+   "score": "Charlton Athletic 2 - 1 Birmingham City",
+   "pnl": -16.01
   },
   {
    "id": "B0019",
@@ -730,10 +730,10 @@
    "confidence": "Medium",
    "reason": "Cardiff are modest favorites at home despite a three‑game slump, while models and recent form give them a slight edge over Lincoln, who have won the last two meetings but lack strong recent momentum.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-06 01:00",
+   "score": "Cardiff City 3 - 2 Lincoln City",
+   "pnl": 12.55
   },
   {
    "id": "B0020",
@@ -787,10 +787,10 @@
    "confidence": "Medium",
    "reason": "Norwich City are strong favorites at home against Wrexham, who are struggling away from home. Norwich's improving defense and home advantage at Carrow Road give them the edge, despite the manager being unwell.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-06 01:00",
+   "score": "Norwich City 1 - 1 Wrexham AFC",
+   "pnl": -15.37
   },
   {
    "id": "B0021",
@@ -849,10 +849,10 @@
    "confidence": "Medium",
    "reason": "West Brom are favored by the market (44% implied) and Opta (37.9% win chance, implying ~45-50% total non-draw probability for them given the draw odds). Portsmouth are dealing with major injury issues, while West Brom have a sell-out away crowd and are in better form. The draw is a strong contender at 29%, but West Brom's superior squad depth and current form make them the single most likely outcome to win.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-06 01:00",
+   "score": "Portsmouth 0 - 2 West Bromwich Albion",
+   "pnl": 19.89
   },
   {
    "id": "B0022",
@@ -909,10 +909,10 @@
    "confidence": "Medium",
    "reason": "Stoke City are in strong form and backed to win this top-eight clash at home, despite missing key players Cisse and Ampah. QPR have a solid 29-point start but face a tough away test against a motivated Stoke side.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-06 01:00",
+   "score": "Stoke City 1 - 0 Queens Park Rangers",
+   "pnl": 26.0
   },
   {
    "id": "B0023",
@@ -965,10 +965,10 @@
    "confidence": "Medium",
    "reason": "Wolves are strong at home in the Championship and face a Southampton side that is struggling on the road. The match is a promotion six-pointer, giving Wolves high motivation to secure the win.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-06 01:00",
+   "score": "Wolverhampton Wanderers 4 - 1 Southampton",
+   "pnl": 11.58
   },
   {
    "id": "B0024",
@@ -1020,10 +1020,10 @@
    "confidence": "Medium",
    "reason": "Rayo Vallecano are strong at home and face a Levante side that is struggling away from home. The bookmakers heavily favor Rayo, and recent previews suggest Rayo have the edge in form and squad depth.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-06 01:00",
+   "score": "Rayo Vallecano 2 - 1 Levante",
+   "pnl": 12.34
   },
   {
    "id": "B0025",
@@ -1082,10 +1082,10 @@
    "confidence": "Medium",
    "reason": "Feyenoord are heavy favorites (1.23 odds) despite an 8-game winless run, facing a bottom-table Willem II side that is also struggling for form. Feyenoord's superior squad depth and Willem II's defensive frailties (conceding heavily in cup matches) make a Feyenoord win the most probable outcome, though the long winless streak introduces volatility.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-06 01:00",
+   "score": "Willem II 1 - 0 Feyenoord",
+   "pnl": -13.9
   },
   {
    "id": "B0026",
@@ -1138,10 +1138,10 @@
    "confidence": "High",
    "reason": "Lille are strong favorites at home against a severely depleted Auxerre side missing nine players, including key man Romain Faivre. Lille's recent form and home advantage, combined with Auxerre's defensive struggles and travel fatigue, make a Lille win the most probable outcome.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-06 01:00",
+   "score": "Lille 1 - 1 Auxerre",
+   "pnl": -20.43
   },
   {
    "id": "B0027",
@@ -1198,10 +1198,10 @@
    "confidence": "High",
    "reason": "Inter Milan are heavy favorites to beat Frosinone at home, backed by a significant quality gap and Frosinone's struggles as a newly promoted side. Despite a congested December schedule and the injury to defender Bisseck, Inter's depth and attacking firepower make them the clear choice to win.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-06 01:00",
+   "score": "Frosinone 4 - 4 Inter Milan",
+   "pnl": -19.82
   },
   {
    "id": "B0028",
@@ -1256,10 +1256,10 @@
    "confidence": "Medium",
    "reason": "Brighton are the favorites (41% implied) despite Mitoma's injury, while Forest are frustrated by recent draws and refereeing issues. Brighton's superior squad depth and recent form give them the edge, but the match is tight with a high draw probability.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-06 01:00",
+   "score": "Nottingham Forest 0 - 0 Brighton and Hove Albion",
+   "pnl": -12.81
   },
   {
    "id": "B0029",
@@ -1283,10 +1283,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 20 bookmakers gives Villarreal a 48% chance, the most likely result. Odds 2.10 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-06 01:00",
+   "score": "Villarreal 3 - 1 Real Sociedad",
+   "pnl": 13.82
   },
   {
    "id": "B0030",
@@ -2154,6 +2154,15 @@
   }
  ],
  "runs": [
+  {
+   "time": "2026-12-06 01:00",
+   "kind": "results",
+   "settled": 22,
+   "new_bets": 0,
+   "balance": 941.97,
+   "credits_remaining": 374,
+   "note": ""
+  },
   {
    "time": "2026-12-05 20:10",
    "kind": "picks",
