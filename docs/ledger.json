@@ -51,10 +51,10 @@
    "confidence": "Low",
    "reason": "Bookmakers' favourite: a consensus of 21 bookmakers gives Groningen a 43% chance, the most likely result. Odds 2.28 (Matchbook).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-05 06:28",
+   "score": "SC Telstar 1 - 1 Groningen",
+   "pnl": -9.7
   },
   {
    "id": "B0003",
@@ -78,10 +78,10 @@
    "confidence": "High",
    "reason": "Bookmakers' favourite: a consensus of 22 bookmakers gives Bayern Munich a 83% chance, the most likely result. Odds 1.17 (Matchbook).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-05 06:28",
+   "score": "Bayern Munich 1 - 0 SC Paderborn",
+   "pnl": 4.9
   },
   {
    "id": "B0004",
@@ -105,10 +105,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 24 bookmakers gives AS Roma a 56% chance, the most likely result. Odds 1.75 (Matchbook).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-05 06:28",
+   "score": "Bologna 1 - 0 AS Roma",
+   "pnl": -18.63
   },
   {
    "id": "B0005",
@@ -132,10 +132,10 @@
    "confidence": "High",
    "reason": "Bookmakers' favourite: a consensus of 21 bookmakers gives Paris Saint Germain a 66% chance, the most likely result. Odds 1.49 (1xBet).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-05 06:28",
+   "score": "Toulouse 0 - 2 Paris Saint Germain",
+   "pnl": 13.42
   },
   {
    "id": "B0006",
@@ -159,10 +159,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 20 bookmakers gives Alavés a 49% chance, the most likely result. Odds 2.02 (Unibet (SE)).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-05 06:28",
+   "score": "Alavés 2 - 2 Espanyol",
+   "pnl": -17.71
   },
   {
    "id": "B0007",
@@ -186,10 +186,10 @@
    "confidence": "Low",
    "reason": "Bookmakers' favourite: a consensus of 21 bookmakers gives West Ham United a 41% chance, the most likely result. Odds 2.48 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-05 06:28",
+   "score": "Sheffield United 1 - 1 West Ham United",
+   "pnl": -8.68
   },
   {
    "id": "B0008",
@@ -388,6 +388,15 @@
   }
  ],
  "runs": [
+  {
+   "time": "2026-12-05 06:28",
+   "kind": "results",
+   "settled": 6,
+   "new_bets": 0,
+   "balance": 963.6,
+   "credits_remaining": 400,
+   "note": ""
+  },
   {
    "time": "2026-12-05 01:23",
    "kind": "results",
