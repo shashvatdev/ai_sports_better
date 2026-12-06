@@ -1310,10 +1310,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 22 bookmakers gives Eintracht Frankfurt a 46% chance, the most likely result. Odds 2.18 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-06 05:36",
+   "score": "Eintracht Frankfurt 2 - 1 Werder Bremen",
+   "pnl": 14.53
   },
   {
    "id": "B0031",
@@ -1337,10 +1337,10 @@
    "confidence": "Low",
    "reason": "Bookmakers' favourite: a consensus of 21 bookmakers gives NEC Nijmegen a 44% chance, the most likely result. Odds 2.22 (Matchbook).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-06 05:36",
+   "score": "Sparta Rotterdam 0 - 3 NEC Nijmegen",
+   "pnl": 7.36
   },
   {
    "id": "B0032",
@@ -1364,10 +1364,10 @@
    "confidence": "Low",
    "reason": "Bookmakers' favourite: a consensus of 21 bookmakers gives PSV Eindhoven a 43% chance, the most likely result. Odds 2.30 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-06 05:36",
+   "score": "AZ Alkmaar 1 - 2 PSV Eindhoven",
+   "pnl": 7.76
   },
   {
    "id": "B0033",
@@ -1391,10 +1391,10 @@
    "confidence": "High",
    "reason": "Bookmakers' favourite: a consensus of 24 bookmakers gives Napoli a 71% chance, the most likely result. Odds 1.38 (Matchbook).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-06 05:36",
+   "score": "Napoli 0 - 1 Lecce",
+   "pnl": -17.73
   },
   {
    "id": "B0034",
@@ -1418,10 +1418,10 @@
    "confidence": "High",
    "reason": "Bookmakers' favourite: a consensus of 21 bookmakers gives AS Monaco a 76% chance, the most likely result. Odds 1.29 (Unibet (SE)).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-06 05:36",
+   "score": "AS Monaco 2 - 1 Angers",
+   "pnl": 4.99
   },
   {
    "id": "B0035",
@@ -1445,10 +1445,10 @@
    "confidence": "High",
    "reason": "Bookmakers' favourite: a consensus of 21 bookmakers gives RC Lens a 72% chance, the most likely result. Odds 1.36 (Unibet (SE)).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-06 05:36",
+   "score": "RC Lens 0 - 1 Le Havre",
+   "pnl": -16.68
   },
   {
    "id": "B0036",
@@ -1472,10 +1472,10 @@
    "confidence": "High",
    "reason": "Bookmakers' favourite: a consensus of 21 bookmakers gives Paris FC a 66% chance, the most likely result. Odds 1.48 (Pinnacle).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-06 05:36",
+   "score": "Paris FC 0 - 0 Le Mans FC",
+   "pnl": -16.18
   },
   {
    "id": "B0037",
@@ -1499,10 +1499,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 21 bookmakers gives Strasbourg a 45% chance, the most likely result. Odds 2.20 (1xBet).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-06 05:36",
+   "score": "Strasbourg 0 - 2 Lorient",
+   "pnl": -10.46
   },
   {
    "id": "B0038",
@@ -1526,10 +1526,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 24 bookmakers gives Manchester City a 46% chance, the most likely result. Odds 2.18 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-06 05:36",
+   "score": "Brentford 1 - 1 Manchester City",
+   "pnl": -10.26
   },
   {
    "id": "B0039",
@@ -1553,10 +1553,10 @@
    "confidence": "High",
    "reason": "Bookmakers' favourite: a consensus of 20 bookmakers gives Barcelona a 81% chance, the most likely result. Odds 1.20 (Matchbook).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-06 05:36",
+   "score": "Barcelona 4 - 1 Celta Vigo",
+   "pnl": 3.01
   },
   {
    "id": "B0040",
@@ -1580,10 +1580,10 @@
    "confidence": "Low",
    "reason": "Bookmakers' favourite: a consensus of 21 bookmakers gives Fortuna Sittard a 41% chance, the most likely result. Odds 2.46 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-06 05:36",
+   "score": "Fortuna Sittard 0 - 0 FC Zwolle",
+   "pnl": -4.87
   },
   {
    "id": "B0041",
@@ -2154,6 +2154,15 @@
   }
  ],
  "runs": [
+  {
+   "time": "2026-12-06 05:36",
+   "kind": "results",
+   "settled": 11,
+   "new_bets": 0,
+   "balance": 903.44,
+   "credits_remaining": 360,
+   "note": ""
+  },
   {
    "time": "2026-12-06 01:00",
    "kind": "results",
