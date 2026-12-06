@@ -1688,10 +1688,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 20 bookmakers gives CA Osasuna a 47% chance, the most likely result. Odds 2.08 (Unibet (SE)).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-07 00:59",
+   "score": "CA Osasuna 2 - 0 Elche CF",
+   "pnl": 9.91
   },
   {
    "id": "B0045",
@@ -1715,10 +1715,10 @@
    "confidence": "High",
    "reason": "Bookmakers' favourite: a consensus of 21 bookmakers gives Ajax a 72% chance, the most likely result. Odds 1.33 (Matchbook).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-07 00:59",
+   "score": "Ajax 4 - 0 FC Utrecht",
+   "pnl": 4.45
   },
   {
    "id": "B0046",
@@ -1742,10 +1742,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 21 bookmakers gives FC Twente Enschede a 59% chance, the most likely result. Odds 1.62 (Pinnacle).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-07 00:59",
+   "score": "Go Ahead Eagles 3 - 2 FC Twente Enschede",
+   "pnl": -8.72
   },
   {
    "id": "B0047",
@@ -1769,10 +1769,10 @@
    "confidence": "Low",
    "reason": "Bookmakers' favourite: a consensus of 24 bookmakers gives Everton a 41% chance, the most likely result. Odds 2.44 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-07 00:59",
+   "score": "Everton 2 - 2 Fulham",
+   "pnl": -4.27
   },
   {
    "id": "B0048",
@@ -1796,10 +1796,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 24 bookmakers gives Newcastle United a 53% chance, the most likely result. Odds 1.88 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-07 00:59",
+   "score": "Newcastle United 0 - 1 Sunderland",
+   "pnl": -8.46
   },
   {
    "id": "B0049",
@@ -1823,10 +1823,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 24 bookmakers gives Lazio a 48% chance, the most likely result. Odds 2.06 (Matchbook).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-07 00:59",
+   "score": "Lazio 2 - 2 Atalanta BC",
+   "pnl": -8.29
   },
   {
    "id": "B0050",
@@ -1850,10 +1850,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 21 bookmakers gives Lyon a 49% chance, the most likely result. Odds 2.00 (Coolbet).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-07 00:59",
+   "score": "Troyes 1 - 2 Lyon",
+   "pnl": 8.13
   },
   {
    "id": "B0051",
@@ -1877,10 +1877,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 22 bookmakers gives Borussia Dortmund a 58% chance, the most likely result. Odds 1.66 (Unibet (NL)).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-07 00:59",
+   "score": "FC Schalke 04 0 - 1 Borussia Dortmund",
+   "pnl": 5.26
   },
   {
    "id": "B0052",
@@ -1904,10 +1904,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 20 bookmakers gives Real Madrid a 62% chance, the most likely result. Odds 1.59 (Marathon Bet).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-07 00:59",
+   "score": "Athletic Bilbao 1 - 1 Real Madrid",
+   "pnl": -7.81
   },
   {
    "id": "B0053",
@@ -1958,10 +1958,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 21 bookmakers gives Rennes a 47% chance, the most likely result. Odds 2.10 (1xBet).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-07 00:59",
+   "score": "Rennes 4 - 3 Brest",
+   "pnl": 8.33
   },
   {
    "id": "B0055",
@@ -1985,10 +1985,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 24 bookmakers gives Arsenal a 49% chance, the most likely result. Odds 2.04 (Marathon Bet).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-07 00:59",
+   "score": "Tottenham Hotspur 1 - 1 Arsenal",
+   "pnl": -7.42
   },
   {
    "id": "B0056",
@@ -2012,10 +2012,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 22 bookmakers gives VfB Stuttgart a 51% chance, the most likely result. Odds 1.92 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-07 00:59",
+   "score": "Elversberg 5 - 2 VfB Stuttgart",
+   "pnl": -7.27
   },
   {
    "id": "B0057",
@@ -2039,10 +2039,10 @@
    "confidence": "High",
    "reason": "Bookmakers' favourite: a consensus of 24 bookmakers gives Juventus a 67% chance, the most likely result. Odds 1.48 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-07 00:59",
+   "score": "Juventus 4 - 0 Udinese",
+   "pnl": 5.13
   },
   {
    "id": "B0058",
@@ -2066,10 +2066,10 @@
    "confidence": "Low",
    "reason": "Bookmakers' favourite: a consensus of 20 bookmakers gives Getafe a 36% chance, the most likely result. Odds 2.82 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-07 00:59",
+   "score": "Getafe 0 - 3 Valencia",
+   "pnl": -3.46
   },
   {
    "id": "B0059",
@@ -2394,6 +2394,15 @@
   }
  ],
  "runs": [
+  {
+   "time": "2026-12-07 00:59",
+   "kind": "results",
+   "settled": 14,
+   "new_bets": 0,
+   "balance": 880.46,
+   "credits_remaining": 328,
+   "note": ""
+  },
   {
    "time": "2026-12-06 20:10",
    "kind": "picks",
