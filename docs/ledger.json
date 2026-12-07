@@ -2093,10 +2093,10 @@
    "confidence": "High",
    "reason": "Bookmakers' favourite: a consensus of 24 bookmakers gives AC Milan a 78% chance, the most likely result. Odds 1.26 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-07 05:44",
+   "score": "AC Milan 1 - 0 Parma",
+   "pnl": 2.67
   },
   {
    "id": "B0060",
@@ -2120,10 +2120,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 21 bookmakers gives Marseille a 48% chance, the most likely result. Odds 2.04 (1xBet).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-07 05:44",
+   "score": "Marseille 1 - 0 Nice",
+   "pnl": 6.91
   },
   {
    "id": "B0061",
@@ -2147,10 +2147,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 19 bookmakers gives Atlético Madrid a 60% chance, the most likely result. Odds 1.63 (Unibet (SE)).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-07 05:44",
+   "score": "Atlético Madrid 5 - 6 Real Betis",
+   "pnl": -6.51
   },
   {
    "id": "B0062",
@@ -2394,6 +2394,15 @@
   }
  ],
  "runs": [
+  {
+   "time": "2026-12-07 05:44",
+   "kind": "results",
+   "settled": 3,
+   "new_bets": 0,
+   "balance": 883.53,
+   "credits_remaining": 318,
+   "note": ""
+  },
   {
    "time": "2026-12-07 00:59",
    "kind": "results",
