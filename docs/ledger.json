@@ -2447,10 +2447,10 @@
    "confidence": "Medium",
    "reason": "Feyenoord enter the match amid a nine‑match winless streak and are missing defender Anis Hadj Moussa, while Viking have their captain Zlatko Tripic available at home. The combination of Feyenoord's poor recent form and a key injury raises Viking's chance above the bookmakers' estimate.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-09 04:08",
+   "score": "Viking FK 3 - 2 Feyenoord",
+   "pnl": 22.02
   },
   {
    "id": "B0067",
@@ -2503,10 +2503,10 @@
    "confidence": "High",
    "reason": "All available reports point to Villarreal as the clear favorite at home, with the coach emphasizing the need to avoid dropping points and analysts stating the Yellow Submarine is unlikely to be upset. Sabah will have a modest fan presence in Spain, but Villarreal’s quality and motivation dominate.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-09 04:08",
+   "score": "Villarreal 4 - 2 Sabah FK",
+   "pnl": 4.63
   },
   {
    "id": "B0068",
@@ -2560,10 +2560,10 @@
    "confidence": "Medium",
    "reason": "Norwich are slight favorites despite missing a midfielder and their manager being on medical leave; Blackburn have a defender back after appeal and will be at home, but recent form data is unavailable, making the outcome uncertain.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-09 04:08",
+   "score": "Blackburn Rovers 2 - 2 Norwich City",
+   "pnl": -14.95
   },
   {
    "id": "B0069",
@@ -2618,10 +2618,10 @@
    "confidence": "Medium",
    "reason": "Swansea have strong home form and a superior head‑to‑head record, while Bolton are missing their main striker. The balance of evidence points to a Swansea win.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-09 04:08",
+   "score": "Swansea City 1 - 2 Bolton Wanderers",
+   "pnl": -14.66
   },
   {
    "id": "B0070",
@@ -2678,10 +2678,10 @@
    "confidence": "Medium",
    "reason": "West Brom are strong at home and have a better recent run than Cardiff, who are winless away. Head‑to‑head stats favour the Baggies, and despite a late injury to Brayann Pereira, their predicted XI remains solid. Cardiff are dealing with a defensive injury to Fish, adding to their away woes. All signs point to a West Brom win.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-09 04:08",
+   "score": "West Bromwich Albion 1 - 1 Cardiff City",
+   "pnl": -14.36
   },
   {
    "id": "B0071",
@@ -2738,10 +2738,10 @@
    "confidence": "Medium",
    "reason": "Wrexham are at home, pushing for a playoff place and have key attackers Dobson and Rathbone in form. Their recent league result was a 1-1 draw with Norwich, and a midfield injury (Ben Whiteman) appears less serious, likely leaving the squad near full strength. Charlton’s recent form and lineup details are unclear, making Wrexham the most probable winner.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-09 04:08",
+   "score": "Wrexham AFC 2 - 0 Charlton Athletic",
+   "pnl": 10.98
   },
   {
    "id": "B0072",
@@ -2798,10 +2798,10 @@
    "confidence": "Medium",
    "reason": "Recent previews and betting tips from several outlets (Squawka, Sports Mole, BBC) highlight the likelihood of a low‑scoring stalemate, and Sheffield United are dealing with a defender suspension. The convergence of these qualitative signals makes a draw the most probable single outcome.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-09 04:08",
+   "score": "Millwall 2 - 2 Sheffield United",
+   "pnl": 34.47
   },
   {
    "id": "B0073",
@@ -2857,10 +2857,10 @@
    "confidence": "Medium",
    "reason": "Recent predictions and stats from BBC and Squawka point to Wolves as the slight favorites, and QPR’s latest loss to Stoke suggests they are struggling. With Wolves generally stronger in recent Championship fixtures, they have the highest chance of winning.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-09 04:08",
+   "score": "Queens Park Rangers 0 - 1 Wolverhampton Wanderers",
+   "pnl": 17.04
   },
   {
    "id": "B0074",
@@ -2916,10 +2916,10 @@
    "confidence": "Medium",
    "reason": "Galatasaray enter the match on a strong Champions League winning run and are motivated to add to Turkish history, while AEK have a solid home record but mixed recent form. The balance of recent performance and motivation gives Galatasaray a slight edge.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-09 04:08",
+   "score": "AEK Athens 3 - 3 Galatasaray",
+   "pnl": -13.25
   },
   {
    "id": "B0075",
@@ -2975,10 +2975,10 @@
    "confidence": "Medium",
    "reason": "Roma are slight favorites at home but recent defensive lapses, a key midfield injury and Dybala’s goal drought lower their edge. Sporting’s form is unclear, so Roma’s home advantage and higher odds keep them the most likely outcome.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-09 04:08",
+   "score": "AS Roma 0 - 0 Sporting Lisbon",
+   "pnl": -12.98
   },
   {
    "id": "B0076",
@@ -3030,10 +3030,10 @@
    "confidence": "Medium",
    "reason": "PSG are the clear favorites based on squad quality and recent dominance over Villa, while Villa are motivated but lack concrete advantages. The most likely result is a PSG win.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-09 04:08",
+   "score": "Aston Villa 1 - 1 Paris Saint Germain",
+   "pnl": -12.72
   },
   {
    "id": "B0077",
@@ -3091,10 +3091,10 @@
    "confidence": "Medium",
    "reason": "Barcelona host Manchester City in a Champions League tie. Barcelona are missing Pedri (groin) and Lamine Yamal (hamstring) but have two returning players, while City have João Cancelo available and a travelling squad confirmed. Home advantage and slightly higher bookmaker consensus suggest Barcelona as the most likely single outcome.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-09 04:08",
+   "score": "Barcelona 2 - 1 Manchester City",
+   "pnl": 12.47
   },
   {
    "id": "B0078",
@@ -3150,10 +3150,10 @@
    "confidence": "High",
    "reason": "Bayern are at home, on a record winning run and have key defenders Upamecano and Olise back. Coach Thomas Tuchel wants three wins before the winter break, giving strong motivation. Slavia have no comparable recent form or home advantage. Bayern’s lineup looks intact, making them the most likely winner.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-09 04:08",
+   "score": "Bayern Munich 3 - 5 Slavia Praha",
+   "pnl": -18.33
   },
   {
    "id": "B0079",
@@ -3207,10 +3207,10 @@
    "confidence": "Medium",
    "reason": "Napoli are clear favorites at home despite a dip in Serie A form, while Club Brugge are also described as being in crisis. The coach of Brugge admits they have little chance, and most preview sources back a Napoli win.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-09 04:08",
+   "score": "Napoli 2 - 1 Club Brugge",
+   "pnl": 10.07
   },
   {
    "id": "B0080",
@@ -3267,10 +3267,10 @@
    "confidence": "Medium",
    "reason": "United are expected to field a settled side at home, keeping their normal pre‑match routine, while Leipzig have made eight changes and are missing Tielemans, suggesting a weaker lineup. United’s revitalised form and home advantage make them the most likely winner.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-09 04:08",
+   "score": "Manchester United 1 - 1 RB Leipzig",
+   "pnl": -11.62
   },
   {
    "id": "B0081",
@@ -3294,10 +3294,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 21 bookmakers gives Birmingham City a 64% chance, the most likely result. Odds 1.50 (Unibet (SE)).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-09 04:08",
+   "score": "Birmingham City 3 - 3 Watford",
+   "pnl": -11.38
   },
   {
    "id": "B0082",
@@ -3321,10 +3321,10 @@
    "confidence": "Low",
    "reason": "Bookmakers' favourite: a consensus of 22 bookmakers gives West Ham United a 41% chance, the most likely result. Odds 2.46 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-09 04:08",
+   "score": "West Ham United 0 - 2 Middlesbrough",
+   "pnl": -5.58
   },
   {
    "id": "B0083",
@@ -4089,6 +4089,15 @@
   }
  ],
  "runs": [
+  {
+   "time": "2026-12-09 04:08",
+   "kind": "results",
+   "settled": 17,
+   "new_bets": 0,
+   "balance": 899.91,
+   "credits_remaining": 270,
+   "note": ""
+  },
   {
    "time": "2026-12-08 22:38",
    "kind": "picks",
