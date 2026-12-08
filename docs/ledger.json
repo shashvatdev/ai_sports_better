@@ -2266,10 +2266,10 @@
    "confidence": "Medium",
    "reason": "Venezia play at home against a Sassuolo side that is expected to rotate, missing goalkeeper Davide Turati and possibly key striker Domenico Berardi. Both clubs sit in the relegation zone, but the combination of home advantage and Sassuolo's weakened lineup makes Venezia the most likely winner.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-08 06:17",
+   "score": "Venezia 2 - 1 Sassuolo",
+   "pnl": 17.72
   },
   {
    "id": "B0064",
@@ -2328,10 +2328,10 @@
    "confidence": "Medium",
    "reason": "Fiorentina are home side but face internal turmoil, while Cagliari are motivated after a recent win and have a doubtful goalkeeper. The balance of home advantage and the return of forward Arthur Atta gives Fiorentina a slight edge.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-08 06:17",
+   "score": "Fiorentina 3 - 1 Cagliari",
+   "pnl": 10.33
   },
   {
    "id": "B0065",
@@ -2387,10 +2387,10 @@
    "confidence": "Medium",
    "reason": "Sevilla sit fifth and are fighting to hold that spot, while Málaga sit bottom and are in a deep crisis. Sevilla enjoy a home crowd at the Sánchez‑Pizjuán and Málaga have a key midfielder, Carlos Dotor, doubtful with a hamstring. All signs point to Sevilla being the most likely winner.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-08 06:17",
+   "score": "Sevilla 6 - 1 Málaga",
+   "pnl": 6.48
   },
   {
    "id": "B0066",
@@ -3328,6 +3328,15 @@
   }
  ],
  "runs": [
+  {
+   "time": "2026-12-08 06:17",
+   "kind": "results",
+   "settled": 3,
+   "new_bets": 0,
+   "balance": 918.06,
+   "credits_remaining": 296,
+   "note": ""
+  },
   {
    "time": "2026-12-07 22:59",
    "kind": "picks",
