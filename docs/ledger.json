@@ -4198,10 +4198,10 @@
    "confidence": "Medium",
    "reason": "AZ are strong at home and face a Sturm side that has been conceding heavily; despite the loss of winger Ayoub Oufkir, AZ’s overall quality and recent Europa League experience make them the most likely winners.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-11 02:48",
+   "score": "AZ Alkmaar 1 - 0 SK Sturm Graz",
+   "pnl": 6.12
   },
   {
    "id": "B0098",
@@ -4255,10 +4255,10 @@
    "confidence": "Medium",
    "reason": "Hoffenheim are under pressure to collect points to stay alive in the group, while Anderlecht have home advantage but lack clear form data. The slight edge goes to Hoffenheim.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-11 02:48",
+   "score": "Anderlecht 1 - 4 TSG Hoffenheim",
+   "pnl": 22.34
   },
   {
    "id": "B0099",
@@ -4313,10 +4313,10 @@
    "confidence": "Medium",
    "reason": "Marseille are strong at home in the Europa League and face a Celta Vigo side missing key striker Iago Aspas. Despite the match being played behind closed doors due to fan violence, Marseille's superior squad depth and home advantage make them the most likely to win.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-11 02:48",
+   "score": "Marseille 1 - 1 Celta Vigo",
+   "pnl": -13.68
   },
   {
    "id": "B0100",
@@ -4375,10 +4375,10 @@
    "confidence": "Medium",
    "reason": "Celtic are the clear favorites despite a significant injury list, as Omonoia faces a severe five-man injury crisis that weakens their defensive structure. Celtic's squad depth and recent form under Martin O'Neill give them the edge in this away fixture, although the absence of key players like Osmand and Hassan reduces their dominance.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-11 02:48",
+   "score": "Omonoia FC 2 - 3 Celtic",
+   "pnl": 16.36
   },
   {
    "id": "B0101",
@@ -4432,10 +4432,10 @@
    "confidence": "Medium",
    "reason": "Crystal Palace are the clear favorites based on squad depth and recent Premier League form, despite a demoralizing injury-time loss in their last match. Jagiellonia are strong at home in Poland but face a significant quality gap against a top-tier English side.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-11 02:48",
+   "score": "Jagiellonia Białystok 2 - 2 Crystal Palace",
+   "pnl": -13.14
   },
   {
    "id": "B0102",
@@ -4489,10 +4489,10 @@
    "confidence": "Medium",
    "reason": "Rennes are the clear home favourite, but they are missing four players and will likely rotate heavily, while Dinamo Zagreb will field a stronger side. The odds and predictions lean towards a Rennes win, yet the missing key players and high‑scoring nature of the fixture raise the chance of a draw.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-11 02:48",
+   "score": "Rennes 2 - 1 Dinamo Zagreb",
+   "pnl": 10.42
   },
   {
    "id": "B0103",
@@ -4545,10 +4545,10 @@
    "confidence": "Medium",
    "reason": "NEC has stronger recent form and home advantage is neutralised by travel; however, internal turmoil (coach absence and staff issues) may reduce their edge, making the match close but still favouring NEC.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-11 02:48",
+   "score": "FC Ararat-Armenia 2 - 3 NEC Nijmegen",
+   "pnl": 5.55
   },
   {
    "id": "B0104",
@@ -4572,10 +4572,10 @@
    "confidence": "High",
    "reason": "Bookmakers' favourite: a consensus of 20 bookmakers gives Juventus a 75% chance, the most likely result. Odds 1.29 (Matchbook).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-11 02:48",
+   "score": "Hapoel Be'er Sheva 1 - 5 Juventus",
+   "pnl": 5.38
   },
   {
    "id": "B0105",
@@ -4599,10 +4599,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 20 bookmakers gives Olympiakos Piraeus a 62% chance, the most likely result. Odds 1.57 (Unibet (NL)).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-11 02:48",
+   "score": "NK Celje 1 - 1 Olympiakos Piraeus",
+   "pnl": -11.99
   },
   {
    "id": "B0106",
@@ -4846,9 +4846,306 @@
    "settled": null,
    "score": null,
    "pnl": null
+  },
+  {
+   "id": "B0115",
+   "match_id": "dd58d91fd38ea068041fc37be366c5eb",
+   "sport_key": "soccer_germany_bundesliga",
+   "sport": "Football",
+   "league": "Bundesliga - Germany",
+   "match": "Hamburger SV vs FC Schalke 04",
+   "home": "Hamburger SV",
+   "away": "FC Schalke 04",
+   "commence_time": "2026-12-11T19:30:00Z",
+   "start": "2026-12-12 01:00",
+   "placed": "2026-12-11 02:48",
+   "pick": "Hamburger SV",
+   "odds": 2.41,
+   "prob": 0.45,
+   "market_prob": 0.4136,
+   "edge": 0.0845,
+   "analysis": {
+    "pick": "Hamburger SV",
+    "win_probability": 0.45,
+    "confidence": "Medium",
+    "summary": "HSV have just come off a 2-1 home win over Union Berlin and are playing at home, giving them a slight edge despite missing several players through injury. Schalke have no clear recent form advantage and only a minor boost with Timo Becker returning. The balance of evidence points to HSV as the most likely single outcome.",
+    "factors": {
+     "recent_form": "HSV beat Union Berlin 2-1 on 8 Dec (Vieira scored); Schalke recent form not found.",
+     "home_away": "HSV are at home; home record this season not found.",
+     "head_to_head": "First Bundesliga meeting since 2018; no recent head‑to‑head data.",
+     "injuries_suspensions": "Hamburger SV missing six players including Warmed Omari (ankle ligament tear) and Omari doubtful for the match; Lokonga returns. Schalke injuries not found.",
+     "expected_lineup": "Timo Becker back in Schalke plans (8/13); Lokonga returns for HSV (9). Full line‑ups not found.",
+     "key_players": "Fabio Vieira scored in the recent win for HSV; his form looks good. Schalke key players not identified.",
+     "bench_rotation": "Not found.",
+     "context": "HSV have momentum from recent win; no major fixture congestion reported for either side."
+    },
+    "risks": [
+     "HSV missing six players could reduce their attacking threat.",
+     "Schalke may be motivated to upset a home side and could exploit HSV's weakened squad."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbjJXT1FhVEFRYzBwdmJKekprZWJsOERQNnRxbU91NjZKdG9JVWJRVHlfTFJ0aW9vZWg0QUtxMjl4ZnJWSDR0eWhfVHdvX0gtRXh4ZVl2TE5vd2VGdV9MNlcxOFcwRUYtazJkVFE3SzAxNUJTSF9OUzdrdmExeWRTOHQxc0c1SW5HWVFtRGNONFZzQUJycEhVRl9YUkZueTduaEFKNw?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRVy1xRWZoRWNwOWt4aWJsQllsSUhVdjRHamcwbnhXcXhZWnJRSVBuN1VpTk5MSnc3QXlOeWVhQkFTMWJJVTl2Y3ZDa1Zzb3c?oc=5",
+     "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM015Sm5WYzZ4X3BXQ0J4QTdMUzMtTDJ4MzNWZUNOSlUwRVJNTHpicXlldGJLZkhzbnpQNjV2ZHAwN05fRTZSV2I2QlNadWFBNTd5SHI2YVg1UjM2aTRPZ29MX3lsMXlSRXcxV0dVNVRhYlFRSW1DVHZMOEdMRmR2NEdEMUJNcGpFaGFudGJOTVNXNjhHeXhwcHAzSTlYbDh1RVpvUE53?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LSjgtTWxORzM5V3VwbXRkYmdETVg3NHk2TGJEVWllaFYxOVRTenpIdTBScGxmWThnZzNRVUZUel9rSTlSaDYtc1ozR1phSDA?oc=5",
+     "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSWdick9jUndJaFZGRExHb1JYb1ViQWwyZWhKakR1clNFdVdCbDFzLXRZamYxZTJsdkJGcjhFRXd1VkdxNVRPLS15VnQyRHNyakkxaGtsTUdKUk1Ub3BFeW1lREkyc2lycXZNR0NMaUVHYk9sMXhTNDlnSWhRZU01bzNETTlNZ05WUWs0Zlc0ZW1BY1pfMDloSjdsM1pDdzh0RTJz?oc=5",
+     "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaTA2eU9XUlBSM1I2SXFoZVUwSzVXNnNseUJzYXZ6OGlETy1yLXZNTU1iUWUxMnpnWXFoZjVNcVdzUDJQZTBaMDlXWGJtek9NWmdZd3JvY05jWlBOR2x0cEVuU0ZvM3NjbUhyS2M0cEpMa0JwY190ZXFPZ3lfeEI2Ti1TWXN2TU1FZmY5b09jMDUyc3JKODNPWlVfRU9vXzdCX1E?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   },
+   "stake": 14.7,
+   "confidence": "Medium",
+   "reason": "HSV have just come off a 2-1 home win over Union Berlin and are playing at home, giving them a slight edge despite missing several players through injury. Schalke have no clear recent form advantage and only a minor boost with Timo Becker returning. The balance of evidence points to HSV as the most likely single outcome.",
+   "model": "groq",
+   "status": "pending",
+   "settled": null,
+   "score": null,
+   "pnl": null
+  },
+  {
+   "id": "B0116",
+   "match_id": "1b63a3566be0565c98f62582f98a34e3",
+   "sport_key": "soccer_italy_serie_a",
+   "sport": "Football",
+   "league": "Serie A - Italy",
+   "match": "Udinese vs Frosinone",
+   "home": "Udinese",
+   "away": "Frosinone",
+   "commence_time": "2026-12-11T19:45:00Z",
+   "start": "2026-12-12 01:15",
+   "placed": "2026-12-11 02:48",
+   "pick": "Frosinone",
+   "odds": 2.28,
+   "prob": 0.45,
+   "market_prob": 0.4394,
+   "edge": 0.026,
+   "analysis": {
+    "pick": "Frosinone",
+    "win_probability": 0.45,
+    "confidence": "Low",
+    "summary": "Recent news shows Udinese coming off a heavy 4‑0 loss to Juventus and appears unsettled, while Frosinone’s coach emphasizes the team’s identity and confidence ahead of the clash. With limited concrete data on form, injuries or line‑ups, the balance tips slightly toward Frosinone as the most probable single outcome.",
+    "factors": {
+     "recent_form": "Udinese suffered a 4‑0 defeat to Juventus (headline 17) and coach Kamara admitted nothing worked (headline 15).",
+     "home_away": "not found",
+     "head_to_head": "not found",
+     "injuries_suspensions": "not found",
+     "expected_lineup": "not found",
+     "key_players": "not found",
+     "bench_rotation": "not found",
+     "context": "Frosinone’s coach Alvini highlighted the team’s identity and confidence before the match (headline 14)."
+    },
+    "risks": [
+     "Udinese may benefit from playing at home and could field a stronger XI than expected.",
+     "Lack of concrete injury or lineup information makes the assessment uncertain."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjaWthM01kSjB5TkFMWlAxREpTcC1nZ2cxNlBRLXEzWC1PYnp1WXBWYW9WX1E5LUdOLVdsRXNrVGFFcExDamh1QW4tX3N1dVk?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zVEhlWTMtNHBqQjUtSk1GcWZtSkpfSEdfcW9pb3FWS0NSSHlZT1U2Mmg5djNRb1kyajZIcHdyZlhfV2RRYjBEQnpuQkREVmc?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1Rjh5MmtkVFIzWmdCSEJtdi1LVWVhMmY0UVRTY2pKdThEUUNqeW01ZFg5cWdpX3p2NGZZamJVcnRwTlpLYWRkMmdGblZCQ2M?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   },
+   "stake": 7.2,
+   "confidence": "Low",
+   "reason": "Recent news shows Udinese coming off a heavy 4‑0 loss to Juventus and appears unsettled, while Frosinone’s coach emphasizes the team’s identity and confidence ahead of the clash. With limited concrete data on form, injuries or line‑ups, the balance tips slightly toward Frosinone as the most probable single outcome.",
+   "model": "groq",
+   "status": "pending",
+   "settled": null,
+   "score": null,
+   "pnl": null
+  },
+  {
+   "id": "B0117",
+   "match_id": "04006bf5491b1c28063fcc8f2dfeda90",
+   "sport_key": "soccer_france_ligue_one",
+   "sport": "Football",
+   "league": "Ligue 1 - France",
+   "match": "Auxerre vs Toulouse",
+   "home": "Auxerre",
+   "away": "Toulouse",
+   "commence_time": "2026-12-11T19:45:00Z",
+   "start": "2026-12-12 01:15",
+   "placed": "2026-12-11 02:48",
+   "pick": "Toulouse",
+   "odds": 1.91,
+   "prob": 0.58,
+   "market_prob": 0.5113,
+   "edge": 0.1078,
+   "analysis": {
+    "pick": "Toulouse",
+    "win_probability": 0.58,
+    "confidence": "Medium",
+    "summary": "Auxerre have failed to win in their last six league games and are coming into this home match on a poor run, while Toulouse are favored by recent predictions to take the three points. With limited evidence of injuries or major lineup changes, the balance of probability leans to a Toulouse victory.",
+    "factors": {
+     "recent_form": "Auxerre are winless in six matches (headline 16). Toulouse recent form not found.",
+     "home_away": "Auxerre home record this season not found; Toulouse away record not found.",
+     "head_to_head": "BBC head‑to‑head stats referenced (headline 4) but specific numbers not available.",
+     "injuries_suspensions": "not found",
+     "expected_lineup": "not found",
+     "key_players": "not found",
+     "bench_rotation": "not found",
+     "context": "Auxerre are hosting a charity drive (headline 3) and have a six‑match winless streak (headline 16); a Telecom Asia Sport preview predicts the visitors will take three points (headline 9)."
+    },
+    "risks": [
+     "Auxerre could be motivated by playing at home and the charity event.",
+     "Potential undisclosed injuries or suspensions could affect Toulouse.",
+     "Ligue 1 matches can be unpredictable; a draw or upset is possible."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ONWoxOFFZOUFtdnotQ3lpSGZSSjNGREhSODV3WlV0Y3QtLU9pRTltTTJwZC1Dc0g2UHFRLTRZX1NUTFMzby1QLTEtUmNJX3ByUVFlYnVpUG1MSlUxbmNhNjN0QQ?oc=5",
+     "https://news.google.com/rss/articles/CBMixAFBVV95cUxQajBsVVN6b3NlOGNFeVRJQ09VanN2LXVQWGFtSUU4c2VfMTdESWxkckpqX0lZb0pvdTZHbFc4S3ZCNUhoZy00MUNMQU1GbzdwMndXM2hadGVQelVvMHVjNGJuWG50cUJFcUYwWTI1Z0ZIR1dNM2FScnBFTS16VGtmcXU2UU1pbVFBNXl3bWhlNFNHOTVHN1BSUE56QUFpdG1SbDV0azlFQnhKUmVxODFzU0p6bmxMMFZDMG9CYzh4bVNqalVM?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lU1AzN29QX2NYSnJ5WXl4a3VET2MzVkhLVUgtMW1ocWRKaThGdENJTGIwWks0ODZCbktuWGdHRmhPTGFva0RqNFRoc1JkdGM?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xLTZxWThPY05oS1otbVRudjhxajN5ekhBdkl5blVPRzItWFNiWGVyRmk1Mk1hdEVNNFlKajdycDNmSHpNSVFXcjcyR242TWc?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   },
+   "stake": 14.26,
+   "confidence": "Medium",
+   "reason": "Auxerre have failed to win in their last six league games and are coming into this home match on a poor run, while Toulouse are favored by recent predictions to take the three points. With limited evidence of injuries or major lineup changes, the balance of probability leans to a Toulouse victory.",
+   "model": "groq",
+   "status": "pending",
+   "settled": null,
+   "score": null,
+   "pnl": null
+  },
+  {
+   "id": "B0118",
+   "match_id": "47bfe91f9fbf172b58a05ba2416f2f32",
+   "sport_key": "soccer_spain_la_liga",
+   "sport": "Football",
+   "league": "La Liga - Spain",
+   "match": "Elche CF vs Sevilla",
+   "home": "Elche CF",
+   "away": "Sevilla",
+   "commence_time": "2026-12-11T20:00:00Z",
+   "start": "2026-12-12 01:30",
+   "placed": "2026-12-11 02:48",
+   "pick": "Sevilla",
+   "odds": 2.02,
+   "prob": 0.58,
+   "market_prob": 0.4921,
+   "edge": 0.1716,
+   "analysis": {
+    "pick": "Sevilla",
+    "win_probability": 0.58,
+    "confidence": "Medium",
+    "summary": "Sevilla arrive on a five‑match unbeaten run and are expected to keep their winning streak, while Elche’s recent form is unclear and they have no obvious advantage. Minor injury concerns for Sevilla (Fofana, Agoumé, Guridi) exist, but the returning Miguel Sierra strengthens them, making a Sevilla win the most probable outcome.",
+    "factors": {
+     "recent_form": "Sevilla are on a five‑match unbeaten run (headline 6) and are predicted to continue their winning streak (headline 5). Elche’s recent form is not reported.",
+     "home_away": "not found",
+     "head_to_head": "not found",
+     "injuries_suspensions": "Miguel Sierra is back training with Sevilla, shortening his injury lay‑off (headline 10). Fofana, Agoumé and Guridi are training separately, suggesting possible fitness issues (headline 12).",
+     "expected_lineup": "The preview (headline 1) lists line‑ups; Sevilla’s likely XI includes the returning Sierra, while the status of Fofana, Agoumé and Guridi is uncertain.",
+     "key_players": "Sevilla’s key influence could be Miguel Sierra returning to action (headline 10); Elche’s key players are not identified in the sources.",
+     "bench_rotation": "not found",
+     "context": "Sevilla are motivated to extend their unbeaten run (headline 6) and maintain momentum; Elche’s situation (relegation battle, home advantage) is not detailed."
+    },
+    "risks": [
+     "Potential absences of Sevilla’s Fofana, Agoumé and Guridi could weaken the defense.",
+     "Elche’s unknown recent form and possible home advantage could make the match tighter."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbFhFQkpJSXhZWS1DVVBFOURMbHlpM1lVbTJEYkFIMHByNnZpc2ozZ2xmZTdQVlFYeERBaVlIcnB6eVZXUzhmWUU1ckNBN1A4TEI3bDJfVWtucTlnVW9kanFFY3plTm9HN3hMMU1LMm1uWEFIZ0djQXp0R25kWjQ4UGxTQzd5NnhJajhF?oc=5",
+     "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLXVhTlp3UXhxU2tzLTJ2ZnA5MmRQRlJOM1hMVXZ2OE5nMm12cElvdlZGVElvcGExdU1ucEwyMi1acWZfSFJ3U3g2VjVvZkZlN1U5QnljNDNSRWR4b3RyTFRvNnVlYXpQOTlpcWlxOE1JTlgwM21lRkF1QkRCOTBNSl93RlB1VzBHM1VqR2FxbGZRLTdScHBmLUM0emdtbm1TeW9vdkpjNjFPZTRNd3VtWVExOURLZTVraUI3UmVaNA?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yYVpNVWlLYkF1TEowWkNUeTJRZkVSYmR1YWZmSGQ3Q2U3OXpONVRsS05MaEc1N1JBX0dTN3ZMQ25PSlEyZERsRkE3LVk3SUk?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40OXh3TElXdTBRcU5Xa3M5Rm1MaFc2NkJQclRId1hNV2FNTzNOcHZXME1XbTkzakdsdEZGendzZnpZNVVuc0t3ZktZcmhZTTQ?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBuTUFwYWVoRW1veElGVGpjd0NJSjNfX0U1aTRpYUFkamJwVU9wU1loOGhGdWk2SXZrRGtjRFlKVUVIeHRkZ1ExMkE3XzJfZ1k?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   },
+   "stake": 13.98,
+   "confidence": "Medium",
+   "reason": "Sevilla arrive on a five‑match unbeaten run and are expected to keep their winning streak, while Elche’s recent form is unclear and they have no obvious advantage. Minor injury concerns for Sevilla (Fofana, Agoumé, Guridi) exist, but the returning Miguel Sierra strengthens them, making a Sevilla win the most probable outcome.",
+   "model": "groq",
+   "status": "pending",
+   "settled": null,
+   "score": null,
+   "pnl": null
+  },
+  {
+   "id": "B0119",
+   "match_id": "b33fa812848bb6e14c4524862fbeb6c0",
+   "sport_key": "soccer_efl_champ",
+   "sport": "Football",
+   "league": "Championship",
+   "match": "Bolton Wanderers vs Wrexham AFC",
+   "home": "Bolton Wanderers",
+   "away": "Wrexham AFC",
+   "commence_time": "2026-12-11T20:00:00Z",
+   "start": "2026-12-12 01:30",
+   "placed": "2026-12-11 02:48",
+   "pick": "Wrexham AFC",
+   "odds": 2.68,
+   "prob": 0.44,
+   "market_prob": 0.3688,
+   "edge": 0.1792,
+   "analysis": {
+    "pick": "Wrexham AFC",
+    "win_probability": 0.44,
+    "confidence": "Medium",
+    "summary": "Wrexham arrive unbeaten after a 2-0 win over Charlton and are motivated to keep play‑off hopes alive, while Bolton are dealing with injuries to Sam Dalby and lack clear home‑form data. The balance of recent form and motivation makes a Wrexham win the most likely outcome.",
+    "factors": {
+     "recent_form": "Wrexham are unbeaten, beating Charlton 2-0 on 11 Dec ([11]) and seeking another unbeaten night ([6]). Bolton recent form not found.",
+     "home_away": "not found",
+     "head_to_head": "not found",
+     "injuries_suspensions": "Wrexham have seven players returning from injury ahead of the clash ([4]); Bolton's Sam Dalby is injured with an uncertain return date ([14]).",
+     "expected_lineup": "not found",
+     "key_players": "Ex‑Bolton skipper George Thomason is in strong form for Wrexham ([7]) and expresses confidence ahead of the trip ([16]).",
+     "bench_rotation": "not found",
+     "context": "Wrexham are urged by manager Parkinson to seize a play‑off chance tonight ([17]); Bolton are expected to provide a \"really tough\" test ([15])."
+    },
+    "risks": [
+     "Bolton's home advantage could offset their injury concerns.",
+     "Seven returning Wrexham players may still be lacking match fitness.",
+     "Lack of head‑to‑head data makes the matchup less certain."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OZGVyVGcyWjhvVl9OdWRjZmtVMVJXUUpWYWxTMm5pN2ZBSXRLOERuUExFNVVKMGVDbzY1UFdRclZObmZNZG9qaldyVk5jalhXOGZvNzZESXJseTU5N0E0dmNyZi1fTEFR?oc=5",
+     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTjE1SEtOWHJYZ3pibkl5QkNLQnN2TmFDV3NMLThtNDJ4SjhnRzZsOXBUQjN5dm94R205QWJSODJrOFhZbkVyazNZMm02RGRuTEZxb3lvODEtSjAzNE5Fa0ZhOEVHQWNZbzZrVkotRGhyTmJaS01CSW9wbmhuRVpMWGJZcmZMaXdx?oc=5",
+     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaFg1WUd2OC14THVqVXY3UVI2OFRMWFNvX0hHVXItRXFVLTMtZXBGODFrYld3MkdSbkt3NGpqSVpLeFFuQmRoWHo0a1JfcmpmUVJTX0UwZHUtNmlmblhPUnYtSDJBbTBMTTZFc045aG02S2FTVnYwY2tzdWYwMXhua3cycFdoQm1X?oc=5",
+     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVVBPclphblJESS1uMk1RN0NGM2xXdEUxWjI1bjRlWUFwaVJPdUV6UFVncTBfbFNHZHNiQ1lOTy05YVBnTHd2NnAzNG5SZWpiNzJsZl80b0N3NllLZWo1UUVNdXdYVjZfN2ltY3E0VzhxTnNzQXJPbTBCVjAwdXY3Q2NoWWpZNFVLM1JFVDJKZEF1VjVBSWNUUw?oc=5",
+     "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZTRhOVlIenpRcWUyWmliZGxTNzg3UzBvRDVLZ0lXYWtBS3JpV2JyMmJIM0lDVUVXUGIxNU85emFpLXlqNEhzOGJYeHliWE0xLUxqelJROVY0eTN6RkJ2UXU2eXRscVl4QnUyVTlaNE9oemNzOHJISWp5dmdqbTV5WklyLWM2S28?oc=5",
+     "https://news.google.com/rss/articles/CBMipgFBVV95cUxQc2UwSW1EbXNyVXNTc0FPLWk5VXpEMTU5cmdmOEgzcm9hdnQtdVc0OEF3MG5ZY3ZZS2oxZVRWNHpVVDBqV2RmSnAtX0RVQmx1Q0k5MG5EZVpkN05jWGtlMHV5NzhhekhRdllpa1JBMVpYcU1xalFxQ2ZmWkIzeWp2MTl3a19GanFuTE9VZHVqMW1DQ2NXYlRhNmVaUS1YV2FsQ1huNVlR?oc=5",
+     "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeUtnNFFBR3U5UDJmMmlSakgxcG15RzlzLS05QWVjSjc5VUFSMlF2ZlUtQXU3UXN3dER6TW55c0k1X0tjZjg4cHE4Y3czenQ3cFQyVVM1STlUOXRWdzhBYXE5WVJIajJtdkJOQWkwZ0YxWExEUmtaZ0dTQlBIdnJuWXhPb2lDdnlySEE4Q0E0ZTNuOURMaFE?oc=5",
+     "https://news.google.com/rss/articles/CBMingFBVV95cUxQY1I5QzdYUmY2dE1oRHo3SVR0TFBSWTFUdkUteEJtZXNFRkkwU0JESTF4b2d1aGpXWE1ZTlNTMVdldUx4a0FodjBmSWk0enNXaXhIMUhjZzM2VHJQdHg0VVBXTFNIdTBWN3kzSGNRNjFiWXU1TmJNWGhmWHZQZ2FEUFhveTkwcUxEZFZtTWpLcDdpZFhQZWNGY3pXVVpMZw?oc=5",
+     "https://news.google.com/rss/articles/CBMinwFBVV95cUxONC1DcUI0UHo0c1l1cjRMaXR0Y0RIcnpiWnlMZHpJR1VoaWhTaFhYakYydGQ2ak94TEZnUWNfUTNFSVFIMTRaT003V1JMNmloMnl3QXFmUE5LZzZvU1VfTUFWZ09lTm8zTU14d3Znc0NhTVVRWlcwalBkSjhXV3NRWWd2Z2NCNzE5NXRQLWpCRFU4TVU5MG90SEhMZkxVYWs?oc=5",
+     "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSVFzTjJRQkJHSWZKaGFyMkY3a0dMQTE3aVZkMm1XX0Z1SzVjcU9iWTdLNXdLQjI0NFFqRzJPVF9xZFByZGdoVnM1RHNibnhxTFliSFM4czBRNS1XZ0kzYWR4aTZ0cElULUFmNFdUTVJvOWhlZXpHQnZGZjdRX2NrZEg1blF6SktXSnpmNw?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   },
+   "stake": 13.7,
+   "confidence": "Medium",
+   "reason": "Wrexham arrive unbeaten after a 2-0 win over Charlton and are motivated to keep play‑off hopes alive, while Bolton are dealing with injuries to Sam Dalby and lack clear home‑form data. The balance of recent form and motivation makes a Wrexham win the most likely outcome.",
+   "model": "groq",
+   "status": "pending",
+   "settled": null,
+   "score": null,
+   "pnl": null
   }
  ],
  "runs": [
+  {
+   "time": "2026-12-11 02:48",
+   "kind": "picks",
+   "settled": 9,
+   "new_bets": 5,
+   "balance": 885.51,
+   "matches_seen": 5,
+   "analysed": 5,
+   "credits_remaining": 222,
+   "picker": "groq",
+   "note": ""
+  },
   {
    "time": "2026-12-10 13:08",
    "kind": "results",
