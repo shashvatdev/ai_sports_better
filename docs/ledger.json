@@ -3380,10 +3380,10 @@
    "confidence": "Medium",
    "reason": "Betis have a potent attack, highlighted by a recent 6‑5 win over Atletico, and enjoy home advantage in Seville. While they are missing Lo Celso and Bellerín, Como rely on Cesc Fabregas but lack the same home edge. The match is expected to be high‑scoring and both sides need the win to stay in the last‑16 race, making Betis the slightly more likely victor.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-10 07:14",
+   "score": "Real Betis 0 - 0 Como",
+   "pnl": -12.56
   },
   {
    "id": "B0084",
@@ -3441,10 +3441,10 @@
    "confidence": "Medium",
    "reason": "Shakhtar are on a six‑match winless run but are still the stronger side and are favoured to edge a low‑scoring night in Bratislava, despite missing Arda Turan. Slovan are winless at home and trail their league rivals, making a Shakhtar win the most likely outcome.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-10 07:14",
+   "score": "ŠK Slovan Bratislava 0 - 3 Shakhtar Donetsk",
+   "pnl": 8.37
   },
   {
    "id": "B0085",
@@ -3498,10 +3498,10 @@
    "confidence": "Medium",
    "reason": "Both teams are struggling near the relegation zone and recent previews describe the fixture as evenly matched, with several sources highlighting a likely 1‑1 draw. Head‑to‑head records are balanced (9 wins each in 24 meetings). No clear advantage emerges for either side, making a draw the most probable outcome.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-10 07:14",
+   "score": "Derby County 3 - 0 Bristol City",
+   "pnl": -12.06
   },
   {
    "id": "B0086",
@@ -3554,10 +3554,10 @@
    "confidence": "Medium",
    "reason": "Lincoln City are missing key attacking players (striker Mikkel Ladefoged with a hamstring and winger Oscar Thorn out for the season) and have just appointed a new head coach, suggesting a period of transition. Stoke City have no reported injury issues and are likely to retain their usual starting XI. The limited information points to Stoke having the edge, making a win the most probable single outcome.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-10 07:14",
+   "score": "Lincoln City 2 - 0 Stoke City",
+   "pnl": -11.82
   },
   {
    "id": "B0087",
@@ -3614,10 +3614,10 @@
    "confidence": "Medium",
    "reason": "Preston are unbeaten in their last five league games and host a Portsmouth side hit by a severe injury crisis (12 injuries, centre‑back shortage). Head‑to‑head stats show an even 1‑1 average, and several previews (Squawka, 懂球帝) predict a tightly contested match with a 0‑0 or low‑scoring draw being the most likely result.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-10 07:14",
+   "score": "Preston North End 0 - 1 Portsmouth",
+   "pnl": -11.59
   },
   {
    "id": "B0088",
@@ -3674,10 +3674,10 @@
    "confidence": "Medium",
    "reason": "Arsenal have struggled to win, recording five consecutive draws and a recent 1-1 away draw to Tottenham, while Real Madrid are viewed as strong opponents with key players like Vinicius in form. Mbappe is set to return for Arsenal, but the team is described as being in a crisis, suggesting Real Madrid have the edge.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-10 07:14",
+   "score": "Arsenal 2 - 4 Real Madrid",
+   "pnl": 24.97
   },
   {
    "id": "B0089",
@@ -3736,10 +3736,10 @@
    "confidence": "Medium",
    "reason": "Atlético Madrid are highly motivated to win after a 6-5 loss to Real Betis and needing three points to stay in the competition, but they are missing three key attackers (Sørloth, Lookman, Romero). PSV are at home but lack recent form data and have lost midfielder Sven Mijnans. The balance of motivation versus reduced firepower makes an Atlético win slightly more likely than a PSV win or draw.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-10 07:14",
+   "score": "PSV Eindhoven 1 - 1 Atlético Madrid",
+   "pnl": -11.13
   },
   {
    "id": "B0090",
@@ -3792,10 +3792,10 @@
    "confidence": "Low",
    "reason": "Lens are playing at home after a 0-1 loss to Le Havre, but they have a key defender, Samson Baidoo, back in the squad while Thorgan Hazard remains unavailable. No clear evidence suggests Bodø/Glimt have a stronger recent form or lineup advantage, so Lens remain the most probable winner despite recent dip.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-10 07:14",
+   "score": "RC Lens 4 - 0 Bodø/Glimt",
+   "pnl": 7.85
   },
   {
    "id": "B0091",
@@ -3853,10 +3853,10 @@
    "confidence": "Medium",
    "reason": "Dortmund enter the match with a strong home record and recent winning streak, while Inter are missing Carlos Augusto and have mixed recent form. The pre‑match analysis and predictions favor a Dortmund victory.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-10 07:14",
+   "score": "Borussia Dortmund 2 - 1 Inter Milan",
+   "pnl": 17.28
   },
   {
    "id": "B0092",
@@ -3910,10 +3910,10 @@
    "confidence": "Medium",
    "reason": "Fenerbahce are motivated to secure UCL top‑24 points and are predicted by multiple sources to outplay LASK in Linz, while LASK, despite a recent 1‑0 win over Rapid, are under pressure to improve and lack clear home‑form advantage.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-10 07:14",
+   "score": "LASK 2 - 2 Fenerbahce",
+   "pnl": -10.58
   },
   {
    "id": "B0093",
@@ -3967,10 +3967,10 @@
    "confidence": "Medium",
    "reason": "Stuttgart are playing at home, have a motivated push for a Champions League play‑off spot and a strong goalkeeper in Demirovic, while Lille have no clear advantage. The only notable injury is a doubtful defender (Hendriks). This tilts the balance slightly towards a Stuttgart win.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-10 07:14",
+   "score": "VfB Stuttgart 0 - 1 Lille",
+   "pnl": -10.37
   },
   {
    "id": "B0094",
@@ -4025,10 +4025,10 @@
    "confidence": "Medium",
    "reason": "Liverpool are playing at home and are expected to field a slightly weakened side after recent injuries, but Porto’s unbeaten run is offset by Liverpool’s home advantage and the likely return of Cody Gakpo. The emotional Jota tribute adds motivation for Liverpool, making them the most probable winner despite the risks.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-10 07:14",
+   "score": "Liverpool 1 - 2 Porto",
+   "pnl": -10.16
   },
   {
    "id": "B0095",
@@ -4082,10 +4082,10 @@
    "confidence": "Medium",
    "reason": "Southampton enjoy a strong home record this season (25 points from nine games) and are the bookmakers' favorites. Burnley have a marginal historical edge (7‑6 in the last 18 meetings), but the home advantage and current odds make Southampton the most likely outcome.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-10 07:14",
+   "score": "Southampton 1 - 1 Burnley",
+   "pnl": -9.96
   },
   {
    "id": "B0096",
@@ -4849,6 +4849,15 @@
   }
  ],
  "runs": [
+  {
+   "time": "2026-12-10 07:14",
+   "kind": "results",
+   "settled": 13,
+   "new_bets": 0,
+   "balance": 858.15,
+   "credits_remaining": 244,
+   "note": ""
+  },
   {
    "time": "2026-12-10 00:54",
    "kind": "picks",
