@@ -5135,6 +5135,15 @@
  ],
  "runs": [
   {
+   "time": "2026-12-11 14:45",
+   "kind": "results",
+   "settled": 0,
+   "new_bets": 0,
+   "balance": 879.65,
+   "credits_remaining": 208,
+   "note": ""
+  },
+  {
    "time": "2026-12-11 10:15",
    "kind": "results",
    "settled": 9,
