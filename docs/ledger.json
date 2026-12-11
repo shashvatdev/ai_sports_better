@@ -4626,10 +4626,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 20 bookmakers gives AC Milan a 54% chance, the most likely result. Odds 1.84 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-11 10:15",
+   "score": "AC Milan 3 - 0 Sunderland",
+   "pnl": 9.87
   },
   {
    "id": "B0107",
@@ -4653,10 +4653,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 20 bookmakers gives Bayer Leverkusen a 64% chance, the most likely result. Odds 1.54 (Unibet (NL)).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-11 10:15",
+   "score": "Bayer Leverkusen 4 - 0 Besiktas JK",
+   "pnl": 6.22
   },
   {
    "id": "B0108",
@@ -4680,10 +4680,10 @@
    "confidence": "High",
    "reason": "Bookmakers' favourite: a consensus of 20 bookmakers gives Benfica a 84% chance, the most likely result. Odds 1.14 (Unibet (NL)).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-11 10:15",
+   "score": "Benfica 6 - 1 OFI Crete",
+   "pnl": 2.37
   },
   {
    "id": "B0109",
@@ -4707,10 +4707,10 @@
    "confidence": "High",
    "reason": "Bookmakers' favourite: a consensus of 20 bookmakers gives Bournemouth a 77% chance, the most likely result. Odds 1.28 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-11 10:15",
+   "score": "Bournemouth 2 - 3 Viktoria Plzeň",
+   "pnl": -16.43
   },
   {
    "id": "B0110",
@@ -4734,10 +4734,10 @@
    "confidence": "Low",
    "reason": "Bookmakers' favourite: a consensus of 20 bookmakers gives Ferencváros TC a 38% chance, the most likely result. Odds 2.63 (Unibet (NL)).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-11 10:15",
+   "score": "Lech Poznań 2 - 1 Ferencváros TC",
+   "pnl": -5.31
   },
   {
    "id": "B0111",
@@ -4761,10 +4761,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 20 bookmakers gives PFC Levski Sofia a 55% chance, the most likely result. Odds 1.77 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-11 10:15",
+   "score": "PFC Levski Sofia 3 - 3 Lillestrom",
+   "pnl": -10.52
   },
   {
    "id": "B0112",
@@ -4788,10 +4788,10 @@
    "confidence": "Low",
    "reason": "Bookmakers' favourite: a consensus of 20 bookmakers gives Lyon a 41% chance, the most likely result. Odds 2.48 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-11 10:15",
+   "score": "Lyon 2 - 2 Union Saint-Gilloise",
+   "pnl": -5.15
   },
   {
    "id": "B0113",
@@ -4815,10 +4815,10 @@
    "confidence": "High",
    "reason": "Bookmakers' favourite: a consensus of 20 bookmakers gives Real Sociedad a 83% chance, the most likely result. Odds 1.17 (Unibet (NL)).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-11 10:15",
+   "score": "Real Sociedad 3 - 2 Torreense",
+   "pnl": 2.6
   },
   {
    "id": "B0114",
@@ -4842,10 +4842,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 20 bookmakers gives Salzburg a 48% chance, the most likely result. Odds 2.06 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-11 10:15",
+   "score": "Salzburg 1 - 0 Sparta Prague",
+   "pnl": 10.49
   },
   {
    "id": "B0115",
@@ -5134,6 +5134,15 @@
   }
  ],
  "runs": [
+  {
+   "time": "2026-12-11 10:15",
+   "kind": "results",
+   "settled": 9,
+   "new_bets": 0,
+   "balance": 879.65,
+   "credits_remaining": 214,
+   "note": ""
+  },
   {
    "time": "2026-12-11 02:48",
    "kind": "picks",
