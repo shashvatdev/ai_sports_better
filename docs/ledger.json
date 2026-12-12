@@ -5065,10 +5065,10 @@
    "confidence": "Medium",
    "reason": "Sevilla arrive on a five‑match unbeaten run and are expected to keep their winning streak, while Elche’s recent form is unclear and they have no obvious advantage. Minor injury concerns for Sevilla (Fofana, Agoumé, Guridi) exist, but the returning Miguel Sierra strengthens them, making a Sevilla win the most probable outcome.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-12 10:00",
+   "score": "Elche CF 0 - 0 Sevilla",
+   "pnl": -13.98
   },
   {
    "id": "B0119",
@@ -5127,10 +5127,10 @@
    "confidence": "Medium",
    "reason": "Wrexham arrive unbeaten after a 2-0 win over Charlton and are motivated to keep play‑off hopes alive, while Bolton are dealing with injuries to Sam Dalby and lack clear home‑form data. The balance of recent form and motivation makes a Wrexham win the most likely outcome.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-12 10:00",
+   "score": "Bolton Wanderers 1 - 0 Wrexham AFC",
+   "pnl": -13.7
   },
   {
    "id": "B0120",
@@ -6554,6 +6554,15 @@
   }
  ],
  "runs": [
+  {
+   "time": "2026-12-12 10:00",
+   "kind": "results",
+   "settled": 2,
+   "new_bets": 0,
+   "balance": 832.23,
+   "credits_remaining": 178,
+   "note": ""
+  },
   {
    "time": "2026-12-12 03:52",
    "kind": "picks",
