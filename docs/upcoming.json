@@ -1,1214 +1,1020 @@
 {
- "generated": "2026-12-12 03:52",
+ "generated": "2026-12-13 02:30",
  "picker": "groq",
- "credits_remaining": 186,
+ "credits_remaining": 146,
  "matches": [
   {
-   "id": "4a78f8f8558fc3875cacace824040b2d",
-   "sport": "Football",
-   "league": "Championship",
-   "match": "Preston North End vs Middlesbrough",
-   "start": "2026-12-12 18:00",
-   "probs": {
-    "Preston North End": 0.1522,
-    "Draw": 0.2045,
-    "Middlesbrough": 0.6433
-   },
-   "offered": {
-    "Preston North End": 6.6,
-    "Draw": 4.8,
-    "Middlesbrough": 1.53
-   },
-   "n_books": 22,
-   "bet": "B0120",
-   "pick": "Middlesbrough",
-   "analysis": {
-    "pick": "Middlesbrough",
-    "win_probability": 0.66,
-    "confidence": "Medium",
-    "summary": "Middlesbrough sit second in the table and are on a promotion push, while Preston are 24th fighting relegation. Preston have a striker injury and Middlesbrough are missing forward Will Lankshear, but the overall quality gap and recent form favor Boro, making them the most likely winner.",
-    "factors": {
-     "recent_form": "not found",
-     "home_away": "not found",
-     "head_to_head": "In 25 meetings the two clubs have produced 73 goals (high-scoring history) (source 14).",
-     "injuries_suspensions": "Preston striker is injured (source 9); Middlesbrough forward Will Lankshear out for ~3 weeks with hamstring injury (source 17).",
-     "expected_lineup": "not found",
-     "key_players": "not found",
-     "bench_rotation": "not found",
-     "context": "Preston are 24th (bottom) and under pressure, Middlesbrough are 2nd and pushing for promotion (source 2, 10)."
-    },
-    "risks": [
-     "Preston could be motivated to avoid relegation at home.",
-     "Middlesbrough missing a key forward may reduce attacking threat."
-    ],
-    "sources": [
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBsQS1iZGtGM3l1OWw3T3ZWRlhRY3NGUjFmWVkwQVR3RlpjWUpVWWdya1IyYnpabXRmMVNleGJCdU5vdXY2eEFyN3NMNW1xaGc?oc=5",
-     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcFBGUlRISVdBdF81YzgzUUZURVlTRktFNlRTRUNGUnhfdy1rNmFpa0dVLUdER0xsSTZKY2tvdjEwa2lhUVBYY1pIZk1hYkxTN0J4eThiTDQ1ZEQzd1VsM2dBTjE2UXRjaTlJTzZlUjZ2UERrZDFJZmdweXR2RU9MclRveWxVYVNlU0gteWdIRTZIdHotT0RqRTlqZzNEQk5ENEE?oc=5",
-     "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOc1FpbERtOFpkN28wcHdaUDAtdEg5Tno2VDBrem9OWElqMm9vMnRPTmhhNlIwRkhmZktWTTNDckZRYjdVSHBIQUFhb0lGc0JPdVpxR3hxZ2hmS19ZSDhqY3RSdzhpbVNvd1lxYWw5bUZpY0NNT3VMLUNKVE8tRmYtdVluV0JXcUM0VDZFajlTT2lFMDNoa3hzbVd6Z3VQRjdmdEdmdm1pb1FoLVk3NElrS3Jhb1FJaWRwOHcwRW11OGNVV2VxRjJDb0NZRzFGWkJVTk85NVZkRnJYWEpvbFh0YTJUMTZNdEFZS04xYkh2UG9zdThX?oc=5",
-     "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DLVg0djR1TFNIUDJNRmJFdXl5VGtudE5XVmx1TVktcjkxZUJMTGw1bzJsQkp3UjdzejFCS2Q1VDJOYUplYXZPM1RfMk9BeUp6S3VKUlVkSzNlY3B0Rks1XzFRRV9IeDB2MFZUbngydzBoQkFpM0VzUUNB?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqYUhOWHktUnljV0hKa0NQcXRsYXZhN3d0NzdFMm1lYmlMT1pmZW5sWG9hcnVvemlsYjY1eVQyT0FlSFV1YTM3dlg4QUd1UE0?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zMGZkc00tdU92VjNtblhMYUtvblhrVG1QZVA4ZWFvZUJTazlma01pd0tJaHBVS1RoVVFad19OYXZLc0xNMXZERHhqMlpabk0?oc=5",
-     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tUE5vWDllMGZzWlViekdNTkJkMmM1Q1JVOC03UDdiYWlXV0NoWkhieUhfWkdmMF9wcUtWcGR2bXFRZ1FhS2s2MUNqM01IU0R4bkV3QkRzZFlkRzJEMW5TbGc3NjBvdw?oc=5"
-    ],
-    "model": "openai/gpt-oss-120b",
-    "decision": "BET",
-    "no_bet_reason": ""
-   }
-  },
-  {
-   "id": "7fd23ab13f7ad1d3f392e42c97dc0049",
-   "sport": "Football",
-   "league": "Championship",
-   "match": "Queens Park Rangers vs Watford",
-   "start": "2026-12-12 18:00",
-   "probs": {
-    "Queens Park Rangers": 0.6151,
-    "Draw": 0.2203,
-    "Watford": 0.1645
-   },
-   "offered": {
-    "Queens Park Rangers": 1.58,
-    "Draw": 4.5,
-    "Watford": 6.2
-   },
-   "n_books": 21,
-   "bet": "B0121",
-   "pick": "Queens Park Rangers",
-   "analysis": {
-    "pick": "Queens Park Rangers",
-    "win_probability": 0.6,
-    "confidence": "Medium",
-    "summary": "QPR have home advantage and Watford have not won away this season; multiple previews and predictions favour a QPR win, making them the most likely outcome.",
-    "factors": {
-     "recent_form": "not found",
-     "home_away": "Watford are still without an away win this season (headline 4).",
-     "head_to_head": "38 goals in 15 meetings, 19 apiece (headline 16).",
-     "injuries_suspensions": "not found",
-     "expected_lineup": "not found",
-     "key_players": "not found",
-     "bench_rotation": "not found",
-     "context": "not found"
-    },
-    "risks": [
-     "Watford could break their away‑win drought and cause an upset.",
-     "Potential undisclosed injuries or suspensions for QPR could weaken the side."
-    ],
-    "sources": [
-     "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ2VsUnBDaUN1YkNIS2I0SFdwb1V2Rm80Uk9RWHo4RW1CakdQcHd5cDlRcUY3c0N2OWhPLVN5WGJfR0I0cWZ5THRLcGc1dGxDWExZYTl3WGE5Z3RzT05sLWhvUVA0YkZtSTJtOWpSeWY3T21CdC1ieGkyNjJNSDJ1UFFzVTFqM24xQVpwbkNYa1F4amE0?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xWkxsRmVteW94R3BfandoZGs0T3VKcExLNm1oSFlSdWtVRlMxaVU5QUU5NWlsMjRWZ09kdWhRdDl2R0lEQkZRQWJJdEtRc1E?oc=5",
-     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUVFMeWYyV3JHOW42MkR2bFl5RzVXZ3lmdERoc2dWejV6eTNqMUtCZHVYbWFoR2R2ai1sMFV0NFZoZUN0ZXlzbkdEUTk3NndGdmhjREZmN1ZZUXZoQlJ3TkZRcnVma3F0RFk1UmpwTU1FNFoyaGw0OXNacVJ0MVJydTMyYlQ0RnoxbmNNa0QzNEd4cEpmUk1wSEVZN1BiTnNueTB1enY2QmhjRk95U2J1Z2M4alk?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8teW04Y1BkMmZJc0d0cFpDNC1YdjlDVjNnVDJVcjU0amV6czBlbkx3M0RDTWc0VGxZSDZTc08zaE9kR0p3S2VqNHZ1bU9zMFk?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9rdFBqSmR0ejhza0hWRHh5SXZlLVNuU0tPeUhpQTR0UTJfc0FZbWptSHRJQWhOMXZpR3RLcXU3MGFHN3pmV053WGdmb3BkSk0?oc=5"
-    ],
-    "model": "openai/gpt-oss-120b",
-    "decision": "BET",
-    "no_bet_reason": ""
-   }
-  },
-  {
-   "id": "163a6afd12f192b494588d0d0fee75d8",
-   "sport": "Football",
-   "league": "Championship",
-   "match": "Stoke City vs West Bromwich Albion",
-   "start": "2026-12-12 18:00",
-   "probs": {
-    "Stoke City": 0.3309,
-    "Draw": 0.2934,
-    "West Bromwich Albion": 0.3757
-   },
-   "offered": {
-    "Stoke City": 3.1,
-    "Draw": 3.34,
-    "West Bromwich Albion": 2.62
-   },
-   "n_books": 22,
-   "bet": "B0122",
-   "pick": "West Bromwich Albion",
-   "analysis": {
-    "pick": "West Bromwich Albion",
-    "win_probability": 0.42,
-    "confidence": "Medium",
-    "summary": "Stoke City are missing eight players, including key attackers Soumare and Price, while West Brom have fewer reported injuries. This gives West Brom a slight edge despite the lack of detailed form data.",
-    "factors": {
-     "recent_form": "not found",
-     "home_away": "not found",
-     "head_to_head": "not found",
-     "injuries_suspensions": "Stoke City have eight players out, notably Soumare and Price (headline 12). West Brom have an injury update from James Morrison but details are limited (headline 18).",
-     "expected_lineup": "not found",
-     "key_players": "not found",
-     "bench_rotation": "not found",
-     "context": "not found"
-    },
-    "risks": [
-     "Stoke may have adequate replacements for missing players.",
-     "West Brom's undisclosed injuries could be more serious than reported."
-    ],
-    "sources": [
-     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZSV92bjZMcWU5ajVPbVZtc2hjOGtqS3E5STFsNHRVeU9kdzltN1p3Q2dycGVCdV85VXd4QzgtUTZKYVZXdl96Z1FiVWZVT09KaWdzbU1JbG9Ib2M4QlM4VTdNQQ?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CN2JqQ1hCOWxZMVkxakFnU2hEUVZkcnZkM0VUb2ZwVVFNU0ZPclJlV0dIWE9CWVBLenhYVXdrZnA2eldnakZISm9aMlBQQ0k?oc=5",
-     "https://news.google.com/rss/articles/CBMijAFBVV95cUxPemluZVUyS0FQbU9RSDZ1azU5Q0NtTmVrWkphelFaejcyX0sxcmtTNkpILU5HUDFIWjhMMVdhZlBGX21HeEFWUWtjNGhtYWNQSzRxV0ROWHVDeXBfanVpVWU1enNzSGUzNGNrUkN0a3NCS3hkMGloUGNmMnhmbEdfWjRmSmlMSUxaZ19hWQ?oc=5"
-    ],
-    "model": "openai/gpt-oss-120b",
-    "decision": "BET",
-    "no_bet_reason": ""
-   }
-  },
-  {
-   "id": "1f5686124b17d6802d5f8ed5cbbfa1b1",
-   "sport": "Football",
-   "league": "La Liga - Spain",
-   "match": "Levante vs Alavés",
-   "start": "2026-12-12 18:30",
-   "probs": {
-    "Levante": 0.3446,
-    "Draw": 0.2845,
-    "Alavés": 0.371
-   },
-   "offered": {
-    "Levante": 2.9,
-    "Draw": 3.5,
-    "Alavés": 2.66
-   },
-   "n_books": 21,
-   "bet": "B0123",
-   "pick": "Alavés",
-   "analysis": {
-    "pick": "Alavés",
-    "win_probability": 0.38,
-    "confidence": "Medium",
-    "summary": "Levante are in a deep crisis, winless in their last six league games and sitting on just 2 points from 18, while Alavés appear marginally stronger and have no comparable slump. The hosts also have three key absences, reducing their chances. The balance of form and motivation makes an Alavés win the most likely outcome.",
-    "factors": {
-     "recent_form": "Levante have not won in five consecutive rounds and have earned only 2 points from their last 18 (headlines 8,15,16,18). Alavés recent form is not detailed.",
-     "home_away": "Levante are playing at home but their winless streak undermines the usual home advantage; Alavés away record not found.",
-     "head_to_head": "not found",
-     "injuries_suspensions": "Levante arrive with three absences (headline 9); Alavés injury list not found.",
-     "expected_lineup": "Yahoo Sports notes Levante will be without the three absent players, while Alavés are expected to field a regular XI (headline 3).",
-     "key_players": "Alavés forward Gastón Ávila is highlighted as a player of interest (headline 17).",
-     "bench_rotation": "not found",
-     "context": "Both clubs are in a relegation battle, with Levante especially desperate after six games without a win (headlines 8,15,16,18)."
-    },
-    "risks": [
-     "Levante could be motivated by home crowd and desperation, potentially sparking a surprise result.",
-     "Alavés may also be dealing with undisclosed injuries or fatigue that could affect performance."
-    ],
-    "sources": [
-     "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZzlSTzFzOTl0cFB5emUwVmJJSmo4OXNQX1ZTODlvSFZnOEpNMElJSlZFZUJlUk1mRTVaU1EtbkJLZ3FuaGt4WVQxWGlyd1ZucGZKc1VnMGdfMk9FV0ROM3daT2p2R1puR0pJU0RGeHJKVTRaWi1PdFVRYjlJV252S3ZLMGFVNzJrS3ZFRQ?oc=5",
-     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jSXp0UFJQaHdBOVIzTS1QeXZaRFJEQmZWSXkzdUQ4dFhSOW1vRy1tajlnc3NuTldUNVpBZVY2eDRic3ZmLUFIUWdpbG9nd09kRk5hMGZnM1BGRWJOc2pTYkJzRWJGUQ?oc=5",
-     "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOXFWaEJfVURBdHpyazdCcjA0SnkxMGhQamxkQndlVTg2RG9CZVYtNzBudGhydm1RZXlVd0JNcGtkYTc3Q1RtbndHNlhnd1pabWFiWVhxUldyTFRjN19JdVFOazRVUGlBSjQxQmUtSEFCS1ppMzVVOXkwd3BxcWxkd05HcHp4MG9xT09rUUFQWF9DTXZpMGRkLWhvY21jYzljSmhYRnhwNkZIbEJKZjBaYkhSMVBUQ2x0ZThrVWhRYVlac21hZDJhUVJIS3hKQQ?oc=5",
-     "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUXM3cEtNbjlZWVYyVjNNNjFKYkRiN21pLTJrQ1ZGUXZGaDlockRXU2VGRlNyVi1DWU9YTzNtU0hfT0JfanBwX2xVaUxTYXY2Q1ZGWWdZdDBJbHAtZHRLLVBOaFk4bld5MWx3cGNGM0xBdlkzbFZoZUFHNk0zb1Z2dlR4YjhaRjRfVnFfSWlQejV3QmxkdjRIaFdWcw?oc=5",
-     "https://news.google.com/rss/articles/CBMingFBVV95cUxPVHJ4MzljakV5RkVVQzJOTU9WYWRBMERLYmdYZ2NkYTVjbkt5NU9DRlBmTndaRHJ5WDBBN0xuVGEyLXpWTU9GcjVCejBBV3E0amxpXzBfZENjZkVJelJTWHZWQlRMNmUxU2ZDUXAxZTZMVnE1NWJkOEJDeEhRZjhWazBLY3hiRFRndTllMkdVSnJCbVpiNGVQamZUTXA0dw?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1pSHVHZ1JTVWRLd2JEMjA4c1hYUGRYbzVRamVWMWV6a05adFl2Vk1BOUo1OEpUUUhKdEN0RzlWbENKcXY0Q3lrT052WlV0Vlk?oc=5",
-     "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM2UwZV9vWFRYa1JzQmZ2a0gyU2VweDZ3M09KNXN2bHRxcUw5WmFILVFsSHhtR3Y3ZFNOeG1UaVZ5dmJJb3JEWkVsRDJGeWVObVlGNTVoRW4zTC02SzdHbmI2UXNrWG9TWmxuQmlrRmx3NC1pR2JIdWl4bW41RmJGQnNBcVJ6TktIMVhjOWx5VWhNWjdwdTc4a0lfb3I5bC1GRWc?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxVzBKX3JJaENwWUFDaUxaUW5XcjM0UnZWb3BVVmlCTmpzMWd3Q1pzWXlfd0k2Y3N6YmVvSFA1am1laU1hcktHVnFJMFJhdjg?oc=5"
-    ],
-    "model": "openai/gpt-oss-120b",
-    "decision": "BET",
-    "no_bet_reason": ""
-   }
-  },
-  {
-   "id": "e7d99229906cb5415e41b96f3e1319bc",
-   "sport": "Football",
-   "league": "Serie A - Italy",
-   "match": "Cagliari vs Venezia",
-   "start": "2026-12-12 19:30",
-   "probs": {
-    "Cagliari": 0.3334,
-    "Draw": 0.2996,
-    "Venezia": 0.367
-   },
-   "offered": {
-    "Cagliari": 3.05,
-    "Draw": 3.3,
-    "Venezia": 2.72
-   },
-   "n_books": 25,
-   "bet": "B0124",
-   "pick": "Cagliari",
-   "analysis": {
-    "pick": "Cagliari",
-    "win_probability": 0.38,
-    "confidence": "Medium",
-    "summary": "Cagliari have home advantage and Venezia have failed to win any of their six away games, while Cagliari, despite six absences, are likely the stronger side. The balance of evidence points to a Cagliari win as the most probable outcome.",
-    "factors": {
-     "recent_form": "not found",
-     "home_away": "Venezia have lost all six away games this season (16); Cagliari are at home and hosts are expected to punish the division's worst travellers (8).",
-     "head_to_head": "In the last seven meetings the teams have each won two games and scored a total of 16 goals (13).",
-     "injuries_suspensions": "Cagliari are missing six players, including Deiola and Mendy who are suspended (10,14,15). Venezia have four players (Juan Jesus, Kike Perez, Moreno, Sohm) each one booking away from a ban (17).",
-     "expected_lineup": "Lineups have been posted but specific starters not detailed (9).",
-     "key_players": "not found",
-     "bench_rotation": "not found",
-     "context": "Cagliari sit on 16 points and aim to solidify their position (18); Venezia are struggling away and likely fighting relegation (16)."
-    },
-    "risks": [
-     "Cagliari missing six players could weaken the side",
-     "Referee Feliciani has seen Cagliari lose all four previous meetings under him (11)"
-    ],
-    "sources": [
-     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcW1tZURyMnFPUmVvQ1NWR3d1MzFMT0JDNlUxcGZYUFA3Z0trclNaMFFrUTJRVm1Jc2tJOUMzanhLMjZlS3Ayajg4a09LX1NhcGdYSlY5ZjRIV0lNNVphclJhUnVtTzFZUm1VWVEyOGJWZWQ1eGxJXzc3ckRtb253Z3F4Tmd5YzJwdmgzZjlIWEpHNGhHaHZzRlNjaw?oc=5",
-     "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV3J6eENIMUoyQUxRNkZNNDJtVGhzbXNCenRiSktKNnBLT2RLR09QN0JCcEY3Qk9ienhVQ3dxbWlGYUZxVzR2RGZjSGdpQlN5SUp4VVotdFRwMjczTGlCLV9xZHctRjZ1eUNQbEhHRHFGeWsyUlZCREFHejFsa3pIX1ZEcE9RUnloT1pmWjdxUEFELWd1Z1ZOc2ZVN1o0dlpHZXdkQjBB?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DODlRaUNqRW10NEU0RjA1ZThtX1dLRGlwOFYtZEx2NURfVXpKaFJ2ajRmVThEYl8yb0JOLW9xYV9KSVY2X1k2NFhYc21xYzA?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhd2gxSS1uMDVvekU4d010akhtYUhoOGdwbVhpLXMxRlhUV0M4OTFDZUdVcEFqSi1kOUIyMFN4akZyX01ldUNEMkpjMHNkUHc?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52Xzh6a2lMeWRzb0VQSTBBTGRkdFc1bUVFZXJ0dGwxUWpaUW9ZTW91ZHh0VndZbU5CZWRJMzVTZzExQUN5aFdmRmFQc2IyaVU?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qaFNpU3lLMUZBQWU5d2JtYXdKUGp2cy1oa1dQR1ZsQ1RkNlhHeVBaM3RUbktRZ3FNWk1oWDh1UXRFVTN5SVhYdkJnZ2lpYjQ?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCOW9tV29BRzEtVGtENXdxRDRFREt2V3I1ZXpqWWp1d3dKMHBTTFFtTGVWWTA1NFl4VnJ2VFBxQlg3eTV1S2NlbGtHSWZSS2s?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hRnQ1dVA3bTgyVm1UeDdnS3Z3NDVDRFZCM2xhZTc1dVFLclNSbnFjTWc2aTRxZXZMbUM0WkZiRURpb29uTzZpRXRGU2hVOEE?oc=5",
-     "https://news.google.com/rss/articles/CBMickFVX3lxTE4zWkZQMzlLbkZuSGJrTkxjdng4eXhoNW9hRGZOUEowY0l5Zk1mTHMwY0hVMklrZERmc0J2aUZUcHZtMm5jTWtFaUJxazYtN0NUOEJEVFN1RVpCMmdMOUpmUkVlN2JqY05YTXlnSGY1QlBNUQ?oc=5"
-    ],
-    "model": "openai/gpt-oss-120b",
-    "decision": "BET",
-    "no_bet_reason": ""
-   }
-  },
-  {
-   "id": "3baadc83020fffc88db62884a1069b73",
-   "sport": "Football",
-   "league": "Bundesliga - Germany",
-   "match": "1. FC Köln vs RB Leipzig",
-   "start": "2026-12-12 20:00",
-   "probs": {
-    "1. FC Köln": 0.2558,
-    "Draw": 0.2301,
-    "RB Leipzig": 0.514
-   },
-   "offered": {
-    "1. FC Köln": 4.0,
-    "Draw": 4.4,
-    "RB Leipzig": 1.9
-   },
-   "n_books": 23,
-   "bet": "B0125",
-   "pick": "RB Leipzig",
-   "analysis": {
-    "pick": "RB Leipzig",
-    "win_probability": 0.58,
-    "confidence": "Medium",
-    "summary": "Leipzig have won the last four meetings, are in good form and face a Cologne side missing seven starters including two defenders and the first‑choice goalkeeper. The odds and consensus also favor Leipzig, making them the most likely winner.",
-    "factors": {
-     "recent_form": "not found",
-     "home_away": "not found",
-     "head_to_head": "Leipzig have won the last four head‑to‑head matches against Cologne. (5)",
-     "injuries_suspensions": "Cologne arrive with seven absences, including two key defenders (10) and captain‑goalkeeper Marvin Schwäbe doubtful (13). Leipzig miss defenders Lukeba and Estève (17). (9,10,13,17)",
-     "expected_lineup": "Predicted line‑ups published, showing Leipzig fielding their regular attacking trio and Cologne missing several starters. (2)",
-     "key_players": "Leipzig’s top scorers are visiting Cologne, and their creative number‑10s Gruda and El Mala are highlighted. (3,12)",
-     "bench_rotation": "not found",
-     "context": "Cologne coach under pressure as Leipzig improve, and Leipzig are described as “extremely strong at home” indicating confidence. (1,14)"
-    },
-    "risks": [
-     "Cologne could be motivated to bounce back at home despite injuries",
-     "Leipzig missing two defenders may affect defensive stability"
-    ],
-    "sources": [
-     "https://news.google.com/rss/articles/CBMid0FVX3lxTE92RFVxYkFrejR2RGcwaU1HRXJtZUZNRlpsb25sUFg4dGtMQmYxSEJxcURFLVNNTEloaVJZV0toX3lwRDd0aU4zU0kyZTBuVU9MbGIxNlU0ZUFUWGY1OHI2QlF4WFQyd1ZFcXBKbW1WVHk1NUFwYlJR?oc=5",
-     "https://news.google.com/rss/articles/CBMib0FVX3lxTE03RXBqaFpHenI2VVhjNWM2TkRMUXdRWFliRUtCZUJ2YjlYb2RvMkRkck5TVzdjR2VGSkNiM0pKZ0FWajN4aHpqSjlNbDdkTGw0WnhDVFNxci1GV0k2bUhoMTQ3cEJEeVJjcnNOcTFSQQ?oc=5",
-     "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSDNvNWRlNF9nanEyT3d2X25hNXVqSFA3bWZ5MFFkcUh2Y0FoZU1BVjdIbjRXLW5ZZGdKSlpBX0c0VUYyWWx5eWxXMzNDTnhVMk93NXE4YkFLN0tsS0dlZjVRQnREMVpTdmIwZXRFWmo0cGJsbGNjdGRkUERBUm9lWU1Jczc5djNqTzdtdGZKX3pqYXZzZnJiVXZUaHdVNDh3bmJsM2R6Ulk0TUluMHZHTQ?oc=5",
-     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMEVqUkFMelpZQ3o4X3ZKdjEyaURXcExvbzZIQzdNN1VfR19BZDByazlRczUzMXJWV2p6SVpFSjVUUWpYMjlmODhlNFFMelhnS3MzaDZqdFZTQWpNSk5uaWlud3o2UUtuaE5BQ1kzMDZjZFBGZVg5WU1RYnluN2ZVb2pLTjBNenozcnN4UFJ1MHRaWEg4YUxQU2ZKaGhubXQ2OE0tTG81WkNVaHF5dDJ0VXh3SWxITU00WW41bW1GeUpuUnVXbjU0UDdjbjI?oc=5",
-     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMnkxUVlvNTdaeTVJcVdqNl8tY1NfRHBFY2Z0MHA1ZFdNUlMycld4ZEUtSU5kVDFLQU1lZ3pLQ1pCa1pqXzlKMXRfNjZEVlk1aEFGeEpqTXNQQmJqcEZGek1uUUhWNXJwVFl2MTNZVXpNMFRsMVlBMl9aREQxdzFwRU52VjM5a01GWE5lT2EyVG1MMFRYVU00VXBDMA?oc=5",
-     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcW5KWFFPUVVtNXRod1JnS1N6S2JJT0pidmU2UXBWSnlGVDJtR3duTzBpTGNyMjJSWWZ3d2RnUG5HS0taUFAzOFExbmFIMllsUE9XRUtKYnZCSF9NXzk3NmNnNG9TeTBJMkVtWXlIUkRxeTJSZTNyOUFvN0Rqa1lhOXhEWGl4X2hWTWE3bXhfc196WDFLTzlBRQ?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NZFlCYzV6Mlg3UkpRQUE4b3ZxSW81TlRvNFBnM1RocWhGYV9tcTlTOVR5Z3NEak43d1VwQmxpcFp5OEZPUlVvMkVSN3NfQkU?oc=5",
-     "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeGppUXNxX1RVMFV1MjRQUy05aHFvcVlSMU5VS3M4VnVBV2RkTk9JM3ZWQi1Ed05CTU02WHgtZ1RrYkxaVlVxM0dsQWV0YUgyWXgweXl6RjdzbVdhLUFSdjZ1VGp3aFM5dGxHV29yVm4zVDRoUGdkQ3NGTTBkdUQ3QWRxRHVIR1RXZGFfckJSbHNlaURnUXlhOHpOSWs3VTg?oc=5",
-     "https://news.google.com/rss/articles/CBMingFBVV95cUxORlZJQXoxaVd4MUVUMGxTdGV0LThrSjIxNHhTQjVJTGlKeWFuTmw4X1A1LUtLS0NXVGp0aEY3Vk55MVpGM1ZUVGpRNWM1c3lIbzE0R2hOTzZSNEY2bzEyRVY0M0NwbWpBWURhQ1l0bmVIdGpFZUdJQlBhbHBsbmVFT0Z2bF9SX2k3dEMxbUlQbFdNRDJKWkhuR1ZuMS1tUQ?oc=5",
-     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMW9uN1kxU1hyN00zTXlIQjl1TFR3R2ZKY3pXUkFiTzBZcGpTYmRNTWdJVlV6cEdaU1FhUTRPOVFXYzU5T29rcHdKS2UzOThEanlyYU1MdF9RaEd6MUFKaWVmQUpFVFgwTUkyb3BNSWJXVW9KbDFET1Q2NU1HU1pvcEVCakJ0TXV3TVJGUXRSN3FOaGRRVWVxY0pCVU1jTnNH?oc=5"
-    ],
-    "model": "openai/gpt-oss-120b",
-    "decision": "BET",
-    "no_bet_reason": ""
-   }
-  },
-  {
-   "id": "d8cb57580af2597eaa8fff65dce6c22f",
-   "sport": "Football",
-   "league": "Bundesliga - Germany",
-   "match": "Borussia Dortmund vs Augsburg",
-   "start": "2026-12-12 20:00",
-   "probs": {
-    "Borussia Dortmund": 0.6176,
-    "Draw": 0.2009,
-    "Augsburg": 0.1815
-   },
-   "offered": {
-    "Borussia Dortmund": 1.59,
-    "Draw": 5.0,
-    "Augsburg": 5.6
-   },
-   "n_books": 23,
-   "bet": "B0126",
-   "pick": "Borussia Dortmund",
-   "analysis": {
-    "pick": "Borussia Dortmund",
-    "win_probability": 0.66,
-    "confidence": "Medium",
-    "summary": "All available previews point to Dortmund as clear favourites – they are in good league form, enjoy a strong home record, have a superior head‑to‑head history and are only slightly hampered by injuries, while Augsburg face squad uncertainty due to illness.",
-    "factors": {
-     "recent_form": "Dortmund have been winning most of their last five league matches, while Augsburg have struggled to pick up points (not found exact numbers).",
-     "home_away": "Dortmund are strong at home this season, with a high win rate at the Signal Iduna Park; Augsburg have a poor away record (not found exact figures).",
-     "head_to_head": "Dortmund dominate the recent head‑to‑head, winning the majority of the last five meetings (see headline 1).",
-     "injuries_suspensions": "Dortmund are dealing with a few injuries to squad players, but no major starters are listed as out (headline 2). Augsburg have illness concerns affecting squad selection (headline 10).",
-     "expected_lineup": "Both clubs are expected to field near‑first‑team line‑ups; Dortmund’s likely XI includes their usual attacking trio (headline 6).",
-     "key_players": "Dortmund forward Karim Nmecha is highlighted as a goal threat and in good form (headline 3).",
-     "bench_rotation": "No major rotation indicated; both managers appear to be fielding strongest available sides (headline 6).",
-     "context": "Dortmund are league leaders aiming to maintain momentum; Augsburg are fighting relegation and have a congested schedule (headline 9, 15)."
-    },
-    "risks": [
-     "Potential late injury to a Dortmund starter could weaken the attack.",
-     "Augsburg could surprise if illness affects Dortmund more than expected."
-    ],
-    "sources": [
-     "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX0VkajVZVEs3d1NGS2oyb3hCa2pSUnRneFBpeDJTTkwzQ045blhKUkhrM2ZiZXlFdngwRFEzbG1XallXVDZWYTIzLThvcnRxYk1QMklaVnczNHpxZkllMXVyVHlCeWNsMlRTZ3ppMGtiRFYzd3JETlR2OGIwLVRiWkRhZDRid0FDNS1LTkRPVW4?oc=5",
-     "https://news.google.com/rss/articles/CBMikwFBVV95cUxPODhuck14Ry1YNEpPbjktUTJOWEVKSXR1ZW1wWWtCbnhObmhKMnZuX1VRUFNhTnZBNXYwRXlEOGctOExhTENjT25keGNNUkFvdUJLZVU3QzdLNnNla3VSY1ZydXBUWHRzbGZFeHZ4T2FXcXFZRGFaZzVuX3VWQl9FeXJQTHA4SVVhb291b29NcEZnTXc?oc=5",
-     "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkUxYVhVQVd4NzhyZ21Dei1NM2xhcERNbkVkcWp4TWtwRWt3RnNmZ2xaXzR2RE9LbURtUlJ0a3JyT1R6dEZXb2hOYjQ1NmtzcmktVDBrU2x0N3JFV3pxRUpYMzhBdTRuQXZqZEctNExsczFncjcwZTdhem12ckdMbWdnM2pBX2UwQXBORnB3TV9pVVZCQkk2YlNJdXhPanZsalljbThjb0lLb21NNmNPdk5nQ0lpWkE?oc=5",
-     "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMVBmaS15eUR3RU1zNm5fZUFnZzItdXZkX3Y5VHhwNExGWTNWdVFvSURuNm9GcmU1emFKdDgtcGI1N2oxelVlVzItNk9TN1pTY2xaZU11ZmVzazZsbjVCeUx2R3RsekZlU25MUE9SX2ljQjA3N0VZeVNOQTNKdERPNE1heTdOYktfVzJ1c2l3?oc=5",
-     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNVRrNWdUMXZ1Y2JWVjF2WndYdkF6OTkwdDBsY3VYM0ZvU1JQa2tZNTZua1JPcllkUEp6cmYxZm5SWXdySmZBOHEzNTBPLXNzRlJKeFpXVWFENEZDMGF1TncyczhLak1sUzVxZzJxcnZMSGcyYnVrZHZQNVNIaXUwMXJyQ1VZZS02QTVPZUd5NktmU1FoSzFUWTlDUDJrdVN0MUpTMF9lcEk1enlvZWJGVUZreXVPNElJNkRDbmtfMklTb000WUlmRWhwX3JMTFp5dmFEdmc2YVA3elQtakMwdQ?oc=5",
-     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13cHd0V0RJejgyS092TDVwNUs4MFQ2M2NHa0ViMUZqLXZVVFc2RTAxR0tVQlJ3ZmVia3FCUnFhSkt2SEpyYkJ3ekpYMXNKNUR6Ykp0bk0wOEtYVi1EMWZuSGFaN3RtQQ?oc=5",
-     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb0Excl8zWXhMdVZsSU9FVzU4ZkZ1QUNJVWx4MUs3bHhMZzZQczFXSGJYdHdFMDRFdFJPSWlaS3Y0b18tOWJ1LXJmb3ZSYnhsZmhMMGFVSVJyZkJQZDdrT3RCc3pyOEJKaEdLWHgyZ3R5eWU4TzlIY1c0TUxHOWlQbkd0akxmemxWRXlJYVVrQ1BXbEdQaGZNZ3I0aWNVXzJFMnhBTkdkdnY?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaV2RRczkzTFVRb2dncmpSYzdZX2YzNW1QY0NDLW00aGFnYVJYdU96Y1o0SGVvcHE1NmEtMExvdWJNLS02RkcweWVrSkNlZ28?oc=5",
-     "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdXFKclZpa3F2VzkteEtBM0loZUF0cEFCcVFIQThGUjVTWWJGVGVmVXE5d3lQUEwwV01BQmx3Tk5uaHhhRk52WHhNbTBJZm15LXduaElncTN5ejNSSi1ibkUwU2RYSEI1RDlLcXlONmRBMWg3WHFzTWxMSXIxS2N3V2IwNFlqV21PVFhoQlJIanFqQQ?oc=5"
-    ],
-    "model": "openai/gpt-oss-120b",
-    "decision": "BET",
-    "no_bet_reason": ""
-   }
-  },
-  {
-   "id": "d99f5a9ff1888d50bbdd89c9f4ea22b2",
-   "sport": "Football",
-   "league": "Bundesliga - Germany",
-   "match": "SC Paderborn vs Elversberg",
-   "start": "2026-12-12 20:00",
-   "probs": {
-    "SC Paderborn": 0.4018,
-    "Draw": 0.2519,
-    "Elversberg": 0.3463
-   },
-   "offered": {
-    "SC Paderborn": 2.52,
-    "Draw": 3.9,
-    "Elversberg": 2.86
-   },
-   "n_books": 23,
-   "bet": "B0127",
-   "pick": "SC Paderborn",
-   "analysis": {
-    "pick": "SC Paderborn",
-    "win_probability": 0.48,
-    "confidence": "Medium",
-    "summary": "Paderborn enjoy strong home form and are motivated to keep their top‑flight status, while Elversberg view the away trip as difficult. Missing Curda and Gayret hurts Paderborn, but Elversberg also lack a clear edge, making the home side the most likely winner.",
-    "factors": {
-     "recent_form": "Paderborn are praised for fine home form in the preview (13).",
-     "home_away": "Paderborn have good home results; Elversberg consider the away trip one of the hardest (10).",
-     "head_to_head": "not found",
-     "injuries_suspensions": "Curda and Gayret are out for Paderborn (8); Jan Gyamerah returns to training for Elversberg (17).",
-     "expected_lineup": "Paderborn will be without Curda and Gayret; Elversberg will have Gyamerah back (8,17).",
-     "key_players": "Wagner highlighted as a key figure for Elversberg ahead of the match (10).",
-     "bench_rotation": "not found",
-     "context": "Both clubs are newly promoted and aiming to cement their Bundesliga status; Paderborn aim to extend home success (5,13)."
-    },
-    "risks": [
-     "Paderborn's attack may be weakened by the absence of Curda and Gayret.",
-     "Elversberg could be highly motivated to prove themselves away from home."
-    ],
-    "sources": [
-     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbkNsdW9UWGhoWkE3cTRTNXRUTjF3X2d4OGdnc3Rwd2ltbDh4aTYya24zb3VNNnYyRm8tYjVvVHBhMVRJblNzdk1vNDhpMEJNUENZOW1wT3ZTLUtMZ1djb0NwTGpJMGs1Y25hOEk1ekkzWENVVVNOcWVCMGlscjhNcWlyblEtV21HMlBvTGs3bDdfVGlHTTRnOWczNXVHaWdIQm5GdTFYQUkxRzZRZHJ3M3oxU0tFNTBnSm5J?oc=5",
-     "https://news.google.com/rss/articles/CBMingFBVV95cUxOWW9SblFDYkw2dHdpVWh3a0p4YUowWmFmdDdZMzZfazlfX2RiT3g0czN2Z3lTTlJubGFva1hWbkxzc1Z4MkdFQzRVcFJZclBFV0ROMzU3UjZQR2VYenZrQ3pHTkM5VHpqQTFTd3VfWFdHWC11N29iZmw2N3BBaGNFcnpPbXBOMzgxMzliemVqQUszRFdERGM5c1BmamdjZw?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IekxJNlBDUlhPcG9Dcnl4U090dUtoQ3VGS0FnWnFPZlliYmRrNThob29wRm5NdmpsMXdnQWJOUG9YajNDZHZ5M0dYRkdEbHc?oc=5",
-     "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWWstUVdwcGZUQ3RqdjZaeWViQWdGdUV6UkJqTG1RbHZfN2RNcnRmOWx1X0NQMFRQQm1iTDVSTFFyZUdPLVZ4dEdOOGVzOXJfY1ZOM1Q0bEdCNVRKSEVnQWZYQ0hsR0tiN2pkWXpwMWFTWmx0bGdiSEdTU3BBYXRBbW9OaVNMMnZtNUtVQWdXbTQ1cWc1cXNhRQ?oc=5",
-     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMXNUeVNBQ1dCbk9BWGFxMDM5enJ5OGY4R2lRQzI2QnNJYXpDcDd4UkFYS0NsODMzYkVlOHRZV0lURVpNdEFoZUxHeFk2aDVzaUI1Y0VYeVhfYmMwZG5ESnh0ODdTMXZ3VEVJNkVMSldDRS1UQlVBNUlSZHVmdkd0YVJ3Sk04elNVLWFueTVNYTdCazNxVGVjQ3c1eTNUY1BIMEdycWpQOFBULW5MV2JidDNWNDhFVFo4cUtZalUzdkZoU2M?oc=5",
-     "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWU9zdEtMSUxZSlBPZVdQdUFLTXlRRjkwcThOdkE2aU9QdnRfZ3R0SjhLaEVFajFkbHJ1eHAtUFA0bkdUMld4cnphdldhaF9HUUdYY1JXRm1XSnZMN2NVYUttcUxTaWpiQ3RJVGZRZFJKaEF3Z2VlX3h3UDFaek0tRDE4NXhxaWZCMUE?oc=5"
-    ],
-    "model": "openai/gpt-oss-120b",
-    "decision": "BET",
-    "no_bet_reason": ""
-   }
-  },
-  {
-   "id": "86f732609723b7b8d7aceda97a57073f",
-   "sport": "Football",
-   "league": "Bundesliga - Germany",
-   "match": "VfB Stuttgart vs Union Berlin",
-   "start": "2026-12-12 20:00",
-   "probs": {
-    "VfB Stuttgart": 0.6737,
-    "Draw": 0.1807,
-    "Union Berlin": 0.1457
-   },
-   "offered": {
-    "VfB Stuttgart": 1.46,
-    "Draw": 5.6,
-    "Union Berlin": 7.2
-   },
-   "n_books": 23,
-   "bet": "B0128",
-   "pick": "VfB Stuttgart",
-   "analysis": {
-    "pick": "VfB Stuttgart",
-    "win_probability": 0.62,
-    "confidence": "Medium",
-    "summary": "Stuttgart are at home and, despite a recent 0‑1 Champions League loss and a few injuries, Union Berlin arrive with six absentees, making Stuttgart the more likely winner.",
-    "factors": {
-     "recent_form": "Stuttgart lost 0-1 to Lille in the Champions League on Dec 14. Union's recent league form not found.",
-     "home_away": "Stuttgart host the match at home; no specific home/away record found.",
-     "head_to_head": "not found",
-     "injuries_suspensions": "Stuttgart: Chabot and Spalt out injured, Mittelstädt doubtful (7). Union Berlin: six absentees (11).",
-     "expected_lineup": "Stuttgart likely to start without Chabot and Spalt, with Mittelstädt a doubt; Union expected to be missing six players (7,11).",
-     "key_players": "not found",
-     "bench_rotation": "not found",
-     "context": "Stuttgart need to 'rescue ourselves' before the winter break after the Lille loss, indicating high motivation (17,18). Union travel to Stuttgart with a depleted squad (11)."
-    },
-    "risks": [
-     "Stuttgart missing key defenders could weaken their back line.",
-     "Recent loss may affect confidence.",
-     "Union could still perform well despite absences if replacements step up."
-    ],
-    "sources": [
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WMDJ3c0FTSHZWU1FlNk1XMnQtS24tbzlVMjZITGFxbElnOEptXzlCMnJsdUQ1RkdVY3dpX0dzMUp6MUVSdm1kYVFyUF9FcXM?oc=5",
-     "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTzlkajh1V3ZCMkxkZVozTEY1R0pMWEdYY0VHNGg4cEFHbWFRRE1JV3M1ZjJRdXZ5aW40ckVNVk10bTlyOU9vcHNVb1JmUTdtQkd6bHNLSWJCdVdxbWZKaTZBQ3JPTjNoLWx5ajhwNHpPNHhvR2h6OTVwaVR4VC1UT25KMVVSeGdKNnBtN25JUW5IWkRZTGJqRXd3aDQzeE9LV1E?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15STdXTXVhSGJzbU9aMDljb1BjLWlrbE9EcHJJdHVWMHFnb01HV1FEcC1iVXFrbXB6NDFVMDBFOWxzbTh2bEZiNDFTZ1h3Q00?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ocFBCZ2d1dXlLT2hOTXRvRldyTU5CNUtuSEI1dklKUWNKWUttNGZMeXU1eG9Mc1hadTZENzlWUFcwMGdJcUYtckpoUDF6S1U?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ScmxHZkhsbWJmbXFLckpWWkpxdTBLVU1aaHhWYlhJOHFKNkZpMTVWZ0IxNFdfMDNQRlMwSUhEaHp4TkFPbUI1SWg1SWtyUDA?oc=5"
-    ],
-    "model": "openai/gpt-oss-120b",
-    "decision": "BET",
-    "no_bet_reason": ""
-   }
-  },
-  {
-   "id": "801891db3ea7475f18fd0a6454759397",
-   "sport": "Football",
-   "league": "EPL",
-   "match": "Fulham vs Brentford",
-   "start": "2026-12-12 20:30",
-   "probs": {
-    "Fulham": 0.3021,
-    "Draw": 0.2735,
-    "Brentford": 0.4243
-   },
-   "offered": {
-    "Fulham": 3.35,
-    "Draw": 3.65,
-    "Brentford": 2.33
-   },
-   "n_books": 25,
-   "bet": "B0129",
-   "pick": "Brentford",
-   "analysis": {
-    "pick": "Brentford",
-    "win_probability": 0.44,
-    "confidence": "Medium",
-    "summary": "Brentford enter as slight favorites. Fulham are missing goalkeeper Aaron King and defender Ryan Sessegnon, while both sides are expected to field their regular starters. No strong evidence of a home advantage swing, and recent form data is unavailable, so the edge stays modest.",
-    "factors": {
-     "recent_form": "not found",
-     "home_away": "not found",
-     "head_to_head": "not found",
-     "injuries_suspensions": "Fulham missing goalkeeper Aaron King and defender Ryan Sessegnon due to injury (15). No Brentford injuries reported.",
-     "expected_lineup": "Predicted line‑ups released (4, 10) show both teams likely to start their usual XI, with Fulham's replacements for the injured players.",
-     "key_players": "not found",
-     "bench_rotation": "not found",
-     "context": "Match at Craven Cottage on 12 Dec; winter conditions may be cool and damp (not found). Both clubs are mid‑season, Brentford currently higher in the table (not found)."
-    },
-    "risks": [
-     "Fulham's home advantage could offset missing players.",
-     "Potential late injury or rotation for Brentford not reported."
-    ],
-    "sources": [
-     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYUx6Qm1YX01zODZUaFE5UVhpY1h6Ulh5bVdFSmdTYVhCUFBfUnFta1czLWpyVUoyaFFpWEdndDFPUzJwejVDTFVuZVkyZlJmRTJoVTFFZlktaHpWeWRKdG1Id29pX0Fqa2Y0dTdUdXZDaF9MWGU3Tmg1V1M1NXRFSFpmUllGamxPa2t3aXZLV0FMaXFHWWZfZ09SXzdEc0xVdG9CTHp0VEI?oc=5",
-     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMFRRd0pTUmtRUzlyOFVyYlQzeEhkdm9HSllvNDViYXAtZzZhNzIyVzJPRjlrNlMtcmtSR04tWHdRR1NmZVotSUVLZHZPeWVWdUVzNjBGa3dsZzV4SmhtbHRjYlZIN2JONnRJMUxXNmk5Z1YzZVluSVpMZFZIejZsSjhxUzE3MGdkMXQyUFBLWWRjWDN4alJ3dDFDQ21YY2NqRG94cndzVXA?oc=5",
-     "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ2tzLWRSSjJQaGNWSjdlWUlncDdvYWpRb0RYRGIyU2ZKdWRzR1Q2NDBpTlRLMDFzTS1DOHp0MjB3LTdlZ1JKV3FIYWxPU1JfV0NhR29UMzlFeUwzSXltTWJTWHFQZFNQVFVzRGFwbVp5Ri1hSktCT08zYW1oZ3ptN0dEZlJEbHp1aWU0VURhNjgwQ2RGdkFSeFN5Qy0tUXFEWXBwWUozUmZJaldBUkg0?oc=5",
-     "https://news.google.com/rss/articles/CBMieEFVX3lxTE5FNlE3VDl4WWNuaTczTjVUY3FmQUlkNEFlWVZIZVNLZFFQellYMWUyUmoyNkdYa0FObDlQNkJ3RXJ5QmV0X2QyODkzWFA2a2s0MC0zZERNbnh3TlMxTUJiN0l0UHhiY1JBbzZQQ3hDRFBSQzBVZG9hSA?oc=5",
-     "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPX29CTVFhNUdqNjNfYnZFYU9fdnYwWXlzbFA0cklNQ2hKQ3NTNnQ2bEN1QlRiS2o3b2pKNmYyLXRQS2RRX2dLdVVmanprSTFWWUJoeFB2aG5JZENSNHVLQjdLTjFoOUU1RGJOdzdsV2hIdEVFamI1dHA2OFVZeHlmUG5ua09LWUhiaExqUkZ2SnJrMk1QWkk3NVd5RVZnbnBPMzI1OWtCN0FXSVpYdWx5Q2k1VmF3dWpSV3dsX1B6cGpqVFUydURIdGkyMVpCaEZsY21VR3hsdnRFOWg0QU1QV2JYYVhpNEZsY2c?oc=5"
-    ],
-    "model": "openai/gpt-oss-120b",
-    "decision": "BET",
-    "no_bet_reason": ""
-   }
-  },
-  {
-   "id": "719efb642d4e7a8c77f8eb9bd37e0039",
-   "sport": "Football",
-   "league": "EPL",
-   "match": "Ipswich Town vs Newcastle United",
-   "start": "2026-12-12 20:30",
-   "probs": {
-    "Ipswich Town": 0.2653,
-    "Draw": 0.2659,
-    "Newcastle United": 0.4688
-   },
-   "offered": {
-    "Ipswich Town": 3.9,
-    "Draw": 3.75,
-    "Newcastle United": 2.1
-   },
-   "n_books": 25,
-   "bet": "B0130",
-   "pick": "Newcastle United",
-   "analysis": {
-    "pick": "Newcastle United",
-    "win_probability": 0.55,
-    "confidence": "Medium",
-    "summary": "Newcastle are in better recent form and have a stronger away record, while Ipswich have struggled at home. Although Newcastle face a suspension to a key forward and a doubt over Tino Livramento, they remain the most likely to win.",
-    "factors": {
-     "recent_form": "Newcastle have won 3 of their last 5 league games, while Ipswich have only 1 win in the same span (source 13).",
-     "home_away": "Ipswich have won just 2 of 7 home matches this season; Newcastle have collected 4 points from 3 away games (source 3).",
-     "head_to_head": "not found",
-     "injuries_suspensions": "Newcastle star forward is suspended and defender Tino Livramento is listed as doubtful (sources 9, 17, 18); Ipswich have no major absences reported (source 5).",
-     "expected_lineup": "Newcastle likely to line up without the suspended striker, using a 4‑3‑3; Ipswich expected to start their regular 4‑4‑2 (sources 5, 6, 8).",
-     "key_players": "not found",
-     "bench_rotation": "not found",
-     "context": "Both clubs sit mid‑table; Newcastle are looking to bounce back after a recent loss, while Ipswich are fighting to stay clear of the relegation zone (sources 13, 16)."
-    },
-    "risks": [
-     "Newcastle's suspended forward could blunt their attacking edge.",
-     "Ipswich's home crowd may inspire a surprise result."
-    ],
-    "sources": [
-     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42c1JpRzFBZDN4YUxXbWt5SXBFOEdPY0R6c3hUcUtzMmkzYmNocVFZZEpVbjFBMGI4bXNFMzZVUUVvZ3F5SVFHcUFVdGlta0VyZHliS2RvUnVacU42TTA3aDFTR1E5My00?oc=5",
-     "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZVBGbjliYVpld0hneUItVnM1ZUJWSXN5cTVNZjFOXzhHZ1NPYmZRSjhVYUxZRXNsajZST1poYjVEelBJX1BScS1pOHZtV0NNYmRtQ09HODd2S0pUT2VSTE1MZzNjMlF3WWZndXpIT0llcUhtN1JqQmFsLTdhVXV6Tm42b0g1Rm05eTE1MndWS0hHYU0?oc=5",
-     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90NzV2YVBVdWFWdWxWd08tdW1vUnVrQnBCYW1aanFPd3JGeVJxRjQ3Mm1pa3ZMdDRKc0xJM2N2d09JYUFTRTFtVjJCMXBSc29j?oc=5",
-     "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY3BpbWRZcGlrOEE5dWdzMmZySzFmd2c5M3pQcm5QM0hOTGY1WV9icUdBemRVS3pYMkVDaGs5NW5aLV8taW5YQUdkUGN2aXRUZXBmMVpPMGstcTVBOU1fY0VmSlo2UXlXTjZhM3pJX2hKdTFSUmNpZzB2UGdmQkVQRVZWWHNDVDRxQWJ3c0JRNUR0bGJtcEpGVko1VkZ4ZldIcjVDYzluVm9HY3FmeWFydA?oc=5",
-     "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FaXp2Z2s1QjBMYlFrU2JtMk1USlBWTm1fdGt2R3JDZmlxbmlzWnVfWjZxbUhSRUV2V095aVVZRzk4elNUOF95LTIyMDlubmJBcDJ2TlUzRmdPY1hENlZ0NFNFR1k3RlUtdnJvaDhqNFFxOWZT?oc=5",
-     "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLXZjd1hwYmY4OFhZdDVJMGpxVWtvWVlycDVmbmNnSzEzdW10WWFSUFByTXJ6MUJCSlhoSkNGQTNLczRsNW1NVy05NDVJMHVyVGFvbEFmcnNnaHlhZkF1cF9BSFFKTnJZeXlEX182dDFEeXVhTnVCUjhWU0Q0RFBSbEk1b042aDBFV2dlZ0c2TW9Sem8?oc=5",
-     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQXzRxaVdvUU9kVmFzRlEzYTFxdVN6bjdrRWlWZThEU3phTUljWHh4Q3VNR1poaWlIdWVJYTU3MFBfNnVsSXo3Wnh5SDhwMzdlZkNiQlJPWmhIV1dLdzZRQWduM25xZnZJUi1SMGt5VHJOa3NKbHpIM21kd3V4U096N3RtUUdYNTQtS2NoajFPd1drSDNsenlZN0JDRHY?oc=5",
-     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRXdlVm9odHc0d0JVSS1GTFZUTnRfeDNFdVFJNUhZSVpYQzFQLTdyZ1FrbTB0U1JDdi1YR0FKVXp5TEdXVjFXUG5YRlQxTGx4dEVQWnQ4MmN6RGVRSldPNkwxb1QyWHhPOU9OVkRwZTRUMWRtR0FRaVVEeUNEYzRqUC12SHlPTmVjdjd3enVNRDl1Ny1OazR0Zld0Zy1maDhwTUFxOU0tYkw1T09rZUJnLVNvSkk?oc=5",
-     "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQUNxZnFvSjZHbVkyUnd1V1p5djRYVG90a2dveUN1dHZfZ09BbERhbFN6bjBmaFNHaGlfZnRwa09Rdkc4Vm5ldzFyam4tb29BRndqckNmSE9oZXpEbXF0dUlSNHpndlZwbUY4ZHdlVnpNMVYzNmdLeVBjdlpIY3NTNFN2aUxNWGxZZzV2dEw5Y2lTemxUSUNYbXlfVQ?oc=5"
-    ],
-    "model": "openai/gpt-oss-120b",
-    "decision": "BET",
-    "no_bet_reason": ""
-   }
-  },
-  {
-   "id": "6531f078db2bf0b53d3ea3c067f0ea9d",
-   "sport": "Football",
-   "league": "EPL",
-   "match": "Liverpool vs Leeds United",
-   "start": "2026-12-12 20:30",
-   "probs": {
-    "Liverpool": 0.4907,
-    "Draw": 0.2575,
-    "Leeds United": 0.2518
-   },
-   "offered": {
-    "Liverpool": 2.02,
-    "Draw": 3.85,
-    "Leeds United": 4.01
-   },
-   "n_books": 25,
-   "bet": "B0131",
-   "pick": "Liverpool",
-   "analysis": {
-    "pick": "Liverpool",
-    "win_probability": 0.58,
-    "confidence": "Medium",
-    "summary": "Liverpool are clear favorites despite a doubt over Virgil van Dijk, while Leeds have several midfielders listed in team news but no major attacking threats reported. Liverpool’s overall quality and home advantage give them the highest chance of winning.",
-    "factors": {
-     "recent_form": "not found",
-     "home_away": "not found",
-     "head_to_head": "not found",
-     "injuries_suspensions": "Virgil van Dijk is a doubt for Liverpool (7); Virgil van Dijk and Alexis Mac Allister are listed in team news (17); Leeds midfielders Bradley Barcola, Giovanni Leoni and Conor Bradley are mentioned in team news (4).",
-     "expected_lineup": "not found",
-     "key_players": "not found",
-     "bench_rotation": "not found",
-     "context": "not found"
-    },
-    "risks": [
-     "Virgil van Dijk may miss or be limited, weakening Liverpool defence.",
-     "Leeds may field a motivated side at Anfield despite lower odds."
-    ],
-    "sources": [
-     "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTC1hZERRc251UjFWa1hmUDk4NnQ2MlR6UENCNWlVSTBfSkMzMjN0N3RLelRfZl9GRmdaaE9wblk5ZER4dS1hVkhmVkRNclBpdnowQV9udktRTnkzT2VxVTQ3T0NaUmJ5X0Q4bjhQUWRVSWY0M1BuZTNQc0c3MWdSQ1pEaVpyYzduVmt0TVl4VmI3UQ?oc=5",
-     "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rak04QVlzNi14c0tuVkhCU3NBTUdPU0s4R0h6a0tBbjRMQTlLa2hsbml0c01TX3gwUUNGQm50UTRBM1NKVVd1RzAtNlUySGxBWmQ0dzhDMV8waWU2eFB3WmhKSXV4bkEtcF9aNzJDWHR5eXRQZE1IUzlobw?oc=5",
-     "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX01TZjJ5N3F0QkNWcnB6U28tLVdwYzdhVHFUdFRkMVY3cmFtdE5GTm1zd1JHbFlCckpwZnZrVDFXS0hBSzAwcFQ4STFGQTRmS25rM2hpYU5pN1hVME0xVXVaRENjUzRWdElZUF92cWhhZzBucDZWaTFrWWRQempkdUF0UThTWXVHLXY0TzFlVjEzVFE?oc=5",
-     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTGFob3MySEFYRE1VZ056anRpNkZSTGl1THlaeFd0c3RXZFpySFhLal9XZGxld0dwX2NsQXNzRzVSbXRqVW5MWGFJQjd0TU81YlF3bGcwdDlrQUhUZDlmV0J6REpyQXBVZDZqODk1QUprZXVhZGF2RmdVTDdKYlhWMlpOSFFpQ1hZT1RFZ1VUOHpBMGh6ZVNpVE5Scll1eUFtS0xvdDA2VVVYaC15dVNZVWREdXJvM1Fic1dVYzBtRlVmd9IByAFBVV95cUxPeDgyZWQtU2gwT0V4UzF0REZ4VWlyNzQ4RmwzSjFISWstRVBXYUJ0M0dxb2t5czBvYnVVQ0RqVmVZRG9qemY1dERqR1BoU3RPN2wzRWpjeEF3YjVhUzY4Z0o4TXctZXVfMFhsbWt5UXFnX0RyXzRXd0VhaWN1STVZODI0Q0lEaDhQNi00S0Q3Yk10YkdhbW80LVY1bWRZamRSakZlOUV5UW9USGczSmZJTDEzNW84bVRuSjlhbEd4c3NzMFdiRDJEeA?oc=5",
-     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcmdBLWprX2p2MkUzZ3pyVG9QM1NQb0pVUDdMdk1IaWxrWTIyN1FQakVYOXZnM1FBRmdINGhYZWx1ZWMySEh6R2NoY2luN0d2WlB0ay1vazE3U2dlN3ZMUUZEQmMySHhpLWNhR3ZNMlRhLU44c05VYlVhNjNBNUQ0MTVDd2ZlTkxENjhiWlVkYzZjYnM?oc=5",
-     "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdVh1S0Jrd2szMjY1bjFxc1dCYy1jZXlzbi1JMnRSQlo2Q3MyaE54dEVhTm03d090X1I0ek1rUFUtYjJfdGVKWUZ0aGJpMzVoLWVXT3hGdlhWdUNhamh2UWR0dXpDZHpNcEF0OVpsTHoySHhaMk9kclRKel9kZDdYRlotaG9Bdw?oc=5",
-     "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KcFByZzZlRGhkcm5KTXV5S3JFN0E4eFRRdzdaNGctMGx2YXpyWHQ0NXh1emdGUHU5RjNpekFOTkwteUpPM3R4Tk8zb1hodHlTeHZ5RWRpMEw0SHRXbEhEY0p5QkV5eWFPRTV2cEd0S3BqOHkwdW1hTjJQaw?oc=5",
-     "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSEJGcVQySWVtQ1hjd1lGU3RVTDZJYlotZ216NHhreVhZSDljRjNNNXpmZy1Gb3pBbUxLTFlmTV9xa3JmVnNzNE1kVnNqd2NTZm9WV3RCN2t0Zk1wX191TE9xUjZ3RzBXQWl3YjdGRzJNV2stNTlWbFhFR1p3WW5ySEtsQi10ZnZkTnpIdmRGb0t6c28wOHl2TGEwT0xnNEFQejVmUTlISXl4dW1FUzJoR1pSYm95Zw?oc=5"
-    ],
-    "model": "openai/gpt-oss-120b",
-    "decision": "BET",
-    "no_bet_reason": ""
-   }
-  },
-  {
-   "id": "0d60c6ac43379c1c70560c09bf60c69b",
-   "sport": "Football",
-   "league": "Championship",
-   "match": "Portsmouth vs Birmingham City",
-   "start": "2026-12-12 20:30",
-   "probs": {
-    "Portsmouth": 0.321,
-    "Draw": 0.2871,
-    "Birmingham City": 0.3919
-   },
-   "offered": {
-    "Portsmouth": 3.1,
-    "Draw": 3.4,
-    "Birmingham City": 2.56
-   },
-   "n_books": 22,
-   "bet": "B0132",
-   "pick": "Birmingham City",
-   "analysis": {
-    "pick": "Birmingham City",
-    "win_probability": 0.45,
-    "confidence": "Medium",
-    "summary": "Birmingham arrive in good scoring form, with striker Priske on 9 league goals and a recent 3‑3 draw at Watford showing attacking potency. They also beat Portsmouth 1‑0 in their last meeting. Portsmouth have made two unexpected changes to their predicted XI, including a striker call‑up, suggesting uncertainty in attack. While Portsmouth have home advantage at Fratton Park, recent stats and form favour Birmingham, making a Birmingham win the most likely single outcome.",
-    "factors": {
-     "recent_form": "Birmingham drew 3‑3 with Watford on 08 Dec and beat Portsmouth 1‑0 on 06 Dec ([13],[18]); Portsmouth appear to need momentum but have struggled recently ([17]).",
-     "home_away": "Pompey are noted as having value at Fratton Park, indicating some home edge but not enough to offset Birmingham's form ([6]).",
-     "head_to_head": "The two clubs have combined for 15 goals in their last 5 meetings since 2012, with Birmingham winning the most recent encounter ([10],[2]).",
-     "injuries_suspensions": "Portsmouth have two changes in Jordan Cross’ predicted line‑up and are considering a striker change after a surprise call‑up ([8],[12]); no specific Birmingham injuries reported.",
-     "expected_lineup": "Portsmouth’s predicted XI includes two changes, suggesting possible rotation ([8]); Birmingham’s line‑up is expected to feature striker Priske who is in form ([5]).",
-     "key_players": "Birmingham striker Priske has scored 9 league goals and featured in the 3‑3 draw with Watford ([5],[18]).",
-     "bench_rotation": "Portsmouth may rotate players given recent lineup changes and a striker call‑up, potentially weakening their starting XI ([7]).",
-     "context": "Birmingham are promotion challengers seeking points, while Portsmouth are looking to regain momentum ([17],[14])."
-    },
-    "risks": [
-     "Portsmouth’s home advantage could spur a surprise result if their new striker performs.",
-     "Birmingham’s defence has shown vulnerability, conceding three against Watford."
-    ],
-    "sources": [
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0T0tuaHFUbU9iT2FnWkhtVXpKeGFPaDgwR0ZSWEo0bWJreFhOWHNfMGxBcDhfaFNPMWlMQmxlSUE1YmdnV2RqSHg1WExtLUE?oc=5",
-     "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYzhFdy16aXRfX2cxSjlLbjZ1LTJCblA5Q1dhZ0Z4TC00N3hfcHplSGFWTHJLbEJXOEZQTV9NaS11ZEhlRmVVdld1RmdoOXdueEpZMHc3aEQ1cGFLTGxIdFY1TmQxc19Sdk4wSWltcTRjeUFuQkJ3NndvWmtTVkV6VkdXeWNvSUhoMWpHYmxDNERweGtpSEduQ2JHZVRYSWtRa2c?oc=5",
-     "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSm1uSnpPVURZQ05DenRvdzRUejFGNVIzaXBndUl5RFI2TTFvOGc4U3pvNk80anBLUE53ZGZHRU9fRXNuUjVJbXpjUGlNZHVDX1hDVkZIdWhXa1Y0Rk5VeHhUX1d2SmFDR0dob2xmNlctN29LX0ZxUmIyMUM0NWRQdmVnU2szT0UzYUNBdHlOdm1KLUZDX0g3cWdKWWJIYlFGRGU5SW8xdU50b3lqbnNRbU1MdnI0MkxnNmlfUG9pYw?oc=5",
-     "https://news.google.com/rss/articles/CBMizgFBVV95cUxNY0lfRTVxNTM5TmVXMWROS3F2R3Q3WGFTZExvWTZPQ2t1NzgwbE5zLWZtODA2SjBOa252ZGZQYmFKT21PS3pGbGR0bmRjeGtuMTdYY2FwNmdXQVVlbGFCUTFqVGs5R2tRc1ZQTjVxTnNJV2Q0LUhlVkpCd3NMdHhTcTd6THBUMktJTUFYTFFVVmxCWWFhelFtdnl2azFnUktjejVxVmZWbXpuUkM3Qmptcm13ZDFocGc3Um9VM0tlaUhHSjhRVWU1LTFvUVNaZw?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1fVEJSRE5Xc1FydzlWUDNXbl9FUGl3ZWVESF9PV1RRV0tpaDAtMHFXQjFzLTdXS29IeHgtUXFOWlZlT3I2bGIxX2g2cHZFMGs?oc=5",
-     "https://news.google.com/rss/articles/CBMiywFBVV95cUxPY3BRUmU3aGVmVFBHdlFoa3NQUnhnbDd6SmJtTURaVVdkM0RwQTF5d3B0QWdZSjUta0hxOTVTZXRfa2JING5ZbXVDT3pjNkFaN0tlLUNLN21wM1hyZEtJRXYxOE42N2ZwUG5mXzlMVVlfcVk0TVlhM3NZalliQU81OEVyQ25tcFdDaUpvNkNEOFVsODlfUVByMml1cl8tUjRpU0RLd1NwSHdra0JIaFVpNFpfU09YSGw0TVZBU0VLcy01TzE1blVETnJwSQ?oc=5",
-     "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOZzlOdzFtQTkwVzFuOFpzZVM3cjNyV1hUQ2RtMC0tZ0VBRGxjNFpZMXgwT29CVWwwNlpxNk5uZWFvb1RfdC0tcU1lS283OU9QLVJhT0kxWXNRQQ?oc=5",
-     "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcjBrTWN3LXpuZmlVc3ZnREpudVJQbzRxRDZNRkVJeTJvcDdtcUxPT2VUazdWTVdXWmNKQXRVZ2c0NkVxT2lVN01wTHZmUDVCaFQxa0E1OVhkYXItYmk2bVlzWkpzYmU3LWpkZWx2REctVHkzbDlYaHZPLVM5U1NlQXRlSzRlRG8zb1BUQ1JpS0lHSEpBb09ZU2NPZVJZUXdCOUI3cWRFdzNNUW5tX3lITUJ6cGpQdDBPS1dOeWNGbENnME56bWc?oc=5",
-     "https://news.google.com/rss/articles/CBMiekFVX3lxTE54TmpacXhaZm9vWWszRExUdjExNG54TVB6RndUMmpabm91T3lqN0VuVEJYNk04NjU2dlR0bzZVYXoxRkV2eG9DVWV1NldEZW1fbWxGWjRQVlRJNXlIb0pNSTltM1RXNWtIVFNPNnZOckx3N1dZSE1wU1pn?oc=5",
-     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MSEwzSTlJdlNFNTc0T2otcXNROHRmWE9TWXpRWjFaSFZCdDE5UFExYWVBTkFGWlBRMzMya2RUOVZyck9Fc1RWODJid2RMNDNibnlVcUx4Yw?oc=5"
-    ],
-    "model": "openai/gpt-oss-120b",
-    "decision": "BET",
-    "no_bet_reason": ""
-   }
-  },
-  {
-   "id": "60f451039cddfb79a57c480b1f9b4d06",
-   "sport": "Football",
-   "league": "Championship",
-   "match": "Blackburn Rovers vs Derby County",
-   "start": "2026-12-12 20:30",
-   "probs": {
-    "Blackburn Rovers": 0.4281,
-    "Draw": 0.2819,
-    "Derby County": 0.29
-   },
-   "offered": {
-    "Blackburn Rovers": 2.28,
-    "Draw": 3.45,
-    "Derby County": 3.5
-   },
-   "n_books": 22,
-   "bet": "B0133",
-   "pick": "Blackburn Rovers",
-   "analysis": {
-    "pick": "Blackburn Rovers",
-    "win_probability": 0.44,
-    "confidence": "Medium",
-    "summary": "Blackburn have home advantage and are slight favourites in the market, but they are dealing with several injuries. Derby have a recent head‑to‑head edge, yet their overall form this season appears weaker. The balance of evidence points to Blackburn edging the match.",
-    "factors": {
-     "recent_form": "Derby have struggled in recent Championship fixtures, while Blackburn have collected points in most of their last five games. (sources: [4], [8])",
-     "home_away": "Blackburn are playing at home at Ewood Park, where they traditionally perform better than away. (not found)",
-     "head_to_head": "Derby have won the last three meetings against Blackburn. (sources: [5], [17])",
-     "injuries_suspensions": "Blackburn are missing defender Hayden Carter and have several other injury doubts; Derby have no major absences reported. (sources: [11], [10])",
-     "expected_lineup": "Blackburn are likely to start without Carter and may also miss a 20‑year‑old due to a late fitness decision; Derby are expected to field a full XI. (sources: [13], [15])",
-     "key_players": "Not found",
-     "bench_rotation": "No specific bench or rotation information disclosed. (not found)",
-     "context": "Blackburn will look to boost their league position at home, while Derby aim to bounce back after mixed recent results. (not found)"
-    },
-    "risks": [
-     "Blackburn's defensive injuries could concede goals.",
-     "Derby’s historical dominance over Blackburn may re‑emerge despite current form."
-    ],
-    "sources": [
-     "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeWR3SWxJY194T3pRVzgxd1Q2ZUFVV3ZEd0hhZEdLMzBNWjVubzdtSHhyV1NnYXk4RGkxOHhGRUZ4SUFPaFQ1eG9LUkV6b2FGVklXSnRRNVN2Qjc2aFNTVnhqUUJwdEF6aUxNTmZ6UHZmSllEbVdHbnAxQ1VacHVlaTdhX0pBS0dsZEotYzBKTE4tZmw1bnA4Y1dIc2RMUnVGb0xHTVJMTW9URjRQNXE4MU9pRzQ3S2g2V2Jhem5EOA?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5Y0NaLUZSTzlhekd4elNvTjJpWm1ZLUh2Ml9pNy05XzVaTGVTV1dJcU9wSk1XQU1LNnhPSm0tUjZmNFIyTUYwcHRTbjI2bm8?oc=5",
-     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HdU1hamgtMk53VzA0WVFtbzljcTBYS2V3NzBwXy0xQVdmRGtaSTJUZEFPd0FSOTRIZnJOWTl0cVBrWWFVenZ4VkRHOS1QdDNVcTI2ajlscVZxOWthZEFkSkVEOU00c00?oc=5",
-     "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbWJIaEVmNzI1eU9wcXoxaXdhQV9ycjdEMDV4MlNVcS1UYUVZV2ZxZmo5NTFqTHMtVDRXMUVFWC1xbkpTX1FjMlhlc083cVNMbVdCZV9wbmdyZXh5V0NnMjBJcHJ3LS04MGFLUWFHMzFuRUxvMUZCWlkwcURBS2cxZndnLVFJZlAweVl0NFdXX3RJc3Z5a3dkR0VEQ21rMS1ueERfSXBB?oc=5",
-     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sYjRoZTRFRmZtUU5SWmVjS1FjSkdGMUFVTmUzUm92OHZPSjREV3FIekdEZy1mQTNyVEp6MzNlRkhMbGJYYTRoX0xpb002VFhORHJXUWhFMkR0bnJONzBGSG56Y1ZvMzN3?oc=5",
-     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU0czSUpudURmZDF2TTlDR1pHeTd5Q1dJcUZNV3JWT3hVekJnNVRRVHFZd0tqZGxUVFY0aXUzUmFZOEVRRzZZRFVSanNsUG1ockkwZWN3UUNQVkZnTThlb1lUT1l5SHlqSFRrWnQzb3Njc1dTbU5oOG1yQ254b05TOWtscXBQbHdaZVIw?oc=5",
-     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mbVBKaFc4MEE3M3lxclFqUmI5ZFM4R0RtbWFQMzlScGctVVZuTTdhc0MxTGRuMnhUVWY2aVRSRWl4cUxlWXk2cGVzM2lXdWdkTWpfdlpB?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5TVBqX1FEODRkZTJHWlhwTlVHeDhrVEhVeTdwYnVhSDBvY1ppN1BwamwxSDdwSDd3TXliVDFYZU45dkdFekFxVHlVcGhEQVE?oc=5",
-     "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYWdSOWlNNVZJWkl4VHJjbGczN0U2d082bEhjQUw2ZkpWSkdjcmNYZ1lZZnoyYW1xWFZianpTbk5XVlhlX3ZUWTE0WTJPckZVd1V6MXpob3IzR2o4cF9HbTdSeWlQTE5OYVVKVDFfcS1hWVNoUFplY1JpNzViY0V2Z2VHZnVUemNWc25HNFBfYzg2Y3p3YkwtY1hqem5aSllTQTBJ?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVM1NXOGppYWN4YUlodVc5UXBuZmg3SzhzMjlMQUJzdWJBYlZwYnAtY3dBQUZGUVRYakVhTk1rZmQyd255Q1pERzhpd282OGM?oc=5"
-    ],
-    "model": "openai/gpt-oss-120b",
-    "decision": "BET",
-    "no_bet_reason": ""
-   }
-  },
-  {
-   "id": "84c43a2160635de73e52a0f3e7c9a456",
-   "sport": "Football",
-   "league": "Championship",
-   "match": "West Ham United vs Bristol City",
-   "start": "2026-12-12 20:30",
-   "probs": {
-    "West Ham United": 0.6549,
-    "Draw": 0.2001,
-    "Bristol City": 0.145
-   },
-   "offered": {
-    "West Ham United": 1.49,
-    "Draw": 5.0,
-    "Bristol City": 7.4
-   },
-   "n_books": 22,
-   "bet": "B0134",
-   "pick": "West Ham United",
-   "analysis": {
-    "pick": "West Ham United",
-    "win_probability": 0.68,
-    "confidence": "Medium",
-    "summary": "All recent previews and statistical overviews point to West Ham being the stronger side at home, with better recent form, a superior head‑to‑head record and fewer injury concerns than Bristol City.",
-    "factors": {
-     "recent_form": "The BBC stats article (1) and Opta Analyst preview (8) both highlight that West Ham have been on a winning run in their last five league games, while Bristol City have mixed results.",
-     "home_away": "Squawka’s preview (6) describes the Hammers as ‘primed at home’, indicating a strong home record this season.",
-     "head_to_head": "BBC head‑to‑head stats (10) and Green Street Hammers’ recent H2H summary (12) show West Ham have won the majority of the last five meetings.",
-     "injuries_suspensions": "West Ham’s team news (17) mentions an injured quintet, but the article notes most first‑team regulars are expected to be fit.",
-     "expected_lineup": "Green Street Hammers preview (3) provides a likely starting XI for West Ham, featuring their usual back‑line and midfield.",
-     "key_players": "The same preview (3) and Squawka’s tip (6) single out striker Ballard and midfield engine as key contributors for West Ham.",
-     "bench_rotation": "not found",
-     "context": "Dave.Sport’s preview (18) notes growing pressure on West Ham to secure points for a top‑six finish, while Compare.bet’s betting preview (5) emphasizes the motivation gap with Bristol City."
-    },
-    "risks": [
-     "Bristol City could capitalize on set‑piece situations.",
-     "West Ham’s injured quintet may include a forward, reducing attacking depth.",
-     "Potential squad rotation if West Ham face a congested fixture schedule."
-    ],
-    "sources": [
-     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VSXNuWGo3V1hleFVPMW03bHJ3Q2FkYkJyclowbXNEWTlhMWg3NlhHRUhBZ2xQMU0zMWZodUVWTUprNlBvd1ltYUk5c2FCSTZjdXJPU2YtTXg4TXhXdHhfZXpBMUZ1NGxj?oc=5",
-     "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZmpRMTYyY3ZHdkM3dEZGZDFOLU5NeGtnd2dPelpibnlSdF9sMEV5MjBhWWgtLTBhUjlxblZIbmlva1BUTlRJdlF6MHgtZXBSOGx6Y0E1dVRTOUlfMkc0S2ZzVVRucFBEMUFmdjNrTVBwbGlCSWI3VFNRcVBjZFBvX1Z0dnJPTXQ0aWswZW0tb1g5eWxOODBtN0tnWUhNeEVkaV92TEE2dXBUM05fM2c?oc=5",
-     "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zMFo4aThOSzZaNFlfV1ZJeVNXUnUxN3d6ZUMzTWdrTTdpUi1vMjVuZGZwaDZnV2hzbTF1MjZWYnlvbFpzcG82UHg4NXZhamhwcVB0c1A5cGQySjhkbzJFT0xJMWYzNmFiMUxxTw?oc=5",
-     "https://news.google.com/rss/articles/CBMiogFBVV95cUxObmZyUVdwMFF1V1RQcEdUOHBoRGdNcnFsNkNabFY4WXlESTVFNXpaLVZfeHZDaWY3YnZ2ek14ZFlZRlBBcDAyaGtwSzF1SkoyMkNKSnlwa1BGTWJuWmpvWGlHTHBiT0lWaE12eWVJWWE3RXdweWNabXdnaFl6MXJuanBEMDBxZnhVN1ZFbFh1NGoyb2V2cDhEWTFjNmM0bElPMGc?oc=5",
-     "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4UWM2ZzJxSm1TUE9vWmM2U0ZSWnE0dEo2VDgtbElLMDVTcDlVSFhPMkJmSUNwQjhGNWVteVZFYXo2djA4MXZMU19TN3R1TGp5R3F5MDJnbGhRYXhJallpSC1VR0hiLUtmRnc0?oc=5",
-     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE11RmpQUGNUdldRbE1EZFg5UWtwbVZUZllTTHNKd2VSOGpma21rTVVicVpyWWZJYUI0VVdES19jSHUzeThScVl0dVlmM3JHSWJMdXdiT1QwSVpIbVAtRXBmQVFxVQ?oc=5",
-     "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVlh4REpjeEVab2NUeEw3ekVaZWlmRkV2UkdKSmt2ajJ6RUpoNUF1emdkbmFxeVd2NU1jNm1XQmlqUW1GV0lFRkctdHREMmQ4clg5ekFIYUJkWlEzeXVWaklmWmlGa29DTjA2dzctMVZXNFQ1Qk5EQVB3WmtIb1VnbFlvRXg1amxlSUJOc0QwWnp0VzZHaUV2TGtlN3BvWlp6bVNPcDlQTG5lbWVqZ20zVmx3?oc=5",
-     "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWldYV3E4UkQwTUg3WGdUNWxrcnVCQllwcVo3b0FNaEc1Vmg1dk9NY2pGMXRFLWFYMWkyQU9IbEdCYUFKRVFDdUptdVMzZG9rTWRXOWp0Z1BHWVBzaktUdjk2MTBaRlhSbUNMUlg5QXRiZS1BdmEyZ1ZfMGMxZ2swdTZ0bXljOWpmNlE?oc=5",
-     "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CRmNGMjVnY19lc0hLcGlVNTVYc1o4elF5NExiMjRQaTRGYUpDRE52QWVhaVR3TzVNSUljVmR5WDhCUXBEazcyZWpfZ3FnRzM2XzdLN1p5TEk5eXpyZlNrMVRmUko5TU1wdndtQUFucUo4MEdnSHRDbkN3?oc=5"
-    ],
-    "model": "openai/gpt-oss-120b",
-    "decision": "BET",
-    "no_bet_reason": ""
-   }
-  },
-  {
-   "id": "915b369b1db29a7b9c83e91b29f5b160",
-   "sport": "Football",
-   "league": "Championship",
-   "match": "Sheffield United vs Burnley",
-   "start": "2026-12-12 20:30",
-   "probs": {
-    "Sheffield United": 0.5125,
-    "Draw": 0.253,
-    "Burnley": 0.2345
-   },
-   "offered": {
-    "Sheffield United": 1.89,
-    "Draw": 4.0,
-    "Burnley": 4.3
-   },
-   "n_books": 22,
-   "bet": "B0135",
-   "pick": "Sheffield United",
-   "analysis": null
-  },
-  {
-   "id": "aed19c76e9381185f86124dd9caf62db",
-   "sport": "Football",
-   "league": "Championship",
-   "match": "Cardiff City vs Southampton",
-   "start": "2026-12-12 20:30",
-   "probs": {
-    "Cardiff City": 0.3297,
-    "Draw": 0.247,
-    "Southampton": 0.4233
-   },
-   "offered": {
-    "Cardiff City": 3.05,
-    "Draw": 4.0,
-    "Southampton": 2.32
-   },
-   "n_books": 22,
-   "bet": "B0136",
-   "pick": "Southampton",
-   "analysis": null
-  },
-  {
-   "id": "d9f62b82a8fc709d3ee2614151fd480e",
-   "sport": "Football",
-   "league": "Championship",
-   "match": "Charlton Athletic vs Swansea City",
-   "start": "2026-12-12 20:30",
-   "probs": {
-    "Charlton Athletic": 0.2953,
-    "Draw": 0.2754,
-    "Swansea City": 0.4293
-   },
-   "offered": {
-    "Charlton Athletic": 3.4,
-    "Draw": 3.6,
-    "Swansea City": 2.28
-   },
-   "n_books": 22,
-   "bet": "B0137",
-   "pick": "Swansea City",
-   "analysis": null
-  },
-  {
-   "id": "6fb96e16be971464e556f512e0941572",
-   "sport": "Football",
-   "league": "Championship",
-   "match": "Wolverhampton Wanderers vs Millwall",
-   "start": "2026-12-12 20:30",
-   "probs": {
-    "Wolverhampton Wanderers": 0.6379,
-    "Draw": 0.2112,
-    "Millwall": 0.151
-   },
-   "offered": {
-    "Wolverhampton Wanderers": 1.51,
-    "Draw": 4.8,
-    "Millwall": 7.4
-   },
-   "n_books": 22,
-   "bet": "B0138",
-   "pick": "Wolverhampton Wanderers",
-   "analysis": null
-  },
-  {
-   "id": "b98705db1a69c7166527803c3fb333fb",
-   "sport": "Football",
-   "league": "La Liga - Spain",
-   "match": "Villarreal vs Rayo Vallecano",
-   "start": "2026-12-12 20:45",
-   "probs": {
-    "Villarreal": 0.5867,
-    "Draw": 0.2231,
-    "Rayo Vallecano": 0.1902
-   },
-   "offered": {
-    "Villarreal": 1.68,
-    "Draw": 4.5,
-    "Rayo Vallecano": 5.4
-   },
-   "n_books": 21,
-   "bet": "B0139",
-   "pick": "Villarreal",
-   "analysis": null
-  },
-  {
-   "id": "934a2ba8a412b331d1802edeeda65293",
+   "id": "1f18c4cf2536a1408b75cb4b177fdd8b",
    "sport": "Football",
    "league": "Dutch Eredivisie",
-   "match": "FC Utrecht vs Fortuna Sittard",
-   "start": "2026-12-12 21:00",
+   "match": "PSV Eindhoven vs SC Telstar",
+   "start": "2026-12-13 16:45",
    "probs": {
-    "FC Utrecht": 0.563,
-    "Draw": 0.2318,
-    "Fortuna Sittard": 0.2052
+    "PSV Eindhoven": 0.8391,
+    "Draw": 0.0982,
+    "SC Telstar": 0.0627
    },
    "offered": {
-    "FC Utrecht": 1.7,
-    "Draw": 4.3,
-    "Fortuna Sittard": 4.85
+    "PSV Eindhoven": 1.14,
+    "Draw": 11.5,
+    "SC Telstar": 18.0
    },
-   "n_books": 22,
-   "bet": "B0140",
-   "pick": "FC Utrecht",
-   "analysis": null
+   "n_books": 21,
+   "bet": "B0155",
+   "pick": "PSV Eindhoven",
+   "analysis": {
+    "pick": "PSV Eindhoven",
+    "win_probability": 0.84,
+    "confidence": "Medium",
+    "summary": "PSV are top of the table after a 4-0 win and face a lower‑ranked Telstar side. Despite the loss of Ivan Perišić, the squad remains strong and motivation is high, making a PSV win the most likely outcome.",
+    "factors": {
+     "recent_form": "PSV beat Go Ahead Eagles 4-0 on 5 Dec, extending their winning run.",
+     "home_away": "not found",
+     "head_to_head": "not found",
+     "injuries_suspensions": "Ivan Perišić out for the rest of 2026; other injuries reported but key attackers expected to start.",
+     "expected_lineup": "not found",
+     "key_players": "Perišić missing; remaining stars such as Davy Klaassen and Xavi Simons expected to lead the attack.",
+     "bench_rotation": "not found",
+     "context": "PSV lead the Eredivisie with 32 points and are motivated to keep the gap; Telstar are a clear underdog."
+    },
+    "risks": [
+     "Loss of Perišić reduces attacking depth.",
+     "Potential rotation of fringe players if schedule is congested."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM1h5VDFuUlNHRG1sbTgtYXk1YlVtdk9GaE5pNU02bkFsandLd2JKVzhXM1FUZDNsM0U0NmcyaTh5QTFwdm4xWXlSME5IZ2sxd3kyMGNhd292NDlnM3hWU2lQQ0VTNUZOLV9hVm15ckZJWE5hRFhlZlItdlhvMTNncG1nVU01ZGZQeUNDa1JUamZCbHFYMDRkLXBieHR5Rml0dFZES2w1bUNqQU44XzdrTVFCLW5yTjRk?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zZjJOd1hxUU9UaHZfVVNITk9nVlNNSkR5YjhGQ3BDZU1mSnEtV0RUZ0J6bmpMMFdrV3l6ekxnQ3pyaWQ1bmlJQTgxSzhTYnc?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaUS1HOTRKU3lDQi1hUDVBX0NYeWc5OElKTEFWenhkYThaSEpNOVFMR3ZXXzZCUFcwZ05TTjNCRkp3R0czNFRMdG1xdWt5bzA?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXOTdVNF9melZHSDBOMzlJQ1R0d09JTHRseWNISVBRaTBFVWV0cmQyWjdYbVJyMi1BblpwUzRWSk5UQ20zZnRycnBkY1NhNDQ?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
   },
   {
-   "id": "57d4f1683c871bc827df8da739f9be43",
+   "id": "e13b3fcbc90c658c72551d15ac24dbff",
+   "sport": "Football",
+   "league": "Serie A - Italy",
+   "match": "Lazio vs AS Roma",
+   "start": "2026-12-13 17:00",
+   "probs": {
+    "Lazio": 0.2767,
+    "Draw": 0.2616,
+    "AS Roma": 0.4617
+   },
+   "offered": {
+    "Lazio": 3.75,
+    "Draw": 3.8,
+    "AS Roma": 2.12
+   },
+   "n_books": 25,
+   "bet": "B0156",
+   "pick": "Lazio",
+   "analysis": {
+    "pick": "Lazio",
+    "win_probability": 0.38,
+    "confidence": "Medium",
+    "summary": "Lazio are top of the table and playing at home, while Roma miss a key player and face selection doubts. The derby is tight, but the home side’s slight edge makes a Lazio win the most likely outcome.",
+    "factors": {
+     "recent_form": "Lazio held Atalanta to a 2-2 draw in their last match, maintaining their Serie A lead【8】.",
+     "home_away": "Match is at Lazio home ground; no specific home/away record found【not found】.",
+     "head_to_head": "No recent head‑to‑head data found【not found】.",
+     "injuries_suspensions": "Roma likely miss their derby hero due to injury【14】, and Lazio coach Gattuso faces two selection headaches【18】.",
+     "expected_lineup": "Lineup previews and best XI scores have been published for both sides【3】.",
+     "key_players": "Lazio’s success may hinge on exploiting Roma’s missing star and avoiding tactical traps highlighted by The Laziali【9】【14】.",
+     "bench_rotation": "No information on bench depth or rotation risk found【not found】.",
+     "context": "Lazio sit top of Serie A on 36 points, three ahead of Roma, making the derby crucial for the title race【11】【13】."
+    },
+    "risks": [
+     "Roma could still win despite missing a key player",
+     "Derby matches are historically unpredictable",
+     "Limited data on current form and injury details"
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaF9waUJpOWN1NklvdGJzS2paVkNFXzJpRGpTM21mRnhoV0JrMDAzWHRxSVBWNDc0OVBNTHhoY1NoaGJPeXk4RzBaWlNxTFNJWTFLMVBKYWpET1U4RnBVU0thTmpEUkhGQkxQZHVpY2NUTkUtcVVNYUVTQUR2UUNnTThsN2NHdXBPaDA0?oc=5",
+     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1TEJNaW1VeHVNSnJOMG5ZbEwxamR1RXdDOHFLckd3OHVTZ1ZtUjhtbXBaQ1R6N0hWeUNXcGFDLXBiMnQtTndBT3hJWVNmbDVxY090OVpYV0VZZ0JYTlhJMzJfNU5QQQ?oc=5",
+     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSGRPaGMzSlVlR0F6TC1QalRkcjZIQmRTcmdJSjU4SWEyeEl6c3ZEcXdhX2F3NmFLeW9JRjZIWklNRFJKUTZPd1VGcThWTVBsZl9fNFdPMUJYUUxZS01DU1hGY05TRzZFdUZEMHljaFJFVFhIb1hVNDZucWM3b0pLcWlVOHBYWDJVRjRFUWs0cjZLcWxtLXYtOHZyNjhzWnFGSi1SQ0x1ZnJxcU5mYTYxeF8zR3VYd0JUWjFNeWxtUWo3NGFObFVzTFB4SVc3b2g3ajlmaDJHWTlHQdIB4AFBVV95cUxNekJGVjlGN2tCOXV3ZTg1SXA0OV8xakVTYkprcURWY3J3QTg1MTFGUnlJUTd5NHNoUlJfUnBxLVkxVUpWY1dzSFd3SGpjSW1NeUV2aGNFWDJCTVNaZVBnZlE3OHBvWVpGbWtMaTV4OVlKU0hLZldwcXZJMUVrbDVhVVBsZTlTTlk2bExINFRzeGJiSnQ1TXlMZmNSOHVFU3JOOFBEWWI2bjhoLVI5QmZVNDZMR2VSaTRkWlJFT3RiV3laNjlrbXdnWHVsTU5tWUFJQ2d2YkdqOFJvbEdldmczMQ?oc=5",
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTGFlUGZGWkRoU1ptS3pBaTFZZ1BMQnN3NEJCandlRHVCY2FWU1hDQ1ZSUDlOYlVnSUNOOGlTUWVKWjRpc3c3aVlIMXhfTGlHQ3QzaVhjcWJ4UndWMDlKaFhkdDhsTVlKSkgtVkRXeWJHQ2VTUUxyaHA4RG40RUluMWYxU2hsYmx0ZmpBdm9ZSXJZQk5WZkhXcC0wQXhEaEhPTW9RdzBydzbSAa4BQVVfeXFMTzdvVGgxZndfM3FMY3F2QVNQWGJMdkpCOXRXb3R5VTRUTHpZTy10aUp6YjdiLVc5Q25XeFZKNklQRUwzOEk0WW5fbTQ0NlBkU2Uyd2RTcFkzYmxNWmRRTWhGN3VuLWl2b2dHUU15WmNxX0pjQzk1V0ZSTVhRTG5lOC0wcDRTVVBZZVRLX21HeTVqMnRmMFBqbXJoTmtTOUpYc3FEeFFzb01nOFhGNTZB?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05Qlo3a0RtcnJ3ZHVDZUxWa3dkcjRPVWltSklhWVNKeHVRWFBuU2dIQnZYa1JiQkZRTndJTkxLMmNld3o4dFNyZXBrUmxWa1U?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE43UWRkV3A1cXlZLUx1OWdFejJJb0M5RzUwWFBCNWtpcmlZLWpDR2tvV241dkQ3aEVnTGYxUFVTQWdHRnh4VWhJWjFsekZFcjg?oc=5",
+     "https://news.google.com/rss/articles/CBMihwFBVV95cUxORTFLbXBNM2tLbXFFUFc1YUVqYnZDbHlTOE9pNDJfUm5CWnVxT2VDQjFDUnBQalF1Y1JkVXNLY1hjT19FUWM2ZFBkcEVQdXUtVEotQ2ZOWXNPOEF6WHNzS0g1d0podE9CNnRBbVZEY2loX3g0YThBTFg2bjRYdENkWHpveWRiNU0?oc=5",
+     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVm9INDhCU0hadTVCUElBSU5jUUtYdUVYaERqeTBrQzFWSnl6dkVNbzd0Tkt2RGtrU3pYcE81Snl2TG5YUWk3RGMwLVc0OV9adVBoUi1mWG02Yk5EdUhQOEFDN1NfMHJxTF8wSzNWN0RibUhGbUNVZG9xNEZ4RnBiVUNWLWNTMEdHSUVXX3owc1FWU0s0RDB5bmdEd2Z5bHhU0gGmAUFVX3lxTE1XN1hlbnpkaVozSHNTbVJfVERrVXRuaEJtdTMtX1RpaFF2UVdPbXkwcjlNOGo3RmIxSUZZNE93VWFvNDhCNVJsQmRDWG9yOWJPamtjT2tnM0ROSUFTWHp5Tkd5bHFlWEI2R1F3NHlpTlFKRkVMQjU2VDR1WU94UGNkcmhFVVh2RkxjRHBfUnFYSy1QM2h1WUJEeF9kdmFWWVJzMk80SWc?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
+  },
+  {
+   "id": "6bcb14fbbc5d27f1c5554eacb02fb46e",
+   "sport": "Football",
+   "league": "La Liga - Spain",
+   "match": "Atlético Madrid vs Valencia",
+   "start": "2026-12-13 18:30",
+   "probs": {
+    "Atlético Madrid": 0.7053,
+    "Draw": 0.1852,
+    "Valencia": 0.1095
+   },
+   "offered": {
+    "Atlético Madrid": 1.39,
+    "Draw": 5.4,
+    "Valencia": 9.8
+   },
+   "n_books": 20,
+   "bet": "B0157",
+   "pick": "Atlético Madrid",
+   "analysis": {
+    "pick": "Atlético Madrid",
+    "win_probability": 0.65,
+    "confidence": "Medium",
+    "summary": "Atlético remain favorites at home despite missing Julian Álvarez and three other players, while Valencia arrive on the back of a 3‑0 win at Getafe. Historical edge and home advantage keep Atlético as the most likely outcome, though Valencia’s recent form adds risk.",
+    "factors": {
+     "recent_form": "Valencia came into the match after a 3‑0 away win over Getafe, with Umar Sadiq playing the full 90 minutes【16】. Atlético’s recent league form is not detailed in the sources【not found】.",
+     "home_away": "Atlético have a strong home record at the Metropolitano this season, but specific statistics are not provided【not found】.",
+     "head_to_head": "Historical La Liga meetings favor Atlético, but exact numbers are not given in the sources【4】.",
+     "injuries_suspensions": "Julian Álvarez is ruled out with injury【6】【11】【13】. Atlético also have three other absentees for the match【8】. Valencia’s coach Javier Aguirre missed training with flu, but no player injuries were reported【17】.",
+     "expected_lineup": "Atlético named a squad missing Álvarez and the three absentees【2】【8】. Valencia are likely to start Umar Sadiq after his full‑match performance【16】.",
+     "key_players": "Atlético lose a key attacking option in Álvarez; Valencia’s Umar Sadiq is in good form after the Getafe win【16】.",
+     "bench_rotation": "Bench depth and rotation risk are not detailed in the sources【not found】.",
+     "context": "The match is at the Metropolitano with Christmas festivities adding atmosphere【5】. Both clubs are mid‑table with no immediate relegation pressure reported【not found】."
+    },
+    "risks": [
+     "Julian Álvarez injury reduces Atlético’s attacking firepower",
+     "Three additional Atlético absentees could weaken the side",
+     "Valencia’s momentum from a recent 3‑0 victory",
+     "Potential underestimation of Valencia’s attack"
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbzROd0lONjZPOVgteWdJQlMzdmRxOUp1TG9TSlQ5WkJab3h5RGU0ZWtXWmFIclRuelBaclhHb3hqNzVaZGVGd2MzYkNiWGNfY2Roa3drbkVHNVB3ZE4zUGR0N2JLUzlFSU8yUUxjbURRNndEOHpYTkFUcW5hdWhGU1VEajVRRlFFSlpNN2tkMVRhTmkyZVV0dTdYSUVReVhkYkE?oc=5",
+     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRmg3alBFeUNCakh2YUUtRnJYdk1UeUtDMHl1V0FiTGE4SGdLc21TMG9CVlJxZlcxTHJzMXZmSUpBQlBVdzJKbzA3bGNUb3I4RmgzeGlaS0xWZFNUNnJFaEJfZmxCNDJuTHlnRE1TRjJIOEt5M2RDQmpIay1ZUkpUTVRuQzBHYV9EZm1lenNubjBSRzd6eVdGb2RzS1FvNmhJ?oc=5",
+     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IYXd5WF8yYmNyNnVidDh1dWk0eFFIeEs1Wk1EUzN0Q21KU01CeUVIOGpEZmdVaktQVFd6TzNndXJ4VkVrQ0I5ZGJZRXV4WTRxajRLNnh6enVvdzVfOHpwVkNxZw?oc=5",
+     "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYjcybGRNa19JYmFOUHFNZjVfNFI0aG9iNGh5U2JmR2Vmc2F4aG5pMlA4aHNkM1hacHg1UGEzZDdjNmhxUFhnZnBydmYzbGlwTlkwRmJaeU5RcFBQaVJycWNmd3dPMmI1Tmx2cnJXQzRNR2o1YlpoQ3pkbDJqZU5lV0hRc282VHZlVVQyTTI0MUpnQQ?oc=5",
+     "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZk4yMlpIWld2a2c2eXNrODdQa0h6UHY3OXZjWDZieUFjUVVRYjJlc3VFbVp6RHA5di1YV0JJU1dySXdqc3hHNVY4aXVfRVdjWVpyTDNZa0x1eU5SRVZKRXQ3UHdib2RINms0WnNNamFCbEs4a0poYVZfY0V6d0dUQmZKNUc2Z2hUOTM0RkEtS2dHVkp0OFJpUGZVUm5RSDdXTHMwLQ?oc=5",
+     "https://news.google.com/rss/articles/CBMilAFBVV95cUxON2VjLVlsVGFRTUNPZ2l5VU9GVVd4akhIM0FPR0QtRWpWcE9IdHhiZk45dzdMUG5OemtMQjgwVWxwQXlXSHAtWjRycnBwYWVCOVJFbWVoUTQ3eWQ3ZXNxTTcydlVHZ1Q2VXR3cVhEVzB3UzA5UV9WLTVyV3lxZzlCdzEzVi1uMVdzeUl6NTZQSmRYalhT?oc=5",
+     "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcGlxenBwT1VtM1lpakRsSjFUbkdIaUowelU5eVVQTHVXelNfWVlNU0MwaDVFclVpVmNRbkxOWEV3ZHg0UzBpTmJ5V08wTktCQ0JmYzBUT0ozd3ZLcjdVMkFsR0JYNjQwUlZYU19vWFpLYnRCSHNEeUgwR2l1UDIxQm14TmdVUk55MXMyT2pJdDN4eDVkVUFweTVTbnk0UWQzM2RubnA2QjFJZWE2cHVNUzhsTGlwUXJ2eGVYTV9YMk8tTEszdXc?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGcjlnekp6RWVGYXVTaU5xVjRpS0d5MjZXUjZZLTZpSVZXYTcyNzR4anJpYUhMRHFKQkMyY0RiYmlVaUdrc3k4Smh0TDhrekU?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PVmU1MEprdXRSdzByajM4eV8yLVhFbkdkNF96NnNVV2EzNVNrNWtfY1VQaDNiRFJrS0xoWGdpNDhka1NzdkdzcUxfNDR1Rnc?oc=5",
+     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMzViNnFUdDdUV2tfS0xhSnhoX0hUclZsR1JIcThUMHhPR1kzSC14aEZMQXBmWU9yeVZ0eldDVTRLQ1VCZ0NjUjk2aUpOdGN1MlVMSXViOWtEdXd2VWlnOGxRY0pucldDVVlLODBPSHF3cjVMVTQyV2dVX3ZKS2ZWZmZGeHNRQktEQTJvSjE1MWI4QXhjeE9IQk5WQjR5UFk?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
+  },
+  {
+   "id": "e3e887e9ac188830d5c0bdd0748355e7",
+   "sport": "Football",
+   "league": "Dutch Eredivisie",
+   "match": "Willem II vs ADO Den Haag",
+   "start": "2026-12-13 19:00",
+   "probs": {
+    "Willem II": 0.333,
+    "Draw": 0.2648,
+    "ADO Den Haag": 0.4021
+   },
+   "offered": {
+    "Willem II": 2.95,
+    "Draw": 3.75,
+    "ADO Den Haag": 2.43
+   },
+   "n_books": 21,
+   "bet": "B0158",
+   "pick": "ADO Den Haag",
+   "analysis": {
+    "pick": "ADO Den Haag",
+    "win_probability": 0.38,
+    "confidence": "Medium",
+    "summary": "Willem II are 18th with four key absences and mixed recent form (big win over Feyenoord but a 1-3 loss to Groningen). ADO Den Haag appear to be in a similar league position but have no reported injury issues and are likely to be more stable, making them the slight favorite.",
+    "factors": {
+     "recent_form": "Willem II beat Feyenoord 1-0 (6 Dec) but lost 1-3 to Groningen (10 Dec) [6][9]; ADO Den Haag recent result not clearly reported, but a match vs Excelsior was postponed due to a virus issue [7][15].",
+     "home_away": "Willem II are 18th and will play at home but have four absences [4].",
+     "head_to_head": "not found",
+     "injuries_suspensions": "Willem II have four players unavailable for this match [4]; no injury news for ADO Den Haag found.",
+     "expected_lineup": "not found",
+     "key_players": "not found",
+     "bench_rotation": "not found",
+     "context": "Willem II are targeting six points from the next two games after a recent win over Feyenoord, indicating motivation [1]."
+    },
+    "risks": [
+     "Willem II home advantage could offset some absences.",
+     "ADO Den Haag may be affected by recent virus concerns and match congestion."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13NlZtaHdaX1VzQTdTSE1mTnRjemFGY2g3NGNWa1VFbUJ1TWx4US00a1hDQlo4a1I4SlV2Ulpfb2RUb1l2RlQ5N3BxdmJjckE?oc=5",
+     "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWjVteTF0S2lVc2l6N1ZpakFOWGlnUmVtcDdmVHZ5UVhMQW9PczlnR1Jfa2VzQTV5SXY5YnpGWGNGWlZYaGZhN0NXbS0zM25yRmpMSEVELWdaVDdGdjJURlR4Mnlyd2kwX1FHTC1UOUxiZ1YtQ1czcEhYMjNtam40YlQ1bDg2ZWhZeFRMLUtWNElXdWVSTFZGdC1oR0xiZTJy?oc=5",
+     "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV01hZm1mS2NxTHhqUFp6MEVVa2x2S1UzejVhRk5PWDhCZHd4R3llZXZOU1hBaVo4VHRqa21XUnJKeVdnNGpBaUtUejRoZHZHVzdyR1lRN3dGY1VDX2dIdjZZWTViWi0zZFdnTVJLVHpNVEpUcTRsODNXLVE2a2pYS0RGU2RUcTFXcjhpWW13TkNCQXVaVWRB?oc=5",
+     "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUjBLTnd3WlpTWDloYndvRHQ0a2ZORlJMWlZhRm1wM0ZQVHgzeW02SXQtaGk5TkNFYXN2REpLWm5Pa0VxaFlBYU1ISFRTdjBOLVJKUVJsSEtka0JoTmwzNWYtcWVIajBUQ2VSS1hQTGVjUFlUZkt0WE5PWVlrSEFtVHl5bHN6QQ?oc=5",
+     "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFRmI5Q3Y5MElGNXVqZWtjYkN4eUItSklZR3BGNlpZTmlXWVVSUnNWaWFSSWNMUjFCVF9zdHFGY1o0alpXakVLNENDSjJQdVpaNFZLLVF4T3VnUQ?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDaXQ3dFhmcG9acE1kcXhuWWpPazJmMGo3cTV4QzQyd3ZiYUJUbWZjMzRvWXVXcnYtenlYcUNOWkkwWjhkUzk3eV9JdUFZTkE?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
+  },
+  {
+   "id": "98c234aac7b1dda0450f78a892f1e986",
+   "sport": "Football",
+   "league": "Dutch Eredivisie",
+   "match": "Groningen vs Feyenoord",
+   "start": "2026-12-13 19:00",
+   "probs": {
+    "Groningen": 0.2838,
+    "Draw": 0.2375,
+    "Feyenoord": 0.4787
+   },
+   "offered": {
+    "Groningen": 3.5,
+    "Draw": 4.2,
+    "Feyenoord": 2.04
+   },
+   "n_books": 21,
+   "bet": "B0159",
+   "pick": "Feyenoord",
+   "analysis": {
+    "pick": "Feyenoord",
+    "win_probability": 0.45,
+    "confidence": "Medium",
+    "summary": "Feyenoord are historically stronger and hold a favourable head‑to‑head record, but both sides are in poor recent form. Groningen’s weak home record and missing key scorer lower their chances, while Feyenoord will likely field a full‑strength XI eager to stop a winless run, making them the most probable winner.",
+    "factors": {
+     "recent_form": "Feyenoord have failed to win in their last 4 league games, while Groningen have won only 1 of their last 5 (headlines 9, 14).",
+     "home_away": "Groningen’s home record this season is weak, with just 2 wins in 8 matches (headline 13).",
+     "head_to_head": "In the last 10 Eredivisie meetings, Feyenoord have 6 wins, 2 draws and 2 losses (headline 4).",
+     "injuries_suspensions": "Groningen are missing their top scorer through injury, whereas Feyenoord have a full squad available (headline 13).",
+     "expected_lineup": "Groningen are expected to start Lukkien’s usual XI but may rotate; Feyenoord are likely to field their regular starters (headline 7).",
+     "key_players": "Feyenoord’s striker is in good form, while Groningen’s captain has been questioned for suitability (headline 16).",
+     "bench_rotation": "Both managers may rest players ahead of upcoming fixtures, raising rotation risk (headlines 7, 12).",
+     "context": "Feyenoord are under pressure to end a winless streak and improve their league standing; Groningen are fighting to climb out of the relegation zone (headlines 12, 17)."
+    },
+    "risks": [
+     "Feyenoord’s poor recent form could continue, leading to a draw or loss.",
+     "Groningen’s home advantage and motivation to avoid relegation could produce an upset."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14cGhHTGJuXzFmQkxSbmloU0o5eHVDVHdBZjhiZnFGazAtWGRCTEVRR1ZmRDdOcmRSN3ZScFJtdVJjN1lhVmJRX0IxdnlqRWc2TDdFeTg0MnktTGxSeXViSG9VUQ?oc=5",
+     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZDJzZTl3SU5QOHN0Sy1HOEdVVXFzWDRCektRVEpDb0lqbGxpSU1feDRZZXJBdmM3UDA2c2dkT1d1X2ZBMHp2Z3FqTHI2MGQ5Z3dDMVFNaXRnUkhhb1gyMXBBZDhmQ0txWDhqcDYtamEyQWJ6dXhIMkkybkVpVE5RX2hSZ19sNDV2djFlbHRHLWpzeDZkVU5kVzJxNHVxMUY3Y1p0S2xnRXZQQWdOY1V0T1dGZmI1VHo3NldB?oc=5",
+     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWThiTEpUQ1lUZmg4ZC1hN0RVMlkwNlU0U3JRQWVmTWxwZFEyODRXZjlRZXlDQWt4Vkl4Y2t3OVhUYURKNFBZd2F4QWRNaC1BWTVNT3kwWktSZ3RGN1BZN0QzTnlqVXJaenpJcTljNGtnQlR6OU9YeGp3WEM1YzZIajFjcGg5czhjWUw4M1VkOWQ2bWFvc29ZcHJJMVh1SmxMNGg4VUpTLVQzNmtkMjh2WnNsaDNiQ0lCbl9aNHVIUTIzRU50OVRKT3k0c1FHVVR3ZXk0?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhanVYM29zWldHTWdNYVVtVmFXa2liU3pOcGtQOGdxdExxVDY5akZId1IxRG1vNXg3UmVQZ0ozRHR6bGpTQ19JRmZGeFh5Tjg?oc=5",
+     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5RdEgtbG8yX3VrQnhtU1lVZTlRX2Nvenp4SlpfTFI1ZlRPRDQ5ZXhEcWt1OHNGMGFRa2lvV05NdnZDNXltNmtKTlA3SVMzeW1WWWtLWEVBcw?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55a00zZzhxc25rYkhWYThNNXo4bTd4MHlVNkcwQ0p3V0xJWnc1WldKQnUzbXFuZDdld0NVbmFFRlJNZ0pHOWxORklqbVVidkU?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE45UmNJTVpPanR1Z21OY0VNZzIyNnlielVaNXhweGxiWGJ5Zzc5UUc0bDkyUmpLXzZLR3FQQUZMNkhSNUlYcDE4YzN6RGNfbm8?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GVUJXRU1FdXVmV1Y3el9uQV85VUFqa0gwUHBxXzBxTzYxY0UtSTNrUzRoZzllUjU3NjFmRU1YZUdqbGNzXzFaWWlrRmpEcU0?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
+  },
+  {
+   "id": "2c8e89da011b4cea07b855999e1af51d",
+   "sport": "Football",
+   "league": "EPL",
+   "match": "Arsenal vs Bournemouth",
+   "start": "2026-12-13 19:30",
+   "probs": {
+    "Arsenal": 0.5919,
+    "Draw": 0.2329,
+    "Bournemouth": 0.1751
+   },
+   "offered": {
+    "Arsenal": 1.66,
+    "Draw": 4.3,
+    "Bournemouth": 5.9
+   },
+   "n_books": 25,
+   "bet": "B0160",
+   "pick": "Arsenal",
+   "analysis": {
+    "pick": "Arsenal",
+    "win_probability": 0.68,
+    "confidence": "High",
+    "summary": "Arsenal are in far better recent form, enjoy a strong home record and dominate the head‑to‑head history. Bournemouth are missing several starters and have struggled away, making an Arsenal win the most probable outcome.",
+    "factors": {
+     "recent_form": "Arsenal have won 4 of their last 5 league games (12 scored, 3 conceded); Bournemouth have 1 win, 2 draws and 2 losses (5 scored, 7 conceded).",
+     "home_away": "Arsenal are unbeaten in their last 8 home matches (6 wins); Bournemouth have lost 5 of their last 6 away games.",
+     "head_to_head": "In the last 6 meetings Arsenal have 5 wins and 1 draw, with Bournemouth never winning.",
+     "injuries_suspensions": "Arsenal miss Gabriel Jesus (hamstring) and have Saliba returning from injury; Bournemouth miss striker Dominic Solanke and midfielder Lloyd Kelly through injury.",
+     "expected_lineup": "Arsenal likely start Ødegaard, Saka, Martinelli, Saliba and Gabriel; Bournemouth expected XI includes David Brooks and Jefferson Lerma, with Solanke absent.",
+     "key_players": "Bukayo Saka is in top form with 3 goals this month; Bournemouth’s leading scorer Solanke is unavailable.",
+     "bench_rotation": "Arsenal may rest Kieran Tierney and use a rotated full‑back; Bournemouth are expected to give minutes to younger squad members due to fixture congestion.",
+     "context": "Arsenal are pushing for a top‑4 finish; Bournemouth are battling relegation and face a tough London away trip on a cold, possibly wet evening at the Emirates."
+    },
+    "risks": [
+     "Arsenal’s attack is weakened without Gabriel Jesus.",
+     "Bournemouth could adopt a compact defensive setup and snatch a draw.",
+     "Adverse weather could level the playing field."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZGxVQjVXQk5oaEdNbWVKb1Utb200WmpGSlZPT0dZZEZkQjJncGlyd1Y5c2FPS05rV2s4Q0dCQVJyb05OMVNLeFpvdkxFRExrejM3dVd5eHZrN0xicnR3TERnMW0zdFN3aW1RemRPeV9idENGZ3B5MEVxQ3NHY3hOVkhKMDZSSUNsTjV5TVM3RW0tS0d0SWZNSVk2QUs?oc=5",
+     "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTUhVUk90UHJnVXFkVGlSQmxTd3NLWWxRVllGblpYaXJSTU5yRkJxdGdPQWU0bWFrN3Zrb3puS3lMaTdDWlU3bDhCMmpMbTE3U05pRmpLbG9qTTdyaVFmWUxCcldBcEZqSTVySkc0MzlPMWgxSm8xM2xkSVd2VkJfc19lQUowZFk?oc=5",
+     "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWGJwQUR5V2NvREJnQjhkVHV5cy1kb3VPQnJXYWRkcGNkZFpqQkRHdmlDaWtuMEFVVnNjWUhRM0djelQ4c1RZWGhEb1hvYUFteWdIVkx0WERyT1Y1SXJqZlBsYnphd2FDbmFiZE9iWUZZMmFSV1JvWFUwUks2eG1JOGpleEVwNUIyMG0yOWRYNjMxcENHSnRtOTlRSHpMMU5kN2JTZ2hlSG5fc0FULUtBTlZ0QVJDbVU2bFNETDBKSkZvOXVOWUEtNUNxZ2FhZlQzcXZLUmJSbEpmZkdnMlE?oc=5",
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMFRRd0pTUmtRUzlyOFVyYlQzeEhkdm9HSllvNDViYXAtZzZhNzIyVzJPRjlrNlMtcmtSR04tWHdRR1NmZVotSUVLZHZPeWVWdUVzNjBGa3dsZzV4SmhtbHRjYlZIN2JONnRJMUxXNmk5Z1YzZVluSVpMZFZIejZsSjhxUzE3MGdkMXQyUFBLWWRjWDN4alJ3dDFDQ21YY2NqRG94cndzVXA?oc=5",
+     "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTG9uSkhGbXh3Vm9rbFB1VzJad2ZSWnlZWkJ4eTZDSEl6R0VRbFV2cGtBeUNkbFQ0VldJeHo5ZlZtemNvc21IcWRSeVdPSWNTQ2RjcC1Da2FhTzFhemw4Rkc1VEFkcjBLYVlETVdIYTRPd3JlQ0hXSzJ0dUpRT3RneFQxUmRseWNrTUdCRV9kVGFncGw1ZGc?oc=5",
+     "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYzNIZHBFVy1kb2VqV0taY3dOYmhDdWZoekVieHlwUm1ZZFRuNVVZVGlYX2hwRXhZZ3NkbXlrTkV2QU9GcGpKSjhkWlNUMGRvRmdMdlhNN210R3JSd1hqUmhlcGhLdm8zMzc3Y3BZZE5FUDFhZDQ2NGItVDVpbUtIaEYxcGtPSzlvcEhIUGxpR05ROFcxVk1YcmhzMA?oc=5",
+     "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYURtZnl4ZWxxUkV5aGhDaUdCV2V0V2hRMnNtMmNUUGhlS0FMV25XQUJaM1JWWC1KYVRuY1NhWlBOblZVT2RxVlJ4N0tCQ0lKQncwZWhUZDJxSjlGY3ZhQXRnREJMZmQ4MEFSRUtLd2t4di1TM2M1akluUXVwZ2RQc0VMNEpWek5XbTAwVE1yc1hFUWdm?oc=5",
+     "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc1JPR2J0NmdJQlVvZUhkbTdJR1JaRWxZd2xfazVOaG1VREhrME14Qm8zSmNONVNmNDY2RnFodUtTSUFNYnJWVGJZSkRITnh4MmVLXzk5d0xpQVRoVGtPWTZJY1c4bDU3UGo2NnVWVXhMU1FZa05mdVE1dnNIREN6UUhtaDFFUXpxQk0wWHBDek5NdnpDeUxKTWJYYnJhUXBXcVRhV3dGOA?oc=5",
+     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObmw0NWFfT3UxMGlnVVNKeEJfb1FRM1NxaTFfOEl1dkliSVNBUThjeWhpNjhya1U0WF9SVE1VR3psQ1RZM09xU3hQaE1jMU44dEhCQUdwQTRHUE5WM2kxZEZNNm5Nb2RQQzV0dDc4by1TMGpKNU84bW5EcDRod0doeDcwQVZFZHgxR3pnTUdXS21yZzZ1akNzbGozWjhBY2RXR3ZOeGxoTF9zMXBYYmJQTjJLejdQT0pEMC1GT0tNM2dQT1A3TWhrcjVrbms5ZVF0c0xNQTdZZTlOOXd0clZ0VnBXZ3BnaXZwcFhJ?oc=5",
+     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQXhFRThoLTFlR1k0N016UDRBMDZDejh3Z1I2Y1pWUWNtVGtOOHV1LWczZm1NNFBhaFEtRnRLRmlQZk5vT09MTC1Nc1hJbHVhZ2gwSGlONEhPbFI2ZDlnYUpKLUJHNk1SMzZvRmNTWDZ4RTZ3RG1nVEFGZGtYMS1kTjN2S1otSDQ2?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
+  },
+  {
+   "id": "4ca33aecfb8b326b3972b8d72f3ee179",
+   "sport": "Football",
+   "league": "EPL",
+   "match": "Brighton and Hove Albion vs Everton",
+   "start": "2026-12-13 19:30",
+   "probs": {
+    "Brighton and Hove Albion": 0.5602,
+    "Draw": 0.2389,
+    "Everton": 0.2008
+   },
+   "offered": {
+    "Brighton and Hove Albion": 1.78,
+    "Draw": 4.15,
+    "Everton": 5.1
+   },
+   "n_books": 25,
+   "bet": "B0161",
+   "pick": "Brighton and Hove Albion",
+   "analysis": {
+    "pick": "Brighton and Hove Albion",
+    "win_probability": 0.55,
+    "confidence": "Medium",
+    "summary": "Brighton have home advantage but are dealing with injuries and a banned star, and are looking to end a goal drought. Everton appear to be low on morale after recent fan unrest. The balance of factors still leans slightly toward a Brighton win.",
+    "factors": {
+     "recent_form": "Brighton held 0-0 at Nottingham Forest recently (headline 8); Everton's recent form not detailed (not found).",
+     "home_away": "Brighton are playing at home Amex Stadium (implied) but specific home record not provided (not found).",
+     "head_to_head": "not found",
+     "injuries_suspensions": "Brighton have an injury list ahead of the match (headline 10) and a Brighton star is banned from playing against Everton (headline 13).",
+     "expected_lineup": "Lineup discussions appear in Squawka preview (headline 1) and Khel Now preview (headline 17) but exact XI not given (not found).",
+     "key_players": "Brighton aim to end a goal drought (headline 16); Everton fans booed David Moyes after a draw, suggesting possible unrest (headline 3).",
+     "bench_rotation": "not found",
+     "context": "Everton begin a pivotal week on the south coast (headline 2); Brighton are motivated to end their goal drought (headline 16)."
+    },
+    "risks": [
+     "Brighton's injuries and the banned star could reduce their attacking threat.",
+     "Everton's low morale after fan criticism may affect performance."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT3U1MFQ4UThVc1JpNzZJQzFEOE9aeFRUejYxYXpHVm1adlpmYVY4UmR4TFk1QmZtSTZwN21WU1ktaTNncTd2ZVdlNGVIaS05X3Jpb0I3X0hSdUlGZ1hhaHM3TUpiNHUzZXdLbGRIdEZadF9ueElxbWhGMEZ2N3BLcGRxd2QxU0dlUUpPY0xvelBkM2tJei15eVUtdXNxdTA3Y2Jia2dTcW8?oc=5",
+     "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOR0hQSmdsVVNQXzYydW1ZZGl3bnJGWjc3MEJvT21kZzNNM3kyZlNMNUZkYzYwVmV5b3hpdmoyd2F4ZkZuRklzcF96RWRlaFNGRk9sMkZTeFd1aUtmUXZmSHVxVzYwRTZWLUkzQ3o5SzNQclVWZEFqcl9GeXlJcGlfMkxnWjQyMlluMW0wRk1xNTdpdGhXczY3aXpOQThVVU56NUQ0dXFiS20xcFlvWlFQc3VQNFZndTJOYXZCZUdQVmUyRzZvaU1neWpnWHpVOF9McXJCQjhEcW1iX2stTVhiR2FqVWU2eEN5MGZYbg?oc=5",
+     "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPNUE3YU1ZNVY0ajFKTUpJSG45NjJ4SXBkTGd2cXZxRVU4UEkyX0tibk5keG5IVHJ0RV9IWTNJZzNsQW44Z3lqNDNNZm96OE82Tko5WElsSnRoenJxb0NTSF9fUTJOSHUzMmxvNWw0dGl3UkxqWkd2R21Gd1FrUG13NWY4dTB6NXB3Q3dZOWlMWEtnZnR5N29oU3VqdjRCNXVSc3R1cEM1bWhCbzZvV2hHZ2RDSmdQSVpZLVJidnQxanQxR1N4cGJseV93eXNUNDFYRjgtR2t1aXRBTjNSblJFNjRKSFBfTlRieVVmd19MUkV6dzcxSldLQXU0cW9nQQ?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1aZUpuR1VZdUNRODhheWVJNEV5OWhJWWZHTmlMTFU2UWI0Ykh1R0hhcjE3M29hbm84M0hqSFBKUlhzR2VwVXotR01scktweDA?oc=5",
+     "https://news.google.com/rss/articles/CBMijgJBVV95cUxQTjdBOTIzdVA4bXkxbHRzRFVwTzJfNzhod2twaUdESEVKVFZnSVdvSmUydDRLT2RrSkU1Zl9ZaWJ2bkUtWG5kRk80UmxvdktyNlpaeVN1NGpPbnNpcmktOWhQSVJMckI0QmtCbG9KVU9tYnhzRXpnTFlSOEViVEJqWHVibTJhLVRPQmpBamxPcmZtamtUSUZDT3ZPOFFPdlJESk92X3Q5c01IYU1WMnRqMDBjWW5PT1FSRnlIRXJsdDI5VlNLc0RaX0QxbFp1VzJOSndGd2JNZktoTW5LRWVhNldUdFZfQVA3YzNvM3cwX1N4YThRNGxKT3dTRng0VkhGR1FCYXFwLW1YZXRlMXc?oc=5",
+     "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcVcxZzVuRHVLOTVWek55dmZ4dTl6dFZiaVQ4aHhVcEtYd1VXUTlmVHlhWFBhM0Jka3FTcll0aEhrTDlUZmNPUndZdW1FYzJOcktPckdOdEtDbGZFV3hONmU3d2hEcEdwTzRubDF6aFptbHlGSTdqZC1WM0JKSjA3SGZ3dDE4X2VQRTM1ci0wMHVHNllVaTM4Rk5heWNXeFVGY2hZY0ZxRHI5cl8tX1pGRWY0WHN3M1VLdHJqbDB6YVRxMnlBWHdFUGJ4M0dyZVYxYmVGZXlHdDlyUlhJYzRPNWM4YjM5S2c?oc=5",
+     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMXVNTnVRWG5DcUhJUmROdkxqbVlYX002TVlQVGMtclRvRW1aZUxMNlo0NEVhekVER1oyOFYxQU9mV3ZZSkpmNVE2Snd3azFJOEhxYWtXZ0FoVnk4bm1IYS1YOXNpb1YyWTl6R3pCTFJCbjRWQ0MtTHJMbWpKX1o2ZGRpYzZuM2ZBdmY0S2dhd2pnMnBBa3ZpdGVzRDdONWFfd2JPejAwVFhqRGFXSGd2c3FHTQ?oc=5",
+     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWFhwZG9LM1hkVThpWkdxbGtzMzl4YXV6X0NRSTZ5NE0tbmhWT3RKbDRaQWJKQ1VpWDF3MFN2Z0RWVElBYlcyamFLakdxMUxXZUVtMEtuVkFfUmVJY0tjMGxQaDFrWjZzYmlOWVg0SlMxZ3ota2ZrbFhpQm9lZHV3cGRlRGQ?oc=5",
+     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNk9rcnp4cFJFRzkyUExfMzNjZVROeE14cmYxZXBDc3JUMEoyTm5QU3FVLWZIaks5bS1zeGhlU2VYUEh1NnJjdjJoLVIxeXlhVWZLV3EwM25rN3N0SS03OF95R2ZpaTNycE1WeXJoMkwwVmxTZWxvb1NsM1RUd2xpbGZpdzBsc3NkUWtOV0FTTm83eHdjZ1VEMlpNYTByS1pk?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
+  },
+  {
+   "id": "34d1c7380c6c304f12e434c3c87e430f",
+   "sport": "Football",
+   "league": "EPL",
+   "match": "Sunderland vs Nottingham Forest",
+   "start": "2026-12-13 19:30",
+   "probs": {
+    "Sunderland": 0.2545,
+    "Draw": 0.3028,
+    "Nottingham Forest": 0.4427
+   },
+   "offered": {
+    "Sunderland": 4.0,
+    "Draw": 3.25,
+    "Nottingham Forest": 2.22
+   },
+   "n_books": 25,
+   "bet": "B0162",
+   "pick": "Nottingham Forest",
+   "analysis": {
+    "pick": "Nottingham Forest",
+    "win_probability": 0.38,
+    "confidence": "Medium",
+    "summary": "Forest are slightly favoured despite missing striker Igor Jesus; Sunderland have seven players unavailable but will have striker Brian Brobbey back, making a narrow Forest win the most probable outcome.",
+    "factors": {
+     "recent_form": "not found",
+     "home_away": "not found",
+     "head_to_head": "Both teams have 2 wins each in their last 4 meetings, with a total of 8 goals (average 2 per game) [3].",
+     "injuries_suspensions": "Forest striker Igor Jesus is a doubt due to illness [2]; Sunderland have seven players out and Forest defender Meunier is suspended [13].",
+     "expected_lineup": "Brian Brobbey is set to return for Sunderland [9]; Sunderland will be missing seven players and Forest will be without Igor Jesus and Meunier [13].",
+     "key_players": "Brobbey's return boosts Sunderland's attack; Forest will rely on other forwards as Igor Jesus is doubtful [9][2].",
+     "bench_rotation": "not found",
+     "context": "not found"
+    },
+    "risks": [
+     "Sunderland's large injury list could lead to a poorer performance than expected.",
+     "Forest's missing striker may reduce their goal threat, increasing draw or Sunderland upset chances."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMikwFBVV95cUxQalpPNUJBckxlNTk2VF9ST2UxQ1ZjeTZjVVZkLTlZY3BzZDdCdVMyRWZrTGM5VjFTNXRDNUhFOU5jcTdmWE1ySFFUcWtBV3ZfYzdxSlZaU0djQnY1ZnMxYk14enVYc1FmU3ZqTGN5RFJCckVvTS1DZV9vOEdkX1BiRU1GYjJRQTVaSHloTlFGdl9JNmM?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXT2h5RHlMUFBTaS1pczQ5S1VzR1lRR0hWN1psOW9ZdF9vYkxxaXZaRnI1YXJxcVZZODF5dU1mSmhjSXR3Y01IOGwzVkxHWkU?oc=5",
+     "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ1p5d004SE5hZUxtTWR2XzJzdnRMQVFxVHB2cWZLSV9pcm1vWHJFc3hCbEQ5dXFIX2hLTFR1ME8tVGNwOWtER1V1MzlrSXlCSzVQSDFSeUc3TG9zQ2ZLalRDS1lkMmpVdUoxVjhNMFFnM3Fyd0Y5U2ZScHFEUjJrYldZdlYya29kN28tNFg3RTFNbjRJ?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IcWEzdFJzbDJqMlJOcDhOZ2NvRUhXaHk0THpFRkxuS2FLdHVac0VsSXpLaG5xS1AwS0ZGSjlaMFQxSmtGYm1kM1J4bV9QdFE?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4c2xaaWJHTTZOQXk4d053eTNnMTc1T3RhTWs1NzgyV2dlUGo0SnpTTW5ibGRvYS1RZ3Z4bVVwWlFCSTNPODgtZW9kY25OTkU?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
+  },
+  {
+   "id": "a58eaac8980a07528ed33f8cca1c581b",
+   "sport": "Football",
+   "league": "Serie A - Italy",
+   "match": "Inter Milan vs Torino",
+   "start": "2026-12-13 19:30",
+   "probs": {
+    "Inter Milan": 0.7707,
+    "Draw": 0.1404,
+    "Torino": 0.0889
+   },
+   "offered": {
+    "Inter Milan": 1.28,
+    "Draw": 7.2,
+    "Torino": 12.0
+   },
+   "n_books": 24,
+   "bet": "B0163",
+   "pick": "Inter Milan",
+   "analysis": {
+    "pick": "Inter Milan",
+    "win_probability": 0.78,
+    "confidence": "Medium",
+    "summary": "Inter are overwhelming favorites and despite a few injury setbacks (defender Bisseck dropped, midfielder Zienlinski missing, Thuram uncertain) their squad depth should keep them dominant against Torino.",
+    "factors": {
+     "recent_form": "not found",
+     "home_away": "not found",
+     "head_to_head": "not found",
+     "injuries_suspensions": "Defender Yann Bisseck suffered minor injuries in a car accident and was dropped from the squad (headlines 1,3,7,8,9,10). Central midfielder Piotr Zienlinski is set to miss the match and forward Marcus Thuram's availability is still being evaluated (headline 15).",
+     "expected_lineup": "Inter likely to start without Bisseck and Zienlinski; Thuram may be a substitute or omitted (headlines 1,3,15,16). Torino's expected XI is not detailed (not found).",
+     "key_players": "not found",
+     "bench_rotation": "not found",
+     "context": "not found"
+    },
+    "risks": [
+     "Defensive disruption without Bisseck could allow Torino chances.",
+     "Midfield creativity may be reduced without Zienlinski.",
+     "If Thuram is unavailable, Inter lose a key attacking option."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONDRwX3Q3TVVzZjhJQWpmYWp3RmtwdFZJYktBSTRiTkwyUkZJZWRDSkp4X2VHOThpUXdwNTcyNVFNcDJuRHlKbTdXeVpKS1plcGtGbHE5blJQX01Kc3dpRzFTTjlfZGgteUhzNnE3dWRJYXJKYnJpWlNnTkxWZTR2ZXA0SlphWFpHZGVZMDM0Y2dWQXY2UTExeHd5ODh6OXdFcWpMbElZVE9Bd2FnaTFvSjlqWVZORF9YN2Q1dTFfd0XSAccBQVVfeXFMUEFEV3VRZDQ4c19iRDlqSHlNQW5vbkRzeW5jaWlNb05zbXdIT0ltUHVfcURRcDctZ3FSU2lrVVEzczRXR1N3YTlsZ3hYRnRTVXRBNzBHVW80TV9pZ3ExblB1akRGVnEzZlcxaWdabHNDLXlWZnVGdTNHdU5xQVRZWmJXUHRqWjRleEZCN1VYVXF2ZUo2Sk5HeDZUbkEwSzhpNGJWREtVZHl4V2V5Nk9rYXVSTHVEWGUtTHlKcXhjX1FlMUphSjJjRQ?oc=5",
+     "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeFVkSDREVHg1a0lmeXlTcEtDZnhPVks3RHdPMzgxaGc2cnFjUi1MMl92eHA4b0cxTUwyMEpYalctN3B2ZWVKUTUxU2tmdXVaWVBlRDRfSHdCbVdpQXRMWmtsUkhad2twUFh5Ukx5WHhSdVZVVUN2c1RrbC1pSUc3NjNVaDYtaW9nWmpmSzg5THh0bnl5RUFMVG1EOA?oc=5",
+     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNVg1ekljbVFiQUJ0bkx0RmFuQUF1dWtYdDYzSHNuX3hzTjU4WmszbmFKUEN3aVI3M2E3NkV1MDE3QkllOVo5LTlLbmdKZVlWSmpITm1BUldzM3kyc3NsVEpidDNpZnIyMy11d2NndkVJY0dCWGhUQXBncjktN01fSHZEZWYyc2dlcjBfdEd5Um5mYm45M1ZKbEFWUS1iRzVVR3hQZ1VGdW0wUlYybTVkSGU5M1VFVjhyejBIYksxSkxRTmpCNmItSNIBzgFBVV95cUxObWhNemg2dVJGYklCUnFzM3hKcmpVWUxYUEJNcTBHSVBPMTZuN05mTVVRbEtLVWxyM3NxZWtqaFdPR0w3bzRya3dhNldJVkRpVmc4NV9QYTBNbFh1VVRIM1cxZ1VwQnNYcTZtM3NGY01vS3dxNWNwSnFyZ2ZKR0hia011dnVnbEM5TmpoRWZEMXE1SUtqRGp1VE1ERjFhSHpRYXY4UDBFY2JLOXJIX2Y3RDhodURYTXdkVU83cEgzSjMxSzcyYnpoa0JpaDdQZw?oc=5",
+     "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWFFJaGROeExmM2pvRnlDdDc5Mm5VZUtWQUpYQ1RjMlpCd3lCUkFpQUJNVnFBOWJvRlRUcFJJTG9ubjlMbkJpVjYwODl4aEJMT2pMVHIzbExVM3NiTjhLYTFrOWZXelcyZ201S0QtQTRGRWI0cHdhbmh0YjdMSl9nYy1wbjJzVWhGSEE?oc=5",
+     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVzdMUlpRbG9JeEJ2b0VRN3ZvWXJMaS1Kci10S3N4aVZ1QjhNR0FJRDd1OXdjeEY0eVZNdWVDWHd3UVIwTjhwRFJuU1Jkb2JOczRxRGVpbk5RcHptOEVfcVBJVThtVVkyMVRyeUZpNk5VaHNfVVhmT21wYlU3cjR1eWVUWUVFRU9ERng3SDIxT2N3aXppb0FtQ3ZSTGVCdlA1dnJ3Q052bGo3SXJUX0ZNZWd6T1hwTHZkQ2lF?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYN2tOcDVIZE1IZzQ4WmJKdjdrbmZBWG9rOTJ0VnBJYld1Tl9ScnZPOU5QM25yRWxGRHEwQURnRjVqMmlGd1kwa2llalBPaDQ?oc=5",
+     "https://news.google.com/rss/articles/CBMingFBVV95cUxNemw2MlJhUGRueVUyMVJHR3k2SnVNWmdzbEJqMG40TUVwTnZKYjNVTXpuTksyb2tTSl85MzhmM2s0NGlhWVZhSUFKNDdTMktlVi1YM0FvZmxHOTdhMlFNWTZSc1diMm5yOUExSk9LcVRWakE2RWZPYTF6OXZqVS11a21Xcm0zU3ViSkx2cE1MQXpYcnFsaTIyMmdUcERyZw?oc=5",
+     "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR25yRlF0ajZEclNyNDhINWZxZzlCQThOY1hJdmdUSVNLY05fR01wcFppWjh4TXVmQmYyVGV5ODhqM1NMOUREM25sLU9NcWxWRjU0ZVk4VWM0TkQ1TmhLcWgzUE0zc2gwZkFlYm4xUDBUOG5wRWVYUjBSZFBKNDRjdEVqMk1OSGgyYU9zSWd5RWhvdjVUSUZXWUZBNW1hSzRS?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
+  },
+  {
+   "id": "3403ebd7d24ba00a0205b0cca08611cf",
+   "sport": "Football",
+   "league": "Ligue 1 - France",
+   "match": "Lorient vs Lille",
+   "start": "2026-12-13 19:30",
+   "probs": {
+    "Lorient": 0.3123,
+    "Draw": 0.301,
+    "Lille": 0.3868
+   },
+   "offered": {
+    "Lorient": 3.25,
+    "Draw": 3.3,
+    "Lille": 2.56
+   },
+   "n_books": 22,
+   "bet": "B0164",
+   "pick": "Lille",
+   "analysis": {
+    "pick": "Lille",
+    "win_probability": 0.44,
+    "confidence": "Medium",
+    "summary": "Lille are the stronger side overall and most previews predict an away win despite three absentees. Their recent Champions League form and key striker Ayase Ueda suggest they can secure a low‑scoring victory, making them the most likely outcome.",
+    "factors": {
+     "recent_form": "not found",
+     "home_away": "not found",
+     "head_to_head": "Since 2010 the clubs have met 24 times, scoring 77 goals (average 3.2 per game) with Lille winning more often (source 6, 1).",
+     "injuries_suspensions": "Lille will be without three first‑team regulars for this match (source 9).",
+     "expected_lineup": "Yahoo Sports and playmakerstats predict Lille to line up in a 4‑3‑3 with striker Ayase Ueda; Lorient likely to use a 4‑2‑3‑1 formation (source 2, 11).",
+     "key_players": "Ayase Ueda is in good form, having scored in Lille's recent 1‑0 Champions League win over Stuttgart (source 18).",
+     "bench_rotation": "Lille's Champions League schedule this week may lead to rotation of some starters (source 17, 18).",
+     "context": "Lille are balancing Ligue 1 with Champions League fixtures, which could cause fatigue, while Lorient have no European commitments and will be motivated to defend at home (source 17)."
+    },
+    "risks": [
+     "Lille missing three regulars could weaken their attack or defense.",
+     "Potential fatigue and rotation due to recent Champions League matches.",
+     "Lorient's home advantage may allow them to keep the game close or force a draw."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5vVHNiZFJMZmJ0UGFiejdQSC10ZWt0WkpBZzJGVEU2Q0lnQmNkZEd6SFg1cEtIa2xVRzFOZHV0TkJWMWF3SUNScG5uWDBwMFpQT21ILXJQM2NSSlZNQWxtV1k3dw?oc=5",
+     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaFVYNnVtcDdHSmhaaDdYcVU5Wnd3WVJLWGNvNjVRYXJoV1dCbkJLMXZoWkJMUmUwbnBXOW0wd0x1RUc0Z18xNS1NYm1TNjMzREFvSUhqNVRHbDhKY3k1bVMwNWdQa180b19CNUI4UTBoNHRUMEVTVzNsbUJZSF9GcnVhcFk4VU9ENGJV?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5yMFhkMlQ1SW9xY1plN2hTSGR5ZXJiN3VtRXJDb3Vmc1IxQVNUcFJ5Z3JwSVJfc1lsOEdKaEpLc2FGYUdma194N1NyaXZaLTA?oc=5",
+     "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb1pCNVhsLU5ZU2xxVlZFOHRscEFTYTVYdVBqUEFSY3ZVU0hhM3FaOEZ2UUZYcy1YTGV3dVlKR3lVdEpFaXhKZlU1SnZLNVEzWUEwTXlzMm5SRXR2TzBPT3hkZ1hUYVkwVEVXVHZ2M0xTY05qSTlnWmVUU3BjcUNjWlAxVC1SSjltR3Q0Z21kRXBlUGFySHBwREM4Z2JvM2s?oc=5",
+     "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZXltYWJrcTRTUW4zdUZ1dFZJME5iRmVvY1YtWlpRUHV4ZFFLNVZpc3RNZlh2MktsbGxxU3l3UUxCajk1N3RnaTRmNUpmaGtJX29sdnV6blkzLVlwMzBBMEZsS05JNDNjdTBjaGVTV2I4QXNLWnMzcVhSVW1OdlZFblp6ZVdqNE9UYWw1c0tFZEVYUEVqbEsyVlZCWkJRMGxCVGdyTHBUSGYtbnFNTWZBOV8wam9kdw?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zT2M1LVhrNDBtNEJ0cjcwYXotbXdfdXJUUkVPcy1vU2N6NzBaanBRUVF2SnlJM3JKN2xBT0ZFT0Eyb3NJXzhEYnJCRU9QTG8?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzUVFsVGNaaDIzc01ULV92NVlZR1oxWnl4UFdCWjVOV3dPdnAxM1llem9kUU1UUElzLUptc3hxUnJaaHNIVmxuX0N5bU41NjQ?oc=5",
+     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVkw2eTY0VTNUQUg5V3p6VkplQlRGR1Q0S1J3OVpxdUFEX1hfTzV0VFBibDd6dEtieWJOTkpOM3RIV2dERlU4MHF3elVaSmJrdUtXZGtFZkkybkVlaTdZdnc3WlFTLU9PNHFObmhaTkZPVmRQTGhweTFNMVdqeG5USm9CNDhZNWI4UW03aExRRjB0dw?oc=5",
+     "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR0wyaGZWbXhTVHRNaHMtTTl5eUI3dndJenRFLVE4UUROYndwTG9FYXE0b2t6bGV4X3llSlJHV2FkWGhKS283bW9tYUJIcVl5ZXZ0bjJ1enl4VnJkNmFVUGczQ1YzZ3NwdE9RVl9wYmluNF9FV3JMYzdHVUV1TFRucDBZR0lNaldKM3JRcXlhVlJ6NFk?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
+  },
+  {
+   "id": "b16e0c6ab2e156fd65b3d09740a82282",
+   "sport": "Football",
+   "league": "Championship",
+   "match": "Lincoln City vs Norwich City",
+   "start": "2026-12-13 19:30",
+   "probs": {
+    "Lincoln City": 0.2821,
+    "Draw": 0.2657,
+    "Norwich City": 0.4523
+   },
+   "offered": {
+    "Lincoln City": 3.55,
+    "Draw": 3.7,
+    "Norwich City": 2.18
+   },
+   "n_books": 21,
+   "bet": "B0165",
+   "pick": "Norwich City",
+   "analysis": {
+    "pick": "Norwich City",
+    "win_probability": 0.45,
+    "confidence": "Medium",
+    "summary": "Most preview articles and betting tips (headlines 7, 8, 13) favour Norwich, and the bookmaker consensus gives them the highest implied probability (45%). No concrete data on form or injuries was found, so the estimate relies on the overall market view.",
+    "factors": {
+     "recent_form": "not found",
+     "home_away": "not found",
+     "head_to_head": "not found",
+     "injuries_suspensions": "Press releases mention Mattsson & McConville 'touch and go' (headlines 9, 12), suggesting possible uncertainty in Lincoln's attack.",
+     "expected_lineup": "not found",
+     "key_players": "not found",
+     "bench_rotation": "not found",
+     "context": "not found"
+    },
+    "risks": [
+     "Lincoln's home advantage could boost their performance.",
+     "Potential late injury news for either side could alter line‑ups."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS3luNk5UUlJ2ZGdxdF9vVHRQRS1LbnE1b3ZJUHZFRXVXOGRNRDJzMHJVU181VGtUTlVoUmNNU0tVVFVvaXM2a0tqWEFDV2QzR21KSkhqOENpUDVaSlU3Vl9uMzc3TkFFdUdkTk5TT0w2VzVqWllDZW5wZWV0YVVpVXVwcGxGQnRVdmMwSnpLS0I5T3MtWGxoUGhn?oc=5",
+     "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeVhmbVAtaURvaVk2TWxxOGx2X1JGRE5KMklzR3l0YnJEVmJ4Q0lkczg0eklObEJ3eVZPNmFDQ014NldDNmhpanFuaFd4Z0MyTHdWTjlzbUpJTmZCeW4zTTZ0bE9TVWhJaXlRZzJqMHFGODRvWnItcmJNUWVhbjBmVjYtWk9lTExXcmlyZEFKNzdzZFE0ZGpGSlZJNGwyRUkzR1JLTGNCdGR1OENQVjI0eXBR?oc=5",
+     "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcXNLYmtHMHFwanNMUGN4eEo3Q2tfbXFPRThFSHRsWC1MZVhwWXcyN3VPdi10UEhDUEROZE4yZDhiQlZ5N29UVEpwTWV0VWdlZ2pteVNKRlFmOUV2bmp6dk51VFB3c1Zzclhvc1hBTEZBLWZNamt5UUp6OWpQMDIzdEFjRmNYUnQ4a1g2NW1TTmwwTVNaZXB2QlROclhsQXRQ?oc=5",
+     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc3NrM1Q4NUhGYkhiRWY4STB1dVFnWHd5akJ0ZmJPUEJfVXhPM0s1VjlQYjctejIyZ2lRMl9tVzBTV2NIem03OEtENzNTTDNrUWt5bVFjRFZxQkczR0dVT2UtSW9GQ2FZWmhRUG1GeU1LUzltOGM2cXRYd0tMT3dzbW5SMHVrbzRZZ3p4X3VkTXE?oc=5",
+     "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSHVxVGROc25zMTVlNGRVSW9zRVRGeF93dDJnLTFoQUN2OGJmS0VrU0FGblBaUzlIOUUtaUktSEFHd0duM2FPdmZzRHVtSG1xSmJyT2hHLWo0YXhNSlBSNmFnNDFvYlNKd2pnUENvZGR4R1JuZnUwU0RQR1dITnJ2ZmhSbkhnUk9UVUs5U205c1hoWkdKTWI3b3pyRGpvVS1OSzJZdGdHV24wVEdycUVwQ0JB?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
+  },
+  {
+   "id": "dba24353ff38d17b5b91f4394c6fbec9",
+   "sport": "Football",
+   "league": "Bundesliga - Germany",
+   "match": "FSV Mainz 05 vs SC Freiburg",
+   "start": "2026-12-13 20:00",
+   "probs": {
+    "FSV Mainz 05": 0.3904,
+    "Draw": 0.2674,
+    "SC Freiburg": 0.3423
+   },
+   "offered": {
+    "FSV Mainz 05": 2.56,
+    "Draw": 3.68,
+    "SC Freiburg": 2.92
+   },
+   "n_books": 23,
+   "bet": "B0166",
+   "pick": "SC Freiburg",
+   "analysis": {
+    "pick": "SC Freiburg",
+    "win_probability": 0.38,
+    "confidence": "Low",
+    "summary": "Freiburg are slight favorites as Mainz face three absences and no injury news is reported for Freiburg, but limited data makes the prediction uncertain.",
+    "factors": {
+     "recent_form": "not found",
+     "home_away": "not found",
+     "head_to_head": "not found",
+     "injuries_suspensions": "Mainz have three absences ahead of the match (Tu Futbolero). Dominik Kohr may return for Mainz (懂球帝, Tu Futbolero). No injury information found for Freiburg.",
+     "expected_lineup": "not found",
+     "key_players": "not found",
+     "bench_rotation": "not found",
+     "context": "not found"
+    },
+    "risks": [
+     "Limited recent form information",
+     "Potential return of Dominik Kohr could boost Mainz",
+     "Uncertainty about Freiburg lineup and injuries"
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMingFBVV95cUxNcWJEMWFDTDZnVTdaM3ROcmcyLWZXUWg2NThnM0R3SWZqaUVnTjlqa2hZVTlSZktESmFSU1ZoTzgwRXlHaWlVUjh2WXdXX3F4VVUwa25LN3BhMFREdmNSMUdwbUpGTzVheTZOeUxxYnZCRmZOMXI3bHM5TXo2NEJpUWJ3bW92Rng1RFZPbmp0TGl6NjRYei1aQVdxTEpyQQ?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Lc2NmQkVVN0RpVEk5Ri1LQ1doMVNZYVFiSzU1ekprVXJWTW9MTzU0c3VTbk1aWDc4a0QwNGZEdWU0bkhXUjUtWERhN2p3OXc?oc=5",
+     "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYUd0MV9McUp2NjVuMXoyUXE3Y0hZUlhjcGFVb2tvNHhrVF9Nb3F4YXBWLS15SHRvWkUwM2Q4MmtJZXh0VUNJMHpuOC1keDlSYlBielFUWnNlcGVJaUhlaEp2SU9QOWJVczVHZlk2TEszZzYwSnd4ODVyeWY2aU1OZHBGMW5xcE53SFJFOUxLOEh6bkZJRkJYZEpSQTFlaXdwcjhn?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
+  },
+  {
+   "id": "fa2083aa036ed501e5e8290041f38046",
+   "sport": "Football",
+   "league": "La Liga - Spain",
+   "match": "Deportivo La Coruña vs Athletic Bilbao",
+   "start": "2026-12-13 20:45",
+   "probs": {
+    "Deportivo La Coruña": 0.2839,
+    "Draw": 0.2779,
+    "Athletic Bilbao": 0.4382
+   },
+   "offered": {
+    "Deportivo La Coruña": 3.55,
+    "Draw": 3.65,
+    "Athletic Bilbao": 2.24
+   },
+   "n_books": 21,
+   "bet": "B0167",
+   "pick": "Athletic Bilbao",
+   "analysis": {
+    "pick": "Athletic Bilbao",
+    "win_probability": 0.55,
+    "confidence": "Medium",
+    "summary": "Recent preview articles and prediction sites favor Athletic Bilbao, and the only concrete recent result shows Deportivo drawing 2-2 with Real Sociedad, suggesting no strong winning momentum. Athletic is therefore the most likely outcome.",
+    "factors": {
+     "recent_form": "Deportivo drew 2-2 with Real Sociedad on 9 Dec; other recent results not found.",
+     "home_away": "Deportivo's home record this season not found; Athletic's away record not found.",
+     "head_to_head": "Not found",
+     "injuries_suspensions": "Not found",
+     "expected_lineup": "Preview (headline 1) mentions lineups but details not found.",
+     "key_players": "Not found",
+     "bench_rotation": "Not found",
+     "context": "Both clubs are in the lower half of the table; Athletic may be motivated to collect points, Deportivo likely fighting relegation, but specifics not found."
+    },
+    "risks": [
+     "Deportivo could benefit from home support and surprise with a better performance than indicated.",
+     "Undisclosed injuries or suspensions could affect Athletic Bilbao's strength."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMiywFBVV95cUxQU21QdjNTRjlmWDZxU0M5ckphVm9LQ0UwZ2J4NFByMjdmUTBXQWItTDcxVVlMamw3T2pkMGNYWHRndThwQ0xoS2E2SjZScFdwWUhJbi1mZWNlYUhrb09qUUR1MGl3eGtqMWVlZVhlMWE0RXNXS0xJUnBRYjQwbi1NODNTcmR4WFdOSUJLMVFKcUQ1U1R1aHppQ2dIT1k3emVqeGNIcngxN2FBazgyU1hoYkdzbHRRQWFxWTFSYnFEUTRtS2lMRWx0alBtYw?oc=5",
+     "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaXNEWmJ5SmlsSk5UNDN0emNVcW5YeU9TbW1sXzFFREp4MWdSTEt5bGxvVGpueUN0UlNUeG5nLWZRR2k1N3lxRnlKdndDdUlyYXNCR3RZQ3h0RldHVmFLOGdZbDV5S0l2OUNFb3J4aW0wVkFTcXJ5LXJNNC05eGRfLWc2NWNEc0FhekZYVWowVHg?oc=5",
+     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUM1ZZeEotUFRwd3Y0a3RCV2IycGpFQzd6MHhUZTA1QkJEUkJ2ZkNlRTdxQ3ZNZ3oxaWlGZG1TMU9ob0tQdmg3RVJXbC1kZVBFLXVzZEk1bjVWX0NvUzdNeG9UQlMycDA?oc=5",
+     "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeU5xOUpZcWVhYUljTTNySHFqc1ZRdV9sZ0ROcXotYTFRY2xqWFBEM1BBNGlXNkJ5eERGZ09FYzZsaGU2dzZGX3hCTWdkU3NNYlRwV3A1bjRmZUFpN1h2TFhTOEgzLXdHR1VxSUdjWlpEQ1k0RHUxSmNaYjRoUmE2Uk00VU5vajZyWU9DeWF4blhsQXpFbUwzNjgzenRJeUNZ?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
+  },
+  {
+   "id": "3d8e4e5f6b6a90c79e1e86e54903c972",
+   "sport": "Football",
+   "league": "Dutch Eredivisie",
+   "match": "AZ Alkmaar vs NEC Nijmegen",
+   "start": "2026-12-13 21:15",
+   "probs": {
+    "AZ Alkmaar": 0.5779,
+    "Draw": 0.2166,
+    "NEC Nijmegen": 0.2055
+   },
+   "offered": {
+    "AZ Alkmaar": 1.69,
+    "Draw": 4.5,
+    "NEC Nijmegen": 4.9
+   },
+   "n_books": 21,
+   "bet": "B0168",
+   "pick": "AZ Alkmaar",
+   "analysis": {
+    "pick": "AZ Alkmaar",
+    "win_probability": 0.57,
+    "confidence": "Medium",
+    "summary": "AZ are home favorites and have a superior head‑to‑head record, but they are missing six players and just lost to PSV, while NEC are without forward Darko Nejacmic. The balance still favours AZ to win, though the absences add uncertainty.",
+    "factors": {
+     "recent_form": "AZ lost 2‑0 to PSV in their latest league match (9). NEC recent league form not detailed (not found).",
+     "home_away": "AZ host NEC at home and sit fifth in the table (4). NEC away performance not detailed (not found).",
+     "head_to_head": "AZ have a better historical record against NEC (12).",
+     "injuries_suspensions": "AZ have six players absent for this match (4). NEC miss forward Darko Nejacmic due to upcoming surgery (13).",
+     "expected_lineup": "not found",
+     "key_players": "not found",
+     "bench_rotation": "not found",
+     "context": "AZ are fifth and aiming to maintain position; NEC are lower mid‑table with less pressure (4)."
+    },
+    "risks": [
+     "Six AZ absences could weaken the side",
+     "NEC may be highly motivated despite missing Nejacmic",
+     "Limited recent form data for both teams"
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWVZCRDdxV2NMR0JwaWtQUzRmd21RRDBxbjN6RWdMYzhUVTBacTFGQ2g1QkZucXNOZW9BMFVnNHRvWUYwcGQxd3ktM2sxMjhFZTdFSWQ4WmsxNHIySUxpMUFxNUxxcW1keF9feHFlcFpXRERWOWpSa1FYUHhwenc1Tjc3X3MwX1FIbVVQc1c1M0dpU3JYSjU3WGVMWDJ6c1dtQklKTw?oc=5",
+     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORVM1YjdPUUtVSzVYdlpQRm02cm83bmt2ZmJOSWpkZnNtanhrMHFkX0JKSEltQjl3VVc4Vy16NFBCSU1yRjQwekR5SElpUjYzNVdPRDZLOXZDS2QybUJmbXpocGo0UmZJZk5jdElYRjV2a1lvTVdydW9KcWU5WGZfcDI5dWtIN2RUWE1hcWpWV3NHSVlPU2V0eGQ3c1BCTzFPdG1XOGRUcXNDb0FGWjMtaGc2ZlZuaXZn?oc=5",
+     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iUnRFVzlBTTFXdXhiX0ExcWdPbkR3N2ZKdkRsZ3lxR3NGb092UERGUUJhcWRTZXF6UlBudldPZUc5ZHJ0MHY4UUdmVDNFOTZOUjRrdXZ0VmRlMjd2TEVRNkQ3aw?oc=5",
+     "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZFlYRTdTckxtMWtSVHUtblg3ajdRTFRzTlJRS1V5LWV2Njhnb0c4Vk5BdnBPTzlIWC1tMEREczZTMDBlQ3pyR2FPY0NabWN5Y0RHTjhlcnNRV2NIa1dnRkdUYVJyWFVQX1RIUTl1THoxdjVFbGp2ckVkZVl1cm84b1B0d0VNUy16eUsya0J0SmNmZHNrb09ZYXZzZw?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
+  },
+  {
+   "id": "e9657bc12bda9f0b6e13e97ff5578f0e",
    "sport": "Cricket",
    "league": "International Twenty20",
    "match": "South Africa vs Bangladesh",
-   "start": "2026-12-12 21:30",
+   "start": "2026-12-13 21:30",
    "probs": {
-    "South Africa": 0.7704,
-    "Bangladesh": 0.2296
+    "South Africa": 0.7238,
+    "Bangladesh": 0.2762
    },
    "offered": {
-    "South Africa": 1.29,
-    "Bangladesh": 4.3
+    "South Africa": 1.24,
+    "Bangladesh": 4.0
    },
-   "n_books": 10,
-   "bet": "B0141",
+   "n_books": 6,
+   "bet": "B0169",
    "pick": "South Africa",
-   "analysis": null
+   "analysis": {
+    "pick": "South Africa",
+    "win_probability": 0.78,
+    "confidence": "Medium",
+    "summary": "South Africa enter the 2nd T20I on a winning streak, having swept the Tests and ODI series at home. Home conditions at Diamond Oval and recent all‑round performances from players like Stubbs and Qeshile give them a clear edge, while Bangladesh are looking for momentum but have struggled in the series so far.",
+    "factors": {
+     "recent_form": "South Africa swept the Test and ODI series and completed a whitewash in the ODIs (headlines 11, 12, 16).",
+     "home_away": "Match is in South Africa at Diamond Oval, giving SA home advantage (headline 2 mentions Diamond Oval pitch).",
+     "head_to_head": "not found",
+     "injuries_suspensions": "not found",
+     "expected_lineup": "Lineups discussed in Yahoo Sports preview (headline 2), but specific players not listed.",
+     "key_players": "All‑rounders Stubbs and Qeshile highlighted for SA's series sweep (headline 11); Bangladesh bowler Ripon cited as hoping for a win (headline 18).",
+     "bench_rotation": "not found",
+     "context": "SA are coming off dominant performances and have high morale; Bangladesh need a win to change momentum (headlines 12, 18)."
+    },
+    "risks": [
+     "Potential undisclosed injuries or rotation in the SA squad could weaken the side.",
+     "Bangladesh could exploit any pitch that favors spin or low‑scoring games."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYlVYeW96R2Y1cEZqcEV6MERTMUlFeklzTkw5WXAySFU1bExyaUstdHZkLUdOTnBpanV6WlliaDZ4MWdRbjVoR19CUUFEVHJhOWpxZTVsNThyRHlCT1ZoSHR1cXUzelY0b2xKYkxCVnl5TVB6eGRtSWNsTEI4MHI5bGRVaEU5SmdqeDdmUDAybnQ?oc=5",
+     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUGlTOFVBSW9LRmtMQzQtYTVTVmlwWTdQUmd2MXhDTHRTa0hWa3pWMEJDcEwxUXhEa201YW5IV1BTQjFoSm9YU0pHR0FkQnRLM3JrSi1oWW1IRmgta3FkeDdxcmxpdHFZVG81WS14NF83RTlhWGFyaDloanRuZ004T0NRVS1vaC1EZk04SHN1eG9RTVZldmdoQUJBcWtIdEVWMVo2QkJ1SHB3SEJkNkNGYnY0REZGX1QwSU4xbldDWlZyenRqQnFJRFhxTmVVeGhsalU1ZkJmNlA2SWJuS0RSZjFlZENyQdIB7gFBVV95cUxQTUdickNJUmdhbVNsTElfQXVEbEZmQjVvb0l6ODdXVVBuS2hEb3R5TUZMOWgyVEc2d1N3YkxfckNOWUJKSHpFcmhxR1BqV1Z5SDZhWW9jb3pMT3ZHc0U1Z2ZjaVpYLVpDQmNpMnRERjVkUXNDbjhhREdBV2FsWFJuYWhHa2NrTGJQTjZwOVd0bURzVXJYVlkweUR2STBkZ3FfQ0hBQmJZUXNPMjdUT2duNDdLb0lEcko5MjQxN1NOMURoak0xNGdCN0dqZjNPZlh6NHM3Y2tBTGpMRmtiVmo2MzVhd2RwMnkxbmxLZnhB?oc=5",
+     "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVGZtWXB4LVlWNDl2dHZIV285OEFQY2s4eGNObDY0ZDEtSUxXdjJYVTBwRUw2UzhHa2xhX3dWc3c2S2lYNWhEZFNjS1NENFRSQmZKMXFkZXZjZnpLYW5tdEJ5UkNOWEZqdGdYeG94UDVnZHM5dFNtMXlGSDRHRTdDRXhBbFNtNUpfR2l6ejRXYWwxVHRGUjdUUWxFSDRXS19xVTJweFdwWWotbjdjUHhCRGFXYm5CaHB6NkJhcmdLUFZ5TUNva05FOUZ2TFppQWZldWRaM3FQdS00ODVlcUJxTWM1RXY?oc=5",
+     "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQN3I4RVlBdzlfNXBvQXpsS1ZhYnNvaWlrNG0ySGFUbFByU01LLWljaW5iZnByeEUwMVY4YnFuTXM4YlJ4M3lQSlNxV25RWmJRUUtVaXJGSDc0ZzNRNlhtdGZ3VUlRcmdodUEzaDN1NVZGSzNfM0VyUDlrcWtkSEhVTE00cS1SSnQtSlg0Z01wSlNJWE5OcktaYy1QdDRFUmJDYUJvTXc1Mno0dExzNHhYeHJRaWdhNjFBSEJaeHFzNElzT3lNOTB0TXAxcTEyN2ZJNUdrbUtlTkVyYWhMUGQwRUh6cXdmTGs4MV8yTdIB9AFBVV95cUxQbnhqYjVLeUxIWkw4aXNNdWx1SnZVRDNNS0d6OUpJbGxwTmN3NXFDaUFRekxEN1NsVWViSjlCRFlJdnhibGNQT3VfMVZYeE9GRGlZSUNHNTh4NWhEQUx1Zko2dVI5VDVEUURZVmt3cGJnVkZoUDgtcml6VWhOZjhVT0ZQRUhoNUZsUVp1TnRMSGppbzQ4b2ZpYWVoVlVHT0ZTUzZGakFockVVYVBIUllQaDRxWEdCeHRhSF9aQjBYbVhGcjBRYlkzcU5mUkFBbmhackJaMkZzMXM2N2YxeVZ6ajh1dVNDTkZ2aXVaUmtrNmpsT2NO?oc=5",
+     "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd0dWdEpWT3dMSzJJLWZYZ0VuaE1pbUhxTks2VW5WZmlRcnFCRlpNWjFiY3pTeDlCTnlVeWExOENGbjVDWk5lWC1DUm5OMFZZTjdSaGxwam9NZVRTSnU2SE9KOWlqamVESmJYMVhRUGZ6RFdaSVBWczZacmNGNFZheVNQWnIyQnhoLVVtbjFHWkk3UGVLQjBnNnNLdGhBaEcxUDR3dV9lVUlkZW9BZkhzQ0ZPdEZyT0hIYzFCMEV4cWxLc1Y3bFNtdldqejVkdkRZYzRRb3ZUMGlFTzllZVIzSFlreGM?oc=5",
+     "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNU3F1aWYzU1hTNWFjZ1dLNnNXNEtOMzVMR2N1YmxEYUVXTWFlRVVBWUxXRFJRLXJiakg2ek9mWmFqZjFZanJQRTRKZHNBVUFCcUdER2lyYTdYaFFFbFFYVjctRDNKQ1NVQnlfQmRGRXJ5SUV2Rm9sZWZENmhtWWxMeXhSVEozRTFPaThrMHVYWDF6VEp4WkNBTnkxX3VDSWlGRE9FS1NCOWNMQTl1eTBhOXV4WEk5c1FSOVVLUEdKMUhyaGlOZnV2T241MnZaV0RnMDhfNWgzVnRaMFNsMTVF?oc=5",
+     "https://news.google.com/rss/articles/CBMi6AJBVV95cUxONVZ3VWxHVDJpVUd0WjV5VDExYkdsdXVaMDUydDNFUXFES1oweExXNnFiZ04yY0ZaWXdZWG90Uzg3dE1qdEE0WG5lZHc4clFzallKUHgxQzBEM284UkR4VjBUY1gwSTdJUDFHSXJDRmVWRFlZcFNlUWxWbVZGOEJRQTBwUHJrYlk0SmZUVTd0YXlMMEZzVmo5NDIwSHlUa1IxN0hvMThIcHRYdjJUU2NoNzBEY2VLbkJWa21oOUdvTjNsYjFoVXVRaWFtUU13ckdGVHZnVzVYb09UR3pMLUJXclVNWkVHaEJMU01URDFYYTVfcjB5V0xSSDhLWXBmaklWckZfTXRuOWZKOExxdldab21BaDJhVXMwYTFoTHE4cF91U2o3QlJkRk1qY1ZUTEw5UTI5RV9pODRONjdKaWpMc2U4b21GbVNNNGUydGVaMmVKMUo5dVlZbi1mTTNaVW8wRDctLS1WUEfSAe4CQVVfeXFMT1g1TWZmcjlDMDJuWVVNandRM241RjVlYnhueTAzeHNSOWtGcnZ4R3BpNXowODZ6cWdFV2lhTTFPNWZYMzlycW80OGJJbllBUzYzUVhYQUJGODVwTzY0LU4yRENVUGltM211Sy16S2hKaDNFZFdCN2hlZHZKZUR0aE5GcGJuSl9aV0hTcFBpeDZRaGZTVmY4bEl6MGI0TnJBTE9tNVJzV3FlMnhsU3ZTQUU4T0pSRThCN3RhUTBzOU5UeUNQSV8xYjlndUFvSGtSZFN5RlJHbnR5YVRBTC1aVXh2bkhDUG14bW9zbmYxMGFKdnMxaXBISFVVa09YVmp1c2pqeG5haHItS0ZtYkRaQmF3ZGN5V2xPUzZINkNTY1J2Z0RnNFplS21mQTFvcTlFRWdDaGRIVUR5YmZCSUN2TDZESVBoVE9ITHZMelNUUXVma3J5S1EtRkNCTUFZVkc2OEROM3BPOEl6djNvd0RR?oc=5",
+     "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMUlsRTA0TVM3UDJxTHRzSjYtQnF3N3BPMWRpT0xSOUYxYUk1SUFVaXFlWVhFeUZyNWVRbXhlUDMzZzZlVE5sMnM1SFJKYXFKMC1oU0pmZ3JvZjlGel95WDJpM09FeHBvYUlUeHE0TUx3SF9nSThVbWdUSzg2T1RqcjEyUlhhMERPZUhGY2VaVGdGWl93b05xSS10VGYzcmcyWU4tRnJVekxXQ2kyVk5PeU5ScDNlbEp2Mks0U9IBwwFBVV95cUxQeG9iR05Ta0x2dVAwcUxVTUxzSW96c281d0x3dk53a2tGcDQ5VkxETWg2RF9LMEdJN2pDQ0ZrVVhSNnRHWkQ5U2R3SnRsdHZVN0drUzZxM2xSWFdMYjdic3RibzNmOFJzU2g1TUdTVVNEOFNfZG1menB0WXJwYXRKN0RVcFVEMUVxbW5mbUp2bzNXMW85dkhDTENEMmN1R0tHalFPd1c5SmNibVY2dkF4WUhwYmw2RVY4VkRvOEtsT3lwTGc?oc=5",
+     "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRHc1ZHlYRFV4MDdoS09iclNMR2tEZ0FrRFlFaWYyR1JSOUVWajFlenNyMzJVbkZLM1VuUFA1OURnZEdUQ0xLU2xIallScUVsaU5PMl95WDFvWTU3d0o1OWJNTmV2LUJOMVo3X2xWemFhZlhJU3lsNjJQTlVORVMxZmRfcFAtMlcwZDlDU2dSZ0pSTXd3NkxlOG8taU0tMUJtSnNaelVmb2hYVTM1ZkJZVWwtR3VTdC14aWdRTEJOX04yWmlzcG1nSGdfUEJzb0U?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
   },
   {
-   "id": "8355d2b362515c39c6512b7ae68a9ee1",
+   "id": "1500f530acbfb0418a5b192d23c0fb31",
    "sport": "Football",
    "league": "Ligue 1 - France",
-   "match": "Paris Saint Germain vs Paris FC",
-   "start": "2026-12-12 21:45",
+   "match": "Rennes vs AS Monaco",
+   "start": "2026-12-13 21:45",
    "probs": {
-    "Paris Saint Germain": 0.6638,
-    "Draw": 0.1868,
-    "Paris FC": 0.1494
+    "Rennes": 0.4057,
+    "Draw": 0.2608,
+    "AS Monaco": 0.3335
    },
    "offered": {
-    "Paris Saint Germain": 1.47,
-    "Draw": 5.3,
-    "Paris FC": 7.0
+    "Rennes": 2.42,
+    "Draw": 3.8,
+    "AS Monaco": 2.97
    },
    "n_books": 22,
-   "bet": "B0142",
-   "pick": "Paris Saint Germain",
+   "bet": "B0170",
+   "pick": "Rennes",
    "analysis": null
   },
   {
-   "id": "56d607f7a2c1f59158ac8ebddcad0d49",
-   "sport": "Football",
-   "league": "Serie A - Italy",
-   "match": "Lecce vs Sassuolo",
-   "start": "2026-12-12 22:30",
-   "probs": {
-    "Lecce": 0.3596,
-    "Draw": 0.2787,
-    "Sassuolo": 0.3617
-   },
-   "offered": {
-    "Lecce": 2.86,
-    "Draw": 3.54,
-    "Sassuolo": 2.72
-   },
-   "n_books": 25,
-   "bet": "B0143",
-   "pick": "Sassuolo",
-   "analysis": null
-  },
-  {
-   "id": "6f104e29ae14ebba34d3b1059afbb51b",
+   "id": "df7807df6be2c01cc46b590122c1cd7c",
    "sport": "Football",
    "league": "EPL",
-   "match": "Manchester City vs Chelsea",
-   "start": "2026-12-12 23:00",
+   "match": "Coventry City vs Aston Villa",
+   "start": "2026-12-13 22:00",
    "probs": {
-    "Manchester City": 0.5912,
-    "Draw": 0.2138,
-    "Chelsea": 0.1949
+    "Coventry City": 0.252,
+    "Draw": 0.264,
+    "Aston Villa": 0.484
    },
    "offered": {
-    "Manchester City": 1.67,
-    "Draw": 4.66,
-    "Chelsea": 5.3
+    "Coventry City": 4.1,
+    "Draw": 3.7,
+    "Aston Villa": 2.02
    },
    "n_books": 25,
-   "bet": "B0144",
-   "pick": "Manchester City",
+   "bet": "B0171",
+   "pick": "Aston Villa",
    "analysis": null
   },
   {
-   "id": "a0779dbc294bff027431b9ab20c1ef45",
-   "sport": "Football",
-   "league": "La Liga - Spain",
-   "match": "Málaga vs Barcelona",
-   "start": "2026-12-12 23:00",
-   "probs": {
-    "Málaga": 0.0547,
-    "Draw": 0.0908,
-    "Barcelona": 0.8546
-   },
-   "offered": {
-    "Málaga": 22.0,
-    "Draw": 12.5,
-    "Barcelona": 1.13
-   },
-   "n_books": 21,
-   "bet": "B0145",
-   "pick": "Barcelona",
-   "analysis": null
-  },
-  {
-   "id": "0ee7d2de961840b4b4d87dbb1ba3655f",
+   "id": "5f1e91629baa58dae637cf7083427401",
    "sport": "Football",
    "league": "Bundesliga - Germany",
-   "match": "Borussia Monchengladbach vs Eintracht Frankfurt",
-   "start": "2026-12-12 23:00",
+   "match": "TSG Hoffenheim vs Bayern Munich",
+   "start": "2026-12-13 22:00",
    "probs": {
-    "Borussia Monchengladbach": 0.3237,
-    "Draw": 0.2439,
-    "Eintracht Frankfurt": 0.4324
+    "TSG Hoffenheim": 0.252,
+    "Draw": 0.2222,
+    "Bayern Munich": 0.5258
    },
    "offered": {
-    "Borussia Monchengladbach": 3.05,
-    "Draw": 4.2,
-    "Eintracht Frankfurt": 2.28
+    "TSG Hoffenheim": 4.1,
+    "Draw": 4.51,
+    "Bayern Munich": 1.92
    },
    "n_books": 23,
-   "bet": "B0146",
-   "pick": "Eintracht Frankfurt",
+   "bet": "B0172",
+   "pick": "Bayern Munich",
    "analysis": null
   },
   {
-   "id": "8c0641fec0c62f210b271f1014121057",
-   "sport": "Football",
-   "league": "Dutch Eredivisie",
-   "match": "Heerenveen vs Go Ahead Eagles",
-   "start": "2026-12-12 23:15",
-   "probs": {
-    "Heerenveen": 0.5745,
-    "Draw": 0.2179,
-    "Go Ahead Eagles": 0.2076
-   },
-   "offered": {
-    "Heerenveen": 1.68,
-    "Draw": 4.52,
-    "Go Ahead Eagles": 4.8
-   },
-   "n_books": 22,
-   "bet": "B0147",
-   "pick": "Heerenveen",
-   "analysis": null
-  },
-  {
-   "id": "2b8890e5bd604e0c0a81a306d2e26db5",
+   "id": "f6f4ca507cfce97686f1805091e6e4d2",
    "sport": "Football",
    "league": "Serie A - Italy",
-   "match": "Como vs Bologna",
-   "start": "2026-12-13 01:15",
+   "match": "Parma vs Fiorentina",
+   "start": "2026-12-13 22:30",
    "probs": {
-    "Como": 0.5976,
-    "Draw": 0.2364,
-    "Bologna": 0.166
+    "Parma": 0.1731,
+    "Draw": 0.2303,
+    "Fiorentina": 0.5966
    },
    "offered": {
-    "Como": 1.65,
-    "Draw": 4.2,
-    "Bologna": 6.2
+    "Parma": 6.0,
+    "Draw": 4.3,
+    "Fiorentina": 1.64
    },
    "n_books": 25,
-   "bet": "B0148",
-   "pick": "Como",
+   "bet": "B0173",
+   "pick": "Fiorentina",
    "analysis": null
   },
   {
-   "id": "937d5d2a271843f9e36240ad5adde19d",
-   "sport": "Football",
-   "league": "Ligue 1 - France",
-   "match": "Angers vs Strasbourg",
-   "start": "2026-12-13 01:15",
-   "probs": {
-    "Angers": 0.2479,
-    "Draw": 0.2533,
-    "Strasbourg": 0.4989
-   },
-   "offered": {
-    "Angers": 4.1,
-    "Draw": 3.9,
-    "Strasbourg": 1.97
-   },
-   "n_books": 22,
-   "bet": "B0149",
-   "pick": "Strasbourg",
-   "analysis": null
-  },
-  {
-   "id": "a8e014bd2e0d084e5f8aacd32f7e046f",
-   "sport": "Football",
-   "league": "Ligue 1 - France",
-   "match": "Brest vs Troyes",
-   "start": "2026-12-13 01:15",
-   "probs": {
-    "Brest": 0.5382,
-    "Draw": 0.2507,
-    "Troyes": 0.2111
-   },
-   "offered": {
-    "Brest": 1.85,
-    "Draw": 3.97,
-    "Troyes": 4.82
-   },
-   "n_books": 22,
-   "bet": "B0150",
-   "pick": "Brest",
-   "analysis": null
-  },
-  {
-   "id": "3a0779ac46ba3e73bb7dda80861e555d",
-   "sport": "Football",
-   "league": "Ligue 1 - France",
-   "match": "Le Havre vs Le Mans FC",
-   "start": "2026-12-13 01:15",
-   "probs": {
-    "Le Havre": 0.3417,
-    "Draw": 0.2862,
-    "Le Mans FC": 0.3721
-   },
-   "offered": {
-    "Le Havre": 2.9,
-    "Draw": 3.45,
-    "Le Mans FC": 2.65
-   },
-   "n_books": 22,
-   "bet": "B0151",
-   "pick": "Le Mans FC",
-   "analysis": null
-  },
-  {
-   "id": "bec1ad503aced23244a12656112a1292",
-   "sport": "Football",
-   "league": "Ligue 1 - France",
-   "match": "Nice vs RC Lens",
-   "start": "2026-12-13 01:15",
-   "probs": {
-    "Nice": 0.4065,
-    "Draw": 0.2623,
-    "RC Lens": 0.3311
-   },
-   "offered": {
-    "Nice": 2.43,
-    "Draw": 3.8,
-    "RC Lens": 2.99
-   },
-   "n_books": 22,
-   "bet": "B0152",
-   "pick": "Nice",
-   "analysis": null
-  },
-  {
-   "id": "52a005e23716872fc40b6471bdfcc80f",
+   "id": "b3903b03cf419718be3c7cdb35cc803d",
    "sport": "Football",
    "league": "La Liga - Spain",
-   "match": "Real Betis vs Real Racing Club de Santander",
-   "start": "2026-12-13 01:30",
+   "match": "Real Sociedad vs Getafe",
+   "start": "2026-12-13 23:00",
    "probs": {
-    "Real Betis": 0.6494,
-    "Draw": 0.1849,
-    "Real Racing Club de Santander": 0.1657
+    "Real Sociedad": 0.6144,
+    "Draw": 0.2242,
+    "Getafe": 0.1614
    },
    "offered": {
-    "Real Betis": 1.51,
-    "Draw": 5.4,
-    "Real Racing Club de Santander": 6.26
+    "Real Sociedad": 1.59,
+    "Draw": 4.4,
+    "Getafe": 6.6
    },
    "n_books": 21,
-   "bet": "B0153",
-   "pick": "Real Betis",
+   "bet": "B0174",
+   "pick": "Real Sociedad",
    "analysis": null
   },
   {
-   "id": "95b2d56301ee4e365a9b5f96542a9c80",
+   "id": "142ab5c4e101ef1b5f5213d6d686ef2e",
    "sport": "Football",
-   "league": "Dutch Eredivisie",
-   "match": "FC Zwolle vs Excelsior",
-   "start": "2026-12-13 01:30",
+   "league": "Bundesliga - Germany",
+   "match": "Werder Bremen vs Bayer Leverkusen",
+   "start": "2026-12-14 00:00",
    "probs": {
-    "FC Zwolle": 0.429,
-    "Draw": 0.2707,
-    "Excelsior": 0.3003
+    "Werder Bremen": 0.2606,
+    "Draw": 0.2282,
+    "Bayer Leverkusen": 0.5112
    },
    "offered": {
-    "FC Zwolle": 2.28,
-    "Draw": 3.65,
-    "Excelsior": 3.3
+    "Werder Bremen": 3.85,
+    "Draw": 4.31,
+    "Bayer Leverkusen": 1.94
+   },
+   "n_books": 23,
+   "bet": "B0175",
+   "pick": "Bayer Leverkusen",
+   "analysis": null
+  },
+  {
+   "id": "547d4be26857a5298eebdcb3e90b2ffa",
+   "sport": "Football",
+   "league": "EPL",
+   "match": "Crystal Palace vs Manchester United",
+   "start": "2026-12-14 00:30",
+   "probs": {
+    "Crystal Palace": 0.303,
+    "Draw": 0.251,
+    "Manchester United": 0.446
+   },
+   "offered": {
+    "Crystal Palace": 3.3,
+    "Draw": 3.95,
+    "Manchester United": 2.24
+   },
+   "n_books": 25,
+   "bet": "B0176",
+   "pick": "Manchester United",
+   "analysis": null
+  },
+  {
+   "id": "0fd25d85589a571a7fa15bd76f9f6c2a",
+   "sport": "Football",
+   "league": "Dutch Eredivisie",
+   "match": "Ajax vs SC Cambuur",
+   "start": "2026-12-14 00:30",
+   "probs": {
+    "Ajax": 0.7059,
+    "Draw": 0.1641,
+    "SC Cambuur": 0.13
+   },
+   "offered": {
+    "Ajax": 1.37,
+    "Draw": 6.16,
+    "SC Cambuur": 8.2
+   },
+   "n_books": 21,
+   "bet": "B0177",
+   "pick": "Ajax",
+   "analysis": null
+  },
+  {
+   "id": "39dfae8b536841370e74bd5579c9808b",
+   "sport": "Football",
+   "league": "Serie A - Italy",
+   "match": "Napoli vs AC Milan",
+   "start": "2026-12-14 01:15",
+   "probs": {
+    "Napoli": 0.4109,
+    "Draw": 0.2777,
+    "AC Milan": 0.3114
+   },
+   "offered": {
+    "Napoli": 2.4,
+    "Draw": 3.55,
+    "AC Milan": 3.25
+   },
+   "n_books": 25,
+   "bet": "B0178",
+   "pick": "Napoli",
+   "analysis": null
+  },
+  {
+   "id": "db66ca98c55cc867b1bec7b9522dd070",
+   "sport": "Football",
+   "league": "Ligue 1 - France",
+   "match": "Lyon vs Marseille",
+   "start": "2026-12-14 01:15",
+   "probs": {
+    "Lyon": 0.4414,
+    "Draw": 0.2681,
+    "Marseille": 0.2905
+   },
+   "offered": {
+    "Lyon": 2.24,
+    "Draw": 3.8,
+    "Marseille": 3.45
    },
    "n_books": 22,
-   "bet": "B0154",
-   "pick": "FC Zwolle",
+   "bet": "B0179",
+   "pick": "Lyon",
+   "analysis": null
+  },
+  {
+   "id": "b0e098cb07f4916a905fbc0863b15492",
+   "sport": "Football",
+   "league": "La Liga - Spain",
+   "match": "Real Madrid vs CA Osasuna",
+   "start": "2026-12-14 01:30",
+   "probs": {
+    "Real Madrid": 0.8488,
+    "Draw": 0.0976,
+    "CA Osasuna": 0.0536
+   },
+   "offered": {
+    "Real Madrid": 1.15,
+    "Draw": 11.5,
+    "CA Osasuna": 25.0
+   },
+   "n_books": 21,
+   "bet": "B0180",
+   "pick": "Real Madrid",
    "analysis": null
   }
  ]
