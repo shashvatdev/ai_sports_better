@@ -6602,10 +6602,10 @@
    "confidence": "Medium",
    "reason": "PSV are top of the table after a 4-0 win and face a lower‑ranked Telstar side. Despite the loss of Ivan Perišić, the squad remains strong and motivation is high, making a PSV win the most likely outcome.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-14 01:49",
+   "score": "PSV Eindhoven 4 - 1 SC Telstar",
+   "pnl": 2.1
   },
   {
    "id": "B0156",
@@ -6662,10 +6662,10 @@
    "confidence": "Medium",
    "reason": "Lazio are top of the table and playing at home, while Roma miss a key player and face selection doubts. The derby is tight, but the home side’s slight edge makes a Lazio win the most likely outcome.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-14 01:49",
+   "score": "Lazio 2 - 1 AS Roma",
+   "pnl": 40.45
   },
   {
    "id": "B0157",
@@ -6725,10 +6725,10 @@
    "confidence": "Medium",
    "reason": "Atlético remain favorites at home despite missing Julian Álvarez and three other players, while Valencia arrive on the back of a 3‑0 win at Getafe. Historical edge and home advantage keep Atlético as the most likely outcome, though Valencia’s recent form adds risk.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-14 01:49",
+   "score": "Atlético Madrid 2 - 2 Valencia",
+   "pnl": -14.41
   },
   {
    "id": "B0158",
@@ -6782,10 +6782,10 @@
    "confidence": "Medium",
    "reason": "Willem II are 18th with four key absences and mixed recent form (big win over Feyenoord but a 1-3 loss to Groningen). ADO Den Haag appear to be in a similar league position but have no reported injury issues and are likely to be more stable, making them the slight favorite.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-14 01:49",
+   "score": "Willem II 0 - 0 ADO Den Haag",
+   "pnl": -14.12
   },
   {
    "id": "B0159",
@@ -6841,10 +6841,10 @@
    "confidence": "Medium",
    "reason": "Feyenoord are historically stronger and hold a favourable head‑to‑head record, but both sides are in poor recent form. Groningen’s weak home record and missing key scorer lower their chances, while Feyenoord will likely field a full‑strength XI eager to stop a winless run, making them the most probable winner.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-14 01:49",
+   "score": "Groningen 6 - 5 Feyenoord",
+   "pnl": -13.84
   },
   {
    "id": "B0160",
@@ -6903,10 +6903,10 @@
    "confidence": "High",
    "reason": "Arsenal are in far better recent form, enjoy a strong home record and dominate the head‑to‑head history. Bournemouth are missing several starters and have struggled away, making an Arsenal win the most probable outcome.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-14 01:49",
+   "score": "Arsenal 4 - 1 Bournemouth",
+   "pnl": 13.43
   },
   {
    "id": "B0161",
@@ -6963,10 +6963,10 @@
    "confidence": "Medium",
    "reason": "Brighton have home advantage but are dealing with injuries and a banned star, and are looking to end a goal drought. Everton appear to be low on morale after recent fan unrest. The balance of factors still leans slightly toward a Brighton win.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-14 01:49",
+   "score": "Brighton and Hove Albion 2 - 1 Everton",
+   "pnl": 10.26
   },
   {
    "id": "B0162",
@@ -7019,10 +7019,10 @@
    "confidence": "Medium",
    "reason": "Forest are slightly favoured despite missing striker Igor Jesus; Sunderland have seven players unavailable but will have striker Brian Brobbey back, making a narrow Forest win the most probable outcome.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-14 01:49",
+   "score": "Sunderland 2 - 2 Nottingham Forest",
+   "pnl": -12.9
   },
   {
    "id": "B0163",
@@ -7079,10 +7079,10 @@
    "confidence": "Medium",
    "reason": "Inter are overwhelming favorites and despite a few injury setbacks (defender Bisseck dropped, midfielder Zienlinski missing, Thuram uncertain) their squad depth should keep them dominant against Torino.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-14 01:49",
+   "score": "Inter Milan 3 - 3 Torino",
+   "pnl": -12.64
   },
   {
    "id": "B0164",
@@ -7140,10 +7140,10 @@
    "confidence": "Medium",
    "reason": "Lille are the stronger side overall and most previews predict an away win despite three absentees. Their recent Champions League form and key striker Ayase Ueda suggest they can secure a low‑scoring victory, making them the most likely outcome.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-14 01:49",
+   "score": "Lorient 2 - 0 Lille",
+   "pnl": -12.38
   },
   {
    "id": "B0165",
@@ -7196,10 +7196,10 @@
    "confidence": "Medium",
    "reason": "Most preview articles and betting tips (headlines 7, 8, 13) favour Norwich, and the bookmaker consensus gives them the highest implied probability (45%). No concrete data on form or injuries was found, so the estimate relies on the overall market view.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-14 01:49",
+   "score": "Lincoln City 2 - 2 Norwich City",
+   "pnl": -12.14
   },
   {
    "id": "B0166",
@@ -7251,10 +7251,10 @@
    "confidence": "Low",
    "reason": "Freiburg are slight favorites as Mainz face three absences and no injury news is reported for Freiburg, but limited data makes the prediction uncertain.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-14 01:49",
+   "score": "FSV Mainz 05 1 - 4 SC Freiburg",
+   "pnl": 11.42
   },
   {
    "id": "B0167",
@@ -7306,10 +7306,10 @@
    "confidence": "Medium",
    "reason": "Recent preview articles and prediction sites favor Athletic Bilbao, and the only concrete recent result shows Deportivo drawing 2-2 with Real Sociedad, suggesting no strong winning momentum. Athletic is therefore the most likely outcome.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-14 01:49",
+   "score": "Deportivo La Coruña 1 - 1 Athletic Bilbao",
+   "pnl": -11.78
   },
   {
    "id": "B0168",
@@ -7362,10 +7362,10 @@
    "confidence": "Medium",
    "reason": "AZ are home favorites and have a superior head‑to‑head record, but they are missing six players and just lost to PSV, while NEC are without forward Darko Nejacmic. The balance still favours AZ to win, though the absences add uncertainty.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-14 01:49",
+   "score": "AZ Alkmaar 0 - 1 NEC Nijmegen",
+   "pnl": -11.54
   },
   {
    "id": "B0169",
@@ -7449,10 +7449,10 @@
    "confidence": "Low",
    "reason": "Bookmakers' favourite: a consensus of 22 bookmakers gives Rennes a 41% chance, the most likely result. Odds 2.42 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-14 01:49",
+   "score": "Rennes 4 - 2 AS Monaco",
+   "pnl": 7.87
   },
   {
    "id": "B0171",
@@ -7476,10 +7476,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 25 bookmakers gives Aston Villa a 48% chance, the most likely result. Odds 2.02 (Unibet (NL)).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-14 01:49",
+   "score": "Coventry City 0 - 6 Aston Villa",
+   "pnl": 11.19
   },
   {
    "id": "B0172",
@@ -7503,10 +7503,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 23 bookmakers gives Bayern Munich a 53% chance, the most likely result. Odds 1.92 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-14 01:49",
+   "score": "TSG Hoffenheim 3 - 1 Bayern Munich",
+   "pnl": -10.75
   },
   {
    "id": "B0173",
@@ -7530,10 +7530,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 25 bookmakers gives Fiorentina a 60% chance, the most likely result. Odds 1.64 (Matchbook).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-14 01:49",
+   "score": "Parma 1 - 0 Fiorentina",
+   "pnl": -10.54
   },
   {
    "id": "B0174",
@@ -7557,10 +7557,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 21 bookmakers gives Real Sociedad a 61% chance, the most likely result. Odds 1.59 (Matchbook).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-14 01:49",
+   "score": "Real Sociedad 2 - 0 Getafe",
+   "pnl": 6.09
   },
   {
    "id": "B0175",
@@ -7723,9 +7723,252 @@
    "settled": null,
    "score": null,
    "pnl": null
+  },
+  {
+   "id": "B0181",
+   "match_id": "782e788027c3b83404872cc28710d661",
+   "sport_key": "soccer_italy_serie_a",
+   "sport": "Football",
+   "league": "Serie A - Italy",
+   "match": "Atalanta BC vs Genoa",
+   "home": "Atalanta BC",
+   "away": "Genoa",
+   "commence_time": "2026-12-14T17:30:00Z",
+   "start": "2026-12-14 23:00",
+   "placed": "2026-12-14 01:49",
+   "pick": "Atalanta BC",
+   "odds": 1.87,
+   "prob": 0.58,
+   "market_prob": 0.5203,
+   "edge": 0.0846,
+   "analysis": {
+    "pick": "Atalanta BC",
+    "win_probability": 0.58,
+    "confidence": "Medium",
+    "summary": "Atalanta are strong at home and coming off a dominant 6-1 win in the Conference League, but they will be without Carnesecchi, Hien and Raspadori due to the mid‑week European tie. Genoa have added striker Giovanni Simeone but also face injuries to Belghali and Ostigard. Despite the rotation risk, Atalanta remain the more likely side to win.",
+    "factors": {
+     "recent_form": "Atalanta beat Riga 6-1 in the UECL on 10 Dec (headline 15). Not found for Serie A recent form.",
+     "home_away": "Not found",
+     "head_to_head": "Not found",
+     "injuries_suspensions": "Atalanta missing Carnesecchi, Hien, Raspadori (headline 12). Genoa missing Belghali (headline 17) and Ostigard (headline 18).",
+     "expected_lineup": "Atalanta likely to rotate, leaving out the three missing attackers (headline 12). Genoa expected to start new signing Giovanni Simeone (headline 8).",
+     "key_players": "Atalanta's attacking trio (Carnesecchi, Hien, Raspadori) unavailable (headline 12). Genoa's new striker Simeone may need time to adapt (headline 8).",
+     "bench_rotation": "Atalanta have a congested schedule with a UECL match, increasing rotation risk (headline 12).",
+     "context": "Atalanta are playing at home and have recent European confidence (headline 15). Genoa are integrating a new striker but dealing with injuries (headlines 7,8,17,18)."
+    },
+    "risks": [
+     "Atalanta's missing attackers could blunt their offense.",
+     "Genoa's new signing may surprise if he adapts quickly."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBudHI4ZGVDSUNUdXowVENTbVFNekxMc1dwcHFtUUVZNmZoblp6bDkzN3JXak9QNEtTZG53bUZEQVJLRElEaTJaWDFTM3ZWMWs?oc=5",
+     "https://news.google.com/rss/articles/CBMiekFVX3lxTE5uRmVnSEVOaUR0eGJRQ3lNc0Z3aWJiaTFoVnJSMGstYmFmMTdQRUM2Y0pNR1NOY3JOaTk0Zm9SeHF2dlRISHVkYjktMndqd0NoWU12bmdFZW92YkVzV2JkdVJGTTVndWlNTHRMMW0xdTh4VFZqSUliU1d3?oc=5",
+     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdDNRNUlZNjJVWG9HSmstLVFYNGthMmctV3g3Y0lPSmF2RU05WVpHcW02UExNSTk2bHNJbHZRMEpPNnY0M1VJVzdlMEVZTTVPWkE0ODA0alRleE14aGN6VHdmZy1VcjAzdVQ0RDRYdXFCU2NqaGp0blFGRGJWMlRaelQ5czYyS1RadmVjaE41SjVESy1NTWxxNm94d3o?oc=5",
+     "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWkNEWi1MbTRLUHdwcmhpNWhWaHJqS1ZGcFVjRUNrT08yalhOS250LWt3R0Z6WXFJY21RRWl2YlpzeTVLVkVkX2c0V2kzZlFpNnhkanJMN1d3U1NYaWxDUkVSRk9xV1VvQVQzNXQ5aWZmMUVUTm9vZDh1VFNfVUxkTlhBVm9kUGt1MmRVYXp5bEVXeGNaWjRtMUhRTExxTzVwNElhY1EtUm1MMy1tVUdPYg?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBKYVBPZWZuMWpIUUNLaGZUV010XzB3bmwtRTNqTE1wMWxtZ0tDNF9LbHNyaEJ5QkRDVGtnQ1FtN3ZSdy1TVl9yQ2hXWXM2WE0?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01ZXBSLTdkdVEwNi1XaGtjaGhQU2R6MFB2bHBLSmVNOWF0SlNPTU81NmtvclR6b0p6RDQyOEx0T3gweUdLUkZsdVhQcFdhYzA?oc=5",
+     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSTNfOUNoWVVnRzhacXRqYlJJWDlfN2RreW1sWTlaQnZBaVAwdDlZRzRXUGhGVGRqaTZIOWVmYUMxWEVCUkhFTGk3dW5yQzV2dnlJd3BDMVZzaFByM19xSU95dkdUX0R3OFVLRE1oQy1hQzFucVcwS0pVeV9CbE9CSVZKSmdSSEY5RGF2Y1NVMmpUeVVnRTR6QVVtVXA1c01L?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   },
+   "stake": 13.33,
+   "confidence": "Medium",
+   "reason": "Atalanta are strong at home and coming off a dominant 6-1 win in the Conference League, but they will be without Carnesecchi, Hien and Raspadori due to the mid‑week European tie. Genoa have added striker Giovanni Simeone but also face injuries to Belghali and Ostigard. Despite the rotation risk, Atalanta remain the more likely side to win.",
+   "model": "groq",
+   "status": "pending",
+   "settled": null,
+   "score": null,
+   "pnl": null
+  },
+  {
+   "id": "B0182",
+   "match_id": "69e8360e54f526b39c6a48eb5082592d",
+   "sport_key": "soccer_italy_serie_a",
+   "sport": "Football",
+   "league": "Serie A - Italy",
+   "match": "Juventus vs Monza",
+   "home": "Juventus",
+   "away": "Monza",
+   "commence_time": "2026-12-14T19:45:00Z",
+   "start": "2026-12-15 01:15",
+   "placed": "2026-12-14 01:49",
+   "pick": "Juventus",
+   "odds": 1.43,
+   "prob": 0.7,
+   "market_prob": 0.6836,
+   "edge": 0.001,
+   "analysis": {
+    "pick": "Juventus",
+    "win_probability": 0.7,
+    "confidence": "Medium",
+    "summary": "Juventus are playing at home where they are chasing a fourth straight win and clean sheet. They have only one away win this season, showing a strong home advantage. Monza are missing Kolo Muani through suspension and Juventus have regained fitness for key players (Yildiz, Vicario, Kalulu). Although Spalletti plans some rotation, Juventus still appear the most likely to win.",
+    "factors": {
+     "recent_form": "not found",
+     "home_away": "Juventus have only one away win this season and are aiming for four straight home victories without conceding (headlines 6, 14, 16).",
+     "head_to_head": "not found",
+     "injuries_suspensions": "Yildiz back in full training (7); Varela listed with injury concern (10); Monza's Kolo Muani suspended (17).",
+     "expected_lineup": "not found",
+     "key_players": "Yildiz fit (7); Vicario and Kalulu returning (18); Varela doubtful (10).",
+     "bench_rotation": "Spalletti intends to rotate the squad as Vicario and Kalulu return (18).",
+     "context": "Juventus are in a Champions League push and targeting a home clean‑sheet streak (11, 14, 16)."
+    },
+    "risks": [
+     "Juventus rotation could reduce cohesion.",
+     "Varela injury may affect midfield stability.",
+     "Monza could be highly motivated despite missing Kolo Muani."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tTEMwOW9pUTNkMW1nYnBTaW1lSnIzai1GQ2VXZWpXUkxIVmVSRW9BTVZ4MUNabGR2UndOdTI1TEtPdklUU2VXM0lqMWJQOGc?oc=5",
+     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd1ZPcW1YYW9HMmo2YXR4T2pXQ1dVSVhYZDlvOFd4MXlaZFcwQWt5VzdOd19aYU51N0hCcEpkZlNwZzlpMnZSWmZNcjRCS1VxUGt5YVlIM200c05vblZYOUhTcy0zSGFyTVhYMkoxWWtoR1NCeUYzUHhOR1g0Q000eUZ2VktlSy1rVF9BRmpNOU4wNEVUNi1hVDlfS1k5X2ZSc0wtb25RdzktdlVXWFc2WGQzdFFBc1A4?oc=5",
+     "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVnlUMC1GdHZnRnNSQTNnUzRRSFp6TXNNVkJsQ0gtR2Vta0xBbGVMdjltX3VxaDhKdjFfSmVmOGNvRThIS082QlRCZUhHZ2dUZExudjdZVnNUMnpCbkJzeGZDelB6ekM3eVp4OVdlMnp1X0Rjc0RwZExQTmxZUkhWS1BGR01MVXlCenZuVUZOaTZuOHVWZG5ZWg?oc=5",
+     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRnNQajZpZ2F5UDZGVW9OUER6dDN0aUlXbmtZX2ZlY0VZc193MkNLbWtuZDJ4Y1EzaTNoLTBlbFM0MFUtMzh4TmdWNXpXcmRzQ2ktZU5JREMxd1NhQXhEV2NzMmVNbHZvTjRxYnF2S0E4QkY0RGkycmNRLVpuQ3pmMl92bFNJczhpeFJ4Ykx5eEZlbWoxR3FZSg?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HYmpUN2phRElqQ2VsaVJrTUNKbVdTMnR0RWdmbzVBV3VjQ0VBX2daUGM4dlZ0cVdTU1BKbGFKeEZPMTItMFpzYUtlSlAxVlU?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YeVVHZTZJRUNuUmY3ZmdoWE02d0VNQ2xobklRMkJHNUZ1QWk0R0NsV2xHSFZXU21peWVGTDlFWGxDWGUyUnFub3dENGFsYm8?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9uX3Qya1VkY0hxTFdyTVd6UnA1SVc5d1hvQjRhal9oSjA4dFhRejlxc0J1MW4wdlZoX0NrM2pNQ2dpbWdqTXZmb2NiV0FndkE?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBuM21RZU9ueUJKYTB5YzV5cjQxQTlsbDJoeUdSTWVYZjRVWkl1WHo1V2dzMjhZNWVqc25VQnIwWURIT0hBTkFFWXlpcHV1ZHM?oc=5",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE50b3hPYUVoM1Z0bV9KVEtjU0hzSDMxdXVxcllGZ19WQi10VjV5YXpqbk1nVDBJRm5rVE5jYXJUOGFkWXo1enFYcGlMbjlzMUU?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   },
+   "stake": 13.06,
+   "confidence": "Medium",
+   "reason": "Juventus are playing at home where they are chasing a fourth straight win and clean sheet. They have only one away win this season, showing a strong home advantage. Monza are missing Kolo Muani through suspension and Juventus have regained fitness for key players (Yildiz, Vicario, Kalulu). Although Spalletti plans some rotation, Juventus still appear the most likely to win.",
+   "model": "groq",
+   "status": "pending",
+   "settled": null,
+   "score": null,
+   "pnl": null
+  },
+  {
+   "id": "B0183",
+   "match_id": "3687b7421ae896a7d4f204ac3a424207",
+   "sport_key": "soccer_epl",
+   "sport": "Football",
+   "league": "EPL",
+   "match": "Hull City vs Tottenham Hotspur",
+   "home": "Hull City",
+   "away": "Tottenham Hotspur",
+   "commence_time": "2026-12-14T20:00:00Z",
+   "start": "2026-12-15 01:30",
+   "placed": "2026-12-14 01:49",
+   "pick": "Tottenham Hotspur",
+   "odds": 1.87,
+   "prob": 0.55,
+   "market_prob": 0.5283,
+   "edge": 0.0285,
+   "analysis": {
+    "pick": "Tottenham Hotspur",
+    "win_probability": 0.55,
+    "confidence": "Medium",
+    "summary": "Tottenham are the clear favorites despite a few injury concerns, while Hull are missing a large number of players. The balance of evidence points to a Tottenham win.",
+    "factors": {
+     "recent_form": "not found",
+     "home_away": "not found",
+     "head_to_head": "not found",
+     "injuries_suspensions": "Tottenham are missing four star players plus Xavi and Odobert due to injuries【3】. Hull have nine players set to miss the match【14】.",
+     "expected_lineup": "Tottenham's predicted 4-2-3-1 includes Senesi, Udogie and Bergvall, with Dominic Solanke omitted【6】【13】.",
+     "key_players": "not found",
+     "bench_rotation": "not found",
+     "context": "not found"
+    },
+    "risks": [
+     "Hull could exploit Tottenham's injury list and cause an upset, as some previews suggest a possible upset【15】.",
+     "Further late injuries or rotation could weaken Tottenham's attack."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc2pZT3VqTmJSamp1OGJlakxoVk5STFFEZ1FRem9KVmNuVXd6bWNodFJCcnBILVBRVDF1NDhBVXV1dGp5QjRpVHpOV0MzYTlsb2NBM0djX2dqWmR2QWk5QXBqQUNYc1BjTXg4NmRoaklzYmZQQVFHOEVaOFdmNjFUOW9CTlZyVVVGbFJqVEhUdHJuVXVaNDF3VmhIUzRPOThqeGRHaGRrWnQwUQ?oc=5",
+     "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSDdxQi1uMW9Pa2RQQnJoaS1XeU1BdENZTlhhaFRnRDc1MUZsRmUzSUxabjdXbUp3WERSQzBxZ3JicmFqWF94dFRpam12WGJWQlZ2b0dNVW92c2VkRFlEUlltNVlLZmluaklvY1Z6RXlVV2tpTlc0enZfZFJTaEJVT0N6NDdmbmx3azJ0QTg4bw?oc=5",
+     "https://news.google.com/rss/articles/CBMihgFBVV95cUxONEc0UjE0RWFaYjNDa250WUhlcy1rSzhHN3B1dFA5d2JuR25wZ3o1SVY3Q0N5NVBtY0x5QjktenRGYWZkOTY2UHliNXF0bDZNSGp3MlBENmZFeEFHT3VBdWdNYjNlRHVNMXJ1aldDM3FnWlJkRXhfMC1iZUE3U2w2QkJJRDVNZw?oc=5",
+     "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdUxsU01VWFFoZ0Eyb3FMRzgwbkstQ21qUVBkREFJQ1VVOFJkSl9JZExVSUIyWnE0R2x3bEZOQ3lSbWJsUUlyZ2lFdDViR2dyVDMxN3lCWDk4N1NuajBkb2loVEdLa19EZ1U3M3puLVNDVnlyRUR6aHZ3M3ppVWdOQkhTVmJra0xvd2RCelM0UHFPWlHSAZgBQVVfeXFMT0RBX29fcmkxM0JvVTdtX1EwbW14eUwwMUxrT1FSbEoxSkJiS2lGWkdWLW9SMC1HMnJ5MU40U2xaY09YTVkyX05pQVY0TlFUWmVPOHktektFem5HcTg4NUVhYjFPa2xfc2NRTm83U1JjZGdUVTl1V3dZcXB4Y0JFZFFOVzJZU2RVdFF1MlNPZmZJaUN4ZW9MZEk?oc=5",
+     "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeGl6TFhaenpYc1F3MzhGU1l3QW5mVEJFbU9la3ZMaVZrMjNhWERvOFIwMVI3U1RJY0xhc3VlQ0ozcWFCaUlWb0cySG9sc21pbTA0aU0xNmFUTDB2emo1NEZ0ejRpb2hDZndHdGZnOU5sSURrNnNfSVJtTWJOMG1PQzc2dGppYXBVLWNHSDkzcHFuVHRVVk94WQ?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   },
+   "stake": 12.8,
+   "confidence": "Medium",
+   "reason": "Tottenham are the clear favorites despite a few injury concerns, while Hull are missing a large number of players. The balance of evidence points to a Tottenham win.",
+   "model": "groq",
+   "status": "pending",
+   "settled": null,
+   "score": null,
+   "pnl": null
+  },
+  {
+   "id": "B0184",
+   "match_id": "1d1a2c119065ac2e071edcbb245bed65",
+   "sport_key": "soccer_spain_la_liga",
+   "sport": "Football",
+   "league": "La Liga - Spain",
+   "match": "Espanyol vs Celta Vigo",
+   "home": "Espanyol",
+   "away": "Celta Vigo",
+   "commence_time": "2026-12-14T20:00:00Z",
+   "start": "2026-12-15 01:30",
+   "placed": "2026-12-14 01:49",
+   "pick": "Espanyol",
+   "odds": 2.68,
+   "prob": 0.36,
+   "market_prob": 0.3698,
+   "edge": -0.0352,
+   "analysis": {
+    "pick": "Espanyol",
+    "win_probability": 0.36,
+    "confidence": "Low",
+    "summary": "Espanyol have a one‑match ban on defender Omar El Hilali, while Celta have recalled midfielder Miguel Román, giving them a slight boost. No clear recent‑form or head‑to‑head data is available, so the home advantage is the only modest edge, leading to a low‑confidence pick for Espanyol.",
+    "factors": {
+     "recent_form": "not found",
+     "home_away": "not found",
+     "head_to_head": "not found",
+     "injuries_suspensions": "Espanyol missing Omar El Hilali (one‑match ban) [9]; Celta have recalled Miguel Román to the squad [14].",
+     "expected_lineup": "not found",
+     "key_players": "not found",
+     "bench_rotation": "not found",
+     "context": "not found"
+    },
+    "risks": [
+     "Espanyol may be weakened without Hilali.",
+     "Celta could be stronger with Román returning.",
+     "Lack of recent form data makes the outcome uncertain."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUWTEtalA3SmVSVDZKVXdQTzN3MFVTWjJ2V1pSQl9mbGNiRXlOXzF4eGZLOUVkd19pa0FPQ1luTjhoSWZYRzJ5OVJVZFBGejRRa2RqNlNwdnhHWmw0d2VvOEVmRQ?oc=5",
+     "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOENqWFpTMFhReGlDOHZFbTk4WWJFWDBHdHlORGU2OXI5UTg2MURTNDFrWkRyTVg5LUhjWi02VnlTbnNhRExMMHRSQmxaNmtVMERwNGYxMnMzUmtNTTVFN3kxcjllWTRYNHdlZXAyRkk5N2JGeU5HdVNkNlRILU51S1ExcnRROWRaYlBPT2dMVQ?oc=5",
+     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR245dkk2a1RxRWxNQVFFMl9zOVRuUHY3bGJCQ0ttd1IwNFE2a19sVXlaQy1YZFFUZlFubkFva25mM24tY0huM3VuMzVaUDE4RTZxdDc3OTVJcTFOYmtaRGxUdjFRdHA4bVBpY3BYcUpyaTVIX2NTeXdVUER2emZHeUdIRkFOcWh3Y2xNdXFnV191SkZkYkZxVFhkZmhSdVE?oc=5",
+     "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOFRMdlRLSTV2UjBsc05MTjIzWmdMU09hYzZpd2ZqZ19HeFpXWWZTUVdXSHNObVUxX0p0UTRSU2tfNVBGT0hHWkd3ejZkSGFEVzZiN0hxS1dKaWdSZHFjUFdtLTI2Q3FuVldLTHEwRHI0d2ZrSnIyM1lhU1NqRE5Tc3hESm01U1MxUUhReFVKbXZzM2Frb25WbFVDNGI?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   },
+   "stake": 6.27,
+   "confidence": "Low",
+   "reason": "Espanyol have a one‑match ban on defender Omar El Hilali, while Celta have recalled midfielder Miguel Román, giving them a slight boost. No clear recent‑form or head‑to‑head data is available, so the home advantage is the only modest edge, leading to a low‑confidence pick for Espanyol.",
+   "model": "groq",
+   "status": "pending",
+   "settled": null,
+   "score": null,
+   "pnl": null
   }
  ],
  "runs": [
+  {
+   "time": "2026-12-14 01:49",
+   "kind": "picks",
+   "settled": 19,
+   "new_bets": 4,
+   "balance": 768.9,
+   "matches_seen": 4,
+   "analysed": 4,
+   "credits_remaining": 110,
+   "picker": "groq",
+   "note": ""
+  },
   {
    "time": "2026-12-13 13:04",
    "kind": "results",
