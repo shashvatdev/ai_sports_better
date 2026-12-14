@@ -7958,6 +7958,15 @@
  ],
  "runs": [
   {
+   "time": "2026-12-14 13:26",
+   "kind": "results",
+   "settled": 0,
+   "new_bets": 0,
+   "balance": 771.53,
+   "credits_remaining": 94,
+   "note": ""
+  },
+  {
    "time": "2026-12-14 08:09",
    "kind": "results",
    "settled": 6,
