@@ -7777,10 +7777,10 @@
    "confidence": "Medium",
    "reason": "Atalanta are strong at home and coming off a dominant 6-1 win in the Conference League, but they will be without Carnesecchi, Hien and Raspadori due to the mid‑week European tie. Genoa have added striker Giovanni Simeone but also face injuries to Belghali and Ostigard. Despite the rotation risk, Atalanta remain the more likely side to win.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-15 04:50",
+   "score": "Atalanta BC 3 - 0 Genoa",
+   "pnl": 11.6
   },
   {
    "id": "B0182",
@@ -7838,10 +7838,10 @@
    "confidence": "Medium",
    "reason": "Juventus are playing at home where they are chasing a fourth straight win and clean sheet. They have only one away win this season, showing a strong home advantage. Monza are missing Kolo Muani through suspension and Juventus have regained fitness for key players (Yildiz, Vicario, Kalulu). Although Spalletti plans some rotation, Juventus still appear the most likely to win.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-15 04:50",
+   "score": "Juventus 1 - 2 Monza",
+   "pnl": -13.06
   },
   {
    "id": "B0183",
@@ -7894,10 +7894,10 @@
    "confidence": "Medium",
    "reason": "Tottenham are the clear favorites despite a few injury concerns, while Hull are missing a large number of players. The balance of evidence points to a Tottenham win.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-15 04:50",
+   "score": "Hull City 2 - 0 Tottenham Hotspur",
+   "pnl": -12.8
   },
   {
    "id": "B0184",
@@ -7950,6 +7950,59 @@
    "confidence": "Low",
    "reason": "Espanyol have a one‑match ban on defender Omar El Hilali, while Celta have recalled midfielder Miguel Román, giving them a slight boost. No clear recent‑form or head‑to‑head data is available, so the home advantage is the only modest edge, leading to a low‑confidence pick for Espanyol.",
    "model": "groq",
+   "status": "lost",
+   "settled": "2026-12-15 04:50",
+   "score": "Espanyol 1 - 1 Celta Vigo",
+   "pnl": -6.27
+  },
+  {
+   "id": "B0185",
+   "match_id": "072b374e72502901943a62be9914c08d",
+   "sport_key": "cricket_international_t20",
+   "sport": "Cricket",
+   "league": "International Twenty20",
+   "match": "Bhutan vs Maldives",
+   "home": "Bhutan",
+   "away": "Maldives",
+   "commence_time": "2026-12-15T03:30:00Z",
+   "start": "2026-12-15 09:00",
+   "placed": "2026-12-15 04:50",
+   "pick": "Bhutan",
+   "odds": 1.39,
+   "prob": 0.66,
+   "market_prob": 0.7068,
+   "edge": -0.0826,
+   "analysis": {
+    "pick": "Bhutan",
+    "win_probability": 0.66,
+    "confidence": "Low",
+    "summary": "Bhutan are the home side and have a recent advantage, while Maldives suffered a heavy defeat to Nepal A in the same T20 series in Bhutan. With no injury news and limited data, Bhutan looks the more likely winner.",
+    "factors": {
+     "recent_form": "Maldives lost to Nepal A by 103 runs in the Bhutan T20 series (headline 3). Bhutan's recent results not found.",
+     "home_away": "Match is in Bhutan, giving them home advantage (headline 8). Maldives are away.",
+     "head_to_head": "No direct recent head‑to‑head data found.",
+     "injuries_suspensions": "Not found.",
+     "expected_lineup": "Not found.",
+     "key_players": "Not found.",
+     "bench_rotation": "Not found.",
+     "context": "Maldives appear out of form after a big loss; Bhutan are hosting and may have momentum from the series (headline 8)."
+    },
+    "risks": [
+     "Lack of detailed recent performance data for Bhutan.",
+     "Potential undisclosed injuries or squad changes for either side."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTnRtQVhSTW1zZnQ1ejJjd2xoc3RqSDRza0tpeUY2OEpUa0d0emREZkU4LXZJQ1JBREVUNmZtWmdsVUJjVzdTNTZ0cDU5b3h3cmNuNHRSeWt1dHNWM2RadUdBRVNncGxrdlZGcmlNMnk0WVl5MlVCR3BCcTRlbXlvOTVKN2cyX2pYd2pmQ1RhOA?oc=5",
+     "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdW55OUJuZmgyWndVWFVqS1JHb09vQktoUDdXMWZpVGlvXzJ3a1MwR0VuRFNpSmNJQTlWNTNfckdYQlo3d3p3YXkwcEZmZjFGc054VHkwZE1QUFVwbGt2RVFMa3Y2ZHVlSUl6amp3Z0s2RFVIaWgxSTEya3g1c0RMU250QlVDM0xFQklSZUl5TzFISmFjVkRVVFNtaGJieXk4TlB1VlBPNlhEZFAxdXZSNU1tdkN1cDA?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   },
+   "stake": 7.02,
+   "confidence": "Low",
+   "reason": "Bhutan are the home side and have a recent advantage, while Maldives suffered a heavy defeat to Nepal A in the same T20 series in Bhutan. With no injury news and limited data, Bhutan looks the more likely winner.",
+   "model": "groq",
    "status": "pending",
    "settled": null,
    "score": null,
@@ -7957,6 +8010,18 @@
   }
  ],
  "runs": [
+  {
+   "time": "2026-12-15 04:50",
+   "kind": "picks",
+   "settled": 4,
+   "new_bets": 1,
+   "balance": 751.0,
+   "matches_seen": 1,
+   "analysed": 1,
+   "credits_remaining": 76,
+   "picker": "groq",
+   "note": ""
+  },
   {
    "time": "2026-12-14 13:26",
    "kind": "results",

@@ -1,209 +1,47 @@
 {
- "generated": "2026-12-14 01:49",
+ "generated": "2026-12-15 04:50",
  "picker": "groq",
- "credits_remaining": 110,
+ "credits_remaining": 76,
  "matches": [
   {
-   "id": "782e788027c3b83404872cc28710d661",
-   "sport": "Football",
-   "league": "Serie A - Italy",
-   "match": "Atalanta BC vs Genoa",
-   "start": "2026-12-14 23:00",
+   "id": "072b374e72502901943a62be9914c08d",
+   "sport": "Cricket",
+   "league": "International Twenty20",
+   "match": "Bhutan vs Maldives",
+   "start": "2026-12-15 09:00",
    "probs": {
-    "Atalanta BC": 0.5203,
-    "Draw": 0.2493,
-    "Genoa": 0.2305
+    "Bhutan": 0.7068,
+    "Maldives": 0.2932
    },
    "offered": {
-    "Atalanta BC": 1.87,
-    "Draw": 4.0,
-    "Genoa": 4.4
+    "Bhutan": 1.39,
+    "Maldives": 3.35
    },
-   "n_books": 24,
-   "bet": "B0181",
-   "pick": "Atalanta BC",
+   "n_books": 1,
+   "bet": "B0185",
+   "pick": "Bhutan",
    "analysis": {
-    "pick": "Atalanta BC",
-    "win_probability": 0.58,
-    "confidence": "Medium",
-    "summary": "Atalanta are strong at home and coming off a dominant 6-1 win in the Conference League, but they will be without Carnesecchi, Hien and Raspadori due to the mid‑week European tie. Genoa have added striker Giovanni Simeone but also face injuries to Belghali and Ostigard. Despite the rotation risk, Atalanta remain the more likely side to win.",
-    "factors": {
-     "recent_form": "Atalanta beat Riga 6-1 in the UECL on 10 Dec (headline 15). Not found for Serie A recent form.",
-     "home_away": "Not found",
-     "head_to_head": "Not found",
-     "injuries_suspensions": "Atalanta missing Carnesecchi, Hien, Raspadori (headline 12). Genoa missing Belghali (headline 17) and Ostigard (headline 18).",
-     "expected_lineup": "Atalanta likely to rotate, leaving out the three missing attackers (headline 12). Genoa expected to start new signing Giovanni Simeone (headline 8).",
-     "key_players": "Atalanta's attacking trio (Carnesecchi, Hien, Raspadori) unavailable (headline 12). Genoa's new striker Simeone may need time to adapt (headline 8).",
-     "bench_rotation": "Atalanta have a congested schedule with a UECL match, increasing rotation risk (headline 12).",
-     "context": "Atalanta are playing at home and have recent European confidence (headline 15). Genoa are integrating a new striker but dealing with injuries (headlines 7,8,17,18)."
-    },
-    "risks": [
-     "Atalanta's missing attackers could blunt their offense.",
-     "Genoa's new signing may surprise if he adapts quickly."
-    ],
-    "sources": [
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBudHI4ZGVDSUNUdXowVENTbVFNekxMc1dwcHFtUUVZNmZoblp6bDkzN3JXak9QNEtTZG53bUZEQVJLRElEaTJaWDFTM3ZWMWs?oc=5",
-     "https://news.google.com/rss/articles/CBMiekFVX3lxTE5uRmVnSEVOaUR0eGJRQ3lNc0Z3aWJiaTFoVnJSMGstYmFmMTdQRUM2Y0pNR1NOY3JOaTk0Zm9SeHF2dlRISHVkYjktMndqd0NoWU12bmdFZW92YkVzV2JkdVJGTTVndWlNTHRMMW0xdTh4VFZqSUliU1d3?oc=5",
-     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdDNRNUlZNjJVWG9HSmstLVFYNGthMmctV3g3Y0lPSmF2RU05WVpHcW02UExNSTk2bHNJbHZRMEpPNnY0M1VJVzdlMEVZTTVPWkE0ODA0alRleE14aGN6VHdmZy1VcjAzdVQ0RDRYdXFCU2NqaGp0blFGRGJWMlRaelQ5czYyS1RadmVjaE41SjVESy1NTWxxNm94d3o?oc=5",
-     "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWkNEWi1MbTRLUHdwcmhpNWhWaHJqS1ZGcFVjRUNrT08yalhOS250LWt3R0Z6WXFJY21RRWl2YlpzeTVLVkVkX2c0V2kzZlFpNnhkanJMN1d3U1NYaWxDUkVSRk9xV1VvQVQzNXQ5aWZmMUVUTm9vZDh1VFNfVUxkTlhBVm9kUGt1MmRVYXp5bEVXeGNaWjRtMUhRTExxTzVwNElhY1EtUm1MMy1tVUdPYg?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBKYVBPZWZuMWpIUUNLaGZUV010XzB3bmwtRTNqTE1wMWxtZ0tDNF9LbHNyaEJ5QkRDVGtnQ1FtN3ZSdy1TVl9yQ2hXWXM2WE0?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01ZXBSLTdkdVEwNi1XaGtjaGhQU2R6MFB2bHBLSmVNOWF0SlNPTU81NmtvclR6b0p6RDQyOEx0T3gweUdLUkZsdVhQcFdhYzA?oc=5",
-     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSTNfOUNoWVVnRzhacXRqYlJJWDlfN2RreW1sWTlaQnZBaVAwdDlZRzRXUGhGVGRqaTZIOWVmYUMxWEVCUkhFTGk3dW5yQzV2dnlJd3BDMVZzaFByM19xSU95dkdUX0R3OFVLRE1oQy1hQzFucVcwS0pVeV9CbE9CSVZKSmdSSEY5RGF2Y1NVMmpUeVVnRTR6QVVtVXA1c01L?oc=5"
-    ],
-    "model": "openai/gpt-oss-120b",
-    "decision": "BET",
-    "no_bet_reason": ""
-   }
-  },
-  {
-   "id": "69e8360e54f526b39c6a48eb5082592d",
-   "sport": "Football",
-   "league": "Serie A - Italy",
-   "match": "Juventus vs Monza",
-   "start": "2026-12-15 01:15",
-   "probs": {
-    "Juventus": 0.6836,
-    "Draw": 0.1932,
-    "Monza": 0.1232
-   },
-   "offered": {
-    "Juventus": 1.43,
-    "Draw": 5.2,
-    "Monza": 9.0
-   },
-   "n_books": 24,
-   "bet": "B0182",
-   "pick": "Juventus",
-   "analysis": {
-    "pick": "Juventus",
-    "win_probability": 0.7,
-    "confidence": "Medium",
-    "summary": "Juventus are playing at home where they are chasing a fourth straight win and clean sheet. They have only one away win this season, showing a strong home advantage. Monza are missing Kolo Muani through suspension and Juventus have regained fitness for key players (Yildiz, Vicario, Kalulu). Although Spalletti plans some rotation, Juventus still appear the most likely to win.",
-    "factors": {
-     "recent_form": "not found",
-     "home_away": "Juventus have only one away win this season and are aiming for four straight home victories without conceding (headlines 6, 14, 16).",
-     "head_to_head": "not found",
-     "injuries_suspensions": "Yildiz back in full training (7); Varela listed with injury concern (10); Monza's Kolo Muani suspended (17).",
-     "expected_lineup": "not found",
-     "key_players": "Yildiz fit (7); Vicario and Kalulu returning (18); Varela doubtful (10).",
-     "bench_rotation": "Spalletti intends to rotate the squad as Vicario and Kalulu return (18).",
-     "context": "Juventus are in a Champions League push and targeting a home clean‑sheet streak (11, 14, 16)."
-    },
-    "risks": [
-     "Juventus rotation could reduce cohesion.",
-     "Varela injury may affect midfield stability.",
-     "Monza could be highly motivated despite missing Kolo Muani."
-    ],
-    "sources": [
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tTEMwOW9pUTNkMW1nYnBTaW1lSnIzai1GQ2VXZWpXUkxIVmVSRW9BTVZ4MUNabGR2UndOdTI1TEtPdklUU2VXM0lqMWJQOGc?oc=5",
-     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd1ZPcW1YYW9HMmo2YXR4T2pXQ1dVSVhYZDlvOFd4MXlaZFcwQWt5VzdOd19aYU51N0hCcEpkZlNwZzlpMnZSWmZNcjRCS1VxUGt5YVlIM200c05vblZYOUhTcy0zSGFyTVhYMkoxWWtoR1NCeUYzUHhOR1g0Q000eUZ2VktlSy1rVF9BRmpNOU4wNEVUNi1hVDlfS1k5X2ZSc0wtb25RdzktdlVXWFc2WGQzdFFBc1A4?oc=5",
-     "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVnlUMC1GdHZnRnNSQTNnUzRRSFp6TXNNVkJsQ0gtR2Vta0xBbGVMdjltX3VxaDhKdjFfSmVmOGNvRThIS082QlRCZUhHZ2dUZExudjdZVnNUMnpCbkJzeGZDelB6ekM3eVp4OVdlMnp1X0Rjc0RwZExQTmxZUkhWS1BGR01MVXlCenZuVUZOaTZuOHVWZG5ZWg?oc=5",
-     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRnNQajZpZ2F5UDZGVW9OUER6dDN0aUlXbmtZX2ZlY0VZc193MkNLbWtuZDJ4Y1EzaTNoLTBlbFM0MFUtMzh4TmdWNXpXcmRzQ2ktZU5JREMxd1NhQXhEV2NzMmVNbHZvTjRxYnF2S0E4QkY0RGkycmNRLVpuQ3pmMl92bFNJczhpeFJ4Ykx5eEZlbWoxR3FZSg?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HYmpUN2phRElqQ2VsaVJrTUNKbVdTMnR0RWdmbzVBV3VjQ0VBX2daUGM4dlZ0cVdTU1BKbGFKeEZPMTItMFpzYUtlSlAxVlU?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YeVVHZTZJRUNuUmY3ZmdoWE02d0VNQ2xobklRMkJHNUZ1QWk0R0NsV2xHSFZXU21peWVGTDlFWGxDWGUyUnFub3dENGFsYm8?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9uX3Qya1VkY0hxTFdyTVd6UnA1SVc5d1hvQjRhal9oSjA4dFhRejlxc0J1MW4wdlZoX0NrM2pNQ2dpbWdqTXZmb2NiV0FndkE?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBuM21RZU9ueUJKYTB5YzV5cjQxQTlsbDJoeUdSTWVYZjRVWkl1WHo1V2dzMjhZNWVqc25VQnIwWURIT0hBTkFFWXlpcHV1ZHM?oc=5",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE50b3hPYUVoM1Z0bV9KVEtjU0hzSDMxdXVxcllGZ19WQi10VjV5YXpqbk1nVDBJRm5rVE5jYXJUOGFkWXo1enFYcGlMbjlzMUU?oc=5"
-    ],
-    "model": "openai/gpt-oss-120b",
-    "decision": "BET",
-    "no_bet_reason": ""
-   }
-  },
-  {
-   "id": "3687b7421ae896a7d4f204ac3a424207",
-   "sport": "Football",
-   "league": "EPL",
-   "match": "Hull City vs Tottenham Hotspur",
-   "start": "2026-12-15 01:30",
-   "probs": {
-    "Hull City": 0.2119,
-    "Draw": 0.2598,
-    "Tottenham Hotspur": 0.5283
-   },
-   "offered": {
-    "Hull City": 4.9,
-    "Draw": 3.85,
-    "Tottenham Hotspur": 1.87
-   },
-   "n_books": 24,
-   "bet": "B0183",
-   "pick": "Tottenham Hotspur",
-   "analysis": {
-    "pick": "Tottenham Hotspur",
-    "win_probability": 0.55,
-    "confidence": "Medium",
-    "summary": "Tottenham are the clear favorites despite a few injury concerns, while Hull are missing a large number of players. The balance of evidence points to a Tottenham win.",
-    "factors": {
-     "recent_form": "not found",
-     "home_away": "not found",
-     "head_to_head": "not found",
-     "injuries_suspensions": "Tottenham are missing four star players plus Xavi and Odobert due to injuries【3】. Hull have nine players set to miss the match【14】.",
-     "expected_lineup": "Tottenham's predicted 4-2-3-1 includes Senesi, Udogie and Bergvall, with Dominic Solanke omitted【6】【13】.",
-     "key_players": "not found",
-     "bench_rotation": "not found",
-     "context": "not found"
-    },
-    "risks": [
-     "Hull could exploit Tottenham's injury list and cause an upset, as some previews suggest a possible upset【15】.",
-     "Further late injuries or rotation could weaken Tottenham's attack."
-    ],
-    "sources": [
-     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc2pZT3VqTmJSamp1OGJlakxoVk5STFFEZ1FRem9KVmNuVXd6bWNodFJCcnBILVBRVDF1NDhBVXV1dGp5QjRpVHpOV0MzYTlsb2NBM0djX2dqWmR2QWk5QXBqQUNYc1BjTXg4NmRoaklzYmZQQVFHOEVaOFdmNjFUOW9CTlZyVVVGbFJqVEhUdHJuVXVaNDF3VmhIUzRPOThqeGRHaGRrWnQwUQ?oc=5",
-     "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSDdxQi1uMW9Pa2RQQnJoaS1XeU1BdENZTlhhaFRnRDc1MUZsRmUzSUxabjdXbUp3WERSQzBxZ3JicmFqWF94dFRpam12WGJWQlZ2b0dNVW92c2VkRFlEUlltNVlLZmluaklvY1Z6RXlVV2tpTlc0enZfZFJTaEJVT0N6NDdmbmx3azJ0QTg4bw?oc=5",
-     "https://news.google.com/rss/articles/CBMihgFBVV95cUxONEc0UjE0RWFaYjNDa250WUhlcy1rSzhHN3B1dFA5d2JuR25wZ3o1SVY3Q0N5NVBtY0x5QjktenRGYWZkOTY2UHliNXF0bDZNSGp3MlBENmZFeEFHT3VBdWdNYjNlRHVNMXJ1aldDM3FnWlJkRXhfMC1iZUE3U2w2QkJJRDVNZw?oc=5",
-     "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdUxsU01VWFFoZ0Eyb3FMRzgwbkstQ21qUVBkREFJQ1VVOFJkSl9JZExVSUIyWnE0R2x3bEZOQ3lSbWJsUUlyZ2lFdDViR2dyVDMxN3lCWDk4N1NuajBkb2loVEdLa19EZ1U3M3puLVNDVnlyRUR6aHZ3M3ppVWdOQkhTVmJra0xvd2RCelM0UHFPWlHSAZgBQVVfeXFMT0RBX29fcmkxM0JvVTdtX1EwbW14eUwwMUxrT1FSbEoxSkJiS2lGWkdWLW9SMC1HMnJ5MU40U2xaY09YTVkyX05pQVY0TlFUWmVPOHktektFem5HcTg4NUVhYjFPa2xfc2NRTm83U1JjZGdUVTl1V3dZcXB4Y0JFZFFOVzJZU2RVdFF1MlNPZmZJaUN4ZW9MZEk?oc=5",
-     "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeGl6TFhaenpYc1F3MzhGU1l3QW5mVEJFbU9la3ZMaVZrMjNhWERvOFIwMVI3U1RJY0xhc3VlQ0ozcWFCaUlWb0cySG9sc21pbTA0aU0xNmFUTDB2emo1NEZ0ejRpb2hDZndHdGZnOU5sSURrNnNfSVJtTWJOMG1PQzc2dGppYXBVLWNHSDkzcHFuVHRVVk94WQ?oc=5"
-    ],
-    "model": "openai/gpt-oss-120b",
-    "decision": "BET",
-    "no_bet_reason": ""
-   }
-  },
-  {
-   "id": "1d1a2c119065ac2e071edcbb245bed65",
-   "sport": "Football",
-   "league": "La Liga - Spain",
-   "match": "Espanyol vs Celta Vigo",
-   "start": "2026-12-15 01:30",
-   "probs": {
-    "Espanyol": 0.3698,
-    "Draw": 0.3001,
-    "Celta Vigo": 0.3301
-   },
-   "offered": {
-    "Espanyol": 2.68,
-    "Draw": 3.29,
-    "Celta Vigo": 3.05
-   },
-   "n_books": 21,
-   "bet": "B0184",
-   "pick": "Espanyol",
-   "analysis": {
-    "pick": "Espanyol",
-    "win_probability": 0.36,
+    "pick": "Bhutan",
+    "win_probability": 0.66,
     "confidence": "Low",
-    "summary": "Espanyol have a one‑match ban on defender Omar El Hilali, while Celta have recalled midfielder Miguel Román, giving them a slight boost. No clear recent‑form or head‑to‑head data is available, so the home advantage is the only modest edge, leading to a low‑confidence pick for Espanyol.",
+    "summary": "Bhutan are the home side and have a recent advantage, while Maldives suffered a heavy defeat to Nepal A in the same T20 series in Bhutan. With no injury news and limited data, Bhutan looks the more likely winner.",
     "factors": {
-     "recent_form": "not found",
-     "home_away": "not found",
-     "head_to_head": "not found",
-     "injuries_suspensions": "Espanyol missing Omar El Hilali (one‑match ban) [9]; Celta have recalled Miguel Román to the squad [14].",
-     "expected_lineup": "not found",
-     "key_players": "not found",
-     "bench_rotation": "not found",
-     "context": "not found"
+     "recent_form": "Maldives lost to Nepal A by 103 runs in the Bhutan T20 series (headline 3). Bhutan's recent results not found.",
+     "home_away": "Match is in Bhutan, giving them home advantage (headline 8). Maldives are away.",
+     "head_to_head": "No direct recent head‑to‑head data found.",
+     "injuries_suspensions": "Not found.",
+     "expected_lineup": "Not found.",
+     "key_players": "Not found.",
+     "bench_rotation": "Not found.",
+     "context": "Maldives appear out of form after a big loss; Bhutan are hosting and may have momentum from the series (headline 8)."
     },
     "risks": [
-     "Espanyol may be weakened without Hilali.",
-     "Celta could be stronger with Román returning.",
-     "Lack of recent form data makes the outcome uncertain."
+     "Lack of detailed recent performance data for Bhutan.",
+     "Potential undisclosed injuries or squad changes for either side."
     ],
     "sources": [
-     "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUWTEtalA3SmVSVDZKVXdQTzN3MFVTWjJ2V1pSQl9mbGNiRXlOXzF4eGZLOUVkd19pa0FPQ1luTjhoSWZYRzJ5OVJVZFBGejRRa2RqNlNwdnhHWmw0d2VvOEVmRQ?oc=5",
-     "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOENqWFpTMFhReGlDOHZFbTk4WWJFWDBHdHlORGU2OXI5UTg2MURTNDFrWkRyTVg5LUhjWi02VnlTbnNhRExMMHRSQmxaNmtVMERwNGYxMnMzUmtNTTVFN3kxcjllWTRYNHdlZXAyRkk5N2JGeU5HdVNkNlRILU51S1ExcnRROWRaYlBPT2dMVQ?oc=5",
-     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR245dkk2a1RxRWxNQVFFMl9zOVRuUHY3bGJCQ0ttd1IwNFE2a19sVXlaQy1YZFFUZlFubkFva25mM24tY0huM3VuMzVaUDE4RTZxdDc3OTVJcTFOYmtaRGxUdjFRdHA4bVBpY3BYcUpyaTVIX2NTeXdVUER2emZHeUdIRkFOcWh3Y2xNdXFnV191SkZkYkZxVFhkZmhSdVE?oc=5",
-     "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOFRMdlRLSTV2UjBsc05MTjIzWmdMU09hYzZpd2ZqZ19HeFpXWWZTUVdXSHNObVUxX0p0UTRSU2tfNVBGT0hHWkd3ejZkSGFEVzZiN0hxS1dKaWdSZHFjUFdtLTI2Q3FuVldLTHEwRHI0d2ZrSnIyM1lhU1NqRE5Tc3hESm01U1MxUUhReFVKbXZzM2Frb25WbFVDNGI?oc=5"
+     "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTnRtQVhSTW1zZnQ1ejJjd2xoc3RqSDRza0tpeUY2OEpUa0d0emREZkU4LXZJQ1JBREVUNmZtWmdsVUJjVzdTNTZ0cDU5b3h3cmNuNHRSeWt1dHNWM2RadUdBRVNncGxrdlZGcmlNMnk0WVl5MlVCR3BCcTRlbXlvOTVKN2cyX2pYd2pmQ1RhOA?oc=5",
+     "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdW55OUJuZmgyWndVWFVqS1JHb09vQktoUDdXMWZpVGlvXzJ3a1MwR0VuRFNpSmNJQTlWNTNfckdYQlo3d3p3YXkwcEZmZjFGc054VHkwZE1QUFVwbGt2RVFMa3Y2ZHVlSUl6amp3Z0s2RFVIaWgxSTEya3g1c0RMU250QlVDM0xFQklSZUl5TzFISmFjVkRVVFNtaGJieXk4TlB1VlBPNlhEZFAxdXZSNU1tdkN1cDA?oc=5"
     ],
     "model": "openai/gpt-oss-120b",
     "decision": "BET",
