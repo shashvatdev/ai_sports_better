@@ -7584,10 +7584,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 23 bookmakers gives Bayer Leverkusen a 51% chance, the most likely result. Odds 1.94 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-14 08:09",
+   "score": "Werder Bremen 0 - 3 Bayer Leverkusen",
+   "pnl": 9.51
   },
   {
    "id": "B0176",
@@ -7611,10 +7611,10 @@
    "confidence": "Low",
    "reason": "Bookmakers' favourite: a consensus of 25 bookmakers gives Manchester United a 45% chance, the most likely result. Odds 2.24 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-14 08:09",
+   "score": "Crystal Palace 2 - 1 Manchester United",
+   "pnl": -4.96
   },
   {
    "id": "B0177",
@@ -7638,10 +7638,10 @@
    "confidence": "High",
    "reason": "Bookmakers' favourite: a consensus of 21 bookmakers gives Ajax a 71% chance, the most likely result. Odds 1.37 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-14 08:09",
+   "score": "Ajax 2 - 1 SC Cambuur",
+   "pnl": 5.45
   },
   {
    "id": "B0178",
@@ -7665,10 +7665,10 @@
    "confidence": "Low",
    "reason": "Bookmakers' favourite: a consensus of 25 bookmakers gives Napoli a 41% chance, the most likely result. Odds 2.40 (Matchbook).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-14 08:09",
+   "score": "Napoli 1 - 1 AC Milan",
+   "pnl": -4.76
   },
   {
    "id": "B0179",
@@ -7692,10 +7692,10 @@
    "confidence": "Low",
    "reason": "Bookmakers' favourite: a consensus of 22 bookmakers gives Lyon a 44% chance, the most likely result. Odds 2.24 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2026-12-14 08:09",
+   "score": "Lyon 1 - 2 Marseille",
+   "pnl": -4.71
   },
   {
    "id": "B0180",
@@ -7719,10 +7719,10 @@
    "confidence": "High",
    "reason": "Bookmakers' favourite: a consensus of 21 bookmakers gives Real Madrid a 85% chance, the most likely result. Odds 1.15 (Marathon Bet).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2026-12-14 08:09",
+   "score": "Real Madrid 5 - 0 CA Osasuna",
+   "pnl": 2.1
   },
   {
    "id": "B0181",
@@ -7957,6 +7957,15 @@
   }
  ],
  "runs": [
+  {
+   "time": "2026-12-14 08:09",
+   "kind": "results",
+   "settled": 6,
+   "new_bets": 0,
+   "balance": 771.53,
+   "credits_remaining": 96,
+   "note": ""
+  },
   {
    "time": "2026-12-14 01:49",
    "kind": "picks",
