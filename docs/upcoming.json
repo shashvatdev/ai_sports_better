@@ -1,57 +1,6 @@
 {
- "generated": "2026-12-16 07:00",
+ "generated": "2026-12-16 21:47",
  "picker": "groq",
- "credits_remaining": 64,
- "matches": [
-  {
-   "id": "f634659a8482c7a86b5992094aa8f381",
-   "sport": "Cricket",
-   "league": "One Day Internationals",
-   "match": "India vs Sri Lanka",
-   "start": "2026-12-16 14:00",
-   "probs": {
-    "India": 0.7326,
-    "Sri Lanka": 0.2674
-   },
-   "offered": {
-    "India": 1.3,
-    "Sri Lanka": 3.55
-   },
-   "n_books": 5,
-   "bet": "B0186",
-   "pick": "India",
-   "analysis": {
-    "pick": "India",
-    "win_probability": 0.68,
-    "confidence": "Medium",
-    "summary": "India are heavy favourites at home and have a stronger overall record, but Sri Lanka showed they can chase big totals recently. The balance of evidence still points to an Indian win.",
-    "factors": {
-     "recent_form": "Sri Lanka sealed a record chase against India in the first ODI of this series (13 Dec) and pulled off one of the biggest chases (14 Dec) – showing strong recent batting form. India's recent form not detailed in the headlines.",
-     "home_away": "Match is in Visakhapatnam, India; home advantage for India (no specific home record cited).",
-     "head_to_head": "India have traditionally dominated the head‑to‑head, but the most recent encounter saw Sri Lanka chase a record total (13 Dec) and win (14 Dec).",
-     "injuries_suspensions": "Shreyas Iyer dropped for the first ODI; Ishan Kishan promoted to No. 4 (12 Dec). No other injury or suspension reported.",
-     "expected_lineup": "Probable playing XI released (13 Dec) with Ishan Kishan at No. 4; predicted XIs also published (12 Dec).",
-     "key_players": "Ishan Kishan expected to bat higher up the order for India; Sri Lanka’s chase suggests their top order is in form, though specific names not listed.",
-     "bench_rotation": "not found",
-     "context": "Teams meet after a two‑year gap with both eyeing World Cup preparation (12 Dec). The series is part of Sri Lanka’s tour of India (15 Dec prediction article)."
-    },
-    "risks": [
-     "Sri Lanka’s recent record‑chase momentum could make the chase easier than expected.",
-     "Potential undisclosed injuries or last‑minute changes to India’s line‑up."
-    ],
-    "sources": [
-     "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR21zRTY1a19MeUk2aXhnTnJhWm5QODhZMzBzUGllX3NWU0Q5ai1ENHVqa0FRc0ozcFo4YzdMRnBfcEo1eFowM2FiZU5JMnllY2QzQUVPRl83bm1SLUpvcENxTl92STdMWVRxMnRWMkJ1N1ZMU2dYcDAyRzlKdl9fSUZaeG5LUzFuZk4yS0JnVG0?oc=5",
-     "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWGQwZ1NUd2d3UjlNSkdwdHVjTE5qVHg2bEpfVFczY2ltYUFsQzFXZHJwbkFzSGtHeEpuZWZqXzRxS1ZwTHZaQkFfNUw4N2swdG5sLW1rQVUwVlJlSDNOdU81LU5WRlpuLWF4YV9iY1dURGJfQjljX24tWFk5RlVRcTkyV3d1WnhxekN5X0tEYUV4UlhDaUR0M2dZOURiOWRnVmpqRVU4RmFUNy1ESnNRQ3ZqNGpnUQ?oc=5",
-     "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVjk3eE5XLWFGeFJpVzNjTUhMcFpBRGdVMTVfemI1OG03WEJrYnhmaW54MlBsSXd2bF9EZlFmOUJYWGtXZWNaZ3hiV0tyQ3VGTG9LZFF3bXc1M3VRWlN1WjhRQm5zUUFqZ2xxSVZBTWIwY09JQXNrMHFOZXQwdFZmR1dLQ3NRUQ?oc=5",
-     "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWG9uUUlVN3FoNEs4WW85QUNOZ0diczRHTFM1bk9PZzRzTVlDVExkd3I5SVBZNnFrcDZXbTZLXzVnSF95aUt1MzFMTmVXb1RvUjN5WWRKWmItZFZIR0FWTzQyNzJ6NjFLekVOdnRibU80UXM3aG1ncXF6OEF0TGlKd3F0aXdlTXJIWWgyTU9wNjJyQmdRdXd4cGUzSGlwUFhDZTZEckphRFNfUmhCbnZteW5TM19XZy1LRUk1N3F1V184S0FrMGxHdzFPbENhdw?oc=5",
-     "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPVnJzUW5PY04xamQ4RFQ3WjBqbV9tUjBpSjZFUWhvUmxkZ3FNOHpfVTN5TnpxS3puNU1qS0xGbHJWLVJ2a09SZUR1OHpsamhCVnpqZ1AtY182ZmU0WjBwVWNZaGhLSzRmekwzUWhzN091aWl5N0xuaHRmTi0zbG82NWY0bVNMX25GSG9CeHBRTi0xRE13RjhGWnlrS2o4LXc1MmZuY0JfUjZFWE5VSnRvNlAxU3lrTVRBeHFaZEhMWi1pQndOMlJ2MUVJQlFtNjNKaTd1WGU3OXFydlZCdWFJMGZibGZHRmV4emVJNDgzd3pOUGhKV1BrakFZRdIBgAJBVV95cUxNeEY5akRpUVItNDI5cnQ5VlEwbTd5RUNFSzVaV2VHcnVPSDhreWxEYlhtZi1OY2VTeXZPYnUteFBGemN2Sy1LZVFOSzEzMUZndzI3MGtmbzJLSlZjUHFNLTdMWkFMbmhHMFM1dlVxdTV4N0UxNXJUYjBMeDV6TzBteS1nZmQ2TldTRFJnN0hubHk1c2E4SVlLRDViemFEeXRqMVBENll4MndqRTVRd19wSW5NVjBHMWt1ckdxR05EWkRCeXhJREJyRlFCRGV4Z3BUUkRNc1A3dTM0V00zbjFTR3NGcWRNN3c4QTA0LUJDUHNaZlVSZmZNNlZlQ0pZREpt?oc=5",
-     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeG5ub3J6ak4ya0VDVXNZa1NMQ0tWM0JQaUhNVmhBMGtGRFBpblZYcGh6N0NYVjM2dDV4aEZBVkNZZ1lRUUp1cEhnSGlQeDVLbWh4cEhUWVlkUnIzUDl0N1BLTFVmX05reTViYWtzTFI2WGxRcG02bXNDekxBYkd1M1g1TFBRUVFPdFhNUUVJOTFlLVdkc2NTdHlwT196OVN0NkhoTDZPa2ZqSkJVV3dFdXlONUlvYmYyYWs2Z0YtenlwbWFtTnVkX3h1azMxYjhFNDhPRHFWTjlfMEXSAewBQVVfeXFMTlhNOUtKS1RfM3A5aGM1QVBnMGUxZy1pczdOWjdOd0ZOay1UaE1WMmdMR2xTU2ZTQWtfUEx2STZaZWxYeFNqT2lwY0ZaMkZ3czFySVBqSDV4WGp1NHlNLVV0LUJkWUNEME5adndWQmltQ3RISE94V0txVVNuQUxhbV85eEpyR3BnbkV5eHgxZ19iaElVZEw4WFdjck4wV284cGdwWTEwVzk4ZFFUUnZEWUdBMlF3UW1FWXFJbU5rMjRsYkRDSVVvZk9VTXphSkI5ZzFtNXI1bWlNLXYyQVNEb2J1TG8xU2FQNnY3RVc?oc=5",
-     "https://news.google.com/rss/articles/CBMinAJBVV95cUxOdzZsWlhibmhDTUIzcnByQ1NoazlIaUYyLS1pVkQ3NzFLdWtHQ3RRV0ZScjYxcW9hV0x0d3l1aUtGSGlkSUJtcTRZQWJXTDYyTE8zVkNaUmF6SGx6RkFZUjFZcFdNS0JMa3BnMmE3Nko3ZEFQZjVrSGxkMnZxTmxiRmdSZVFIQTZsRkVqWmRnYWJid1dJdnZxd2stTlhRTXVGbFNuOEpQY3ZuNkktaGlLdTIxRnJxMFMxTUh4MWE2NDdVZUJiN2xiTkZFTkJtNkxSNU93b05PRFVodnZ3eVRNVHJnNUF1enYwNEVpeFFIYnZQYmRSQWNPd0RVODBxWDJVblJEZ1NHZmp4bEhXRmRXX0FVVXRWSHhWOWJWU9IBogJBVV95cUxQcVlEdE5ZdEhJalNhNmRCTnptYW5TaUhZUUQ2Qm8tQnd2MmdqT0Vyc0JvdTFSakwzem9TYVp5M1NPeWpBOE9UYWVKdEhJckoxbVBLMml5R0Zxdy1BMHVmX0MxU1dvaTVqMlcza0g0eU5zU1ktME00YVgwek4yYXI5SVROSjlpSjdOa3ltRTFHTEd3ajZPXzAzSlhpTGd3WnBCZ1ZqSTJMbVVrR2VndjdvRVB3aVlFWTM2VDgwVTlfdzZaM0NlVGFDTWRmeDh4bi1aU0pLbm9Qb0FGdWxnQ0xZX2g3TDN5cVVYOXpoRVJzOUlpMGpsdzByZ0pEeEN5LTVXQS1Cank2V0Z5dmxPZ0hXdXYwdllfTVVnU3FISFM0Y2VZdw?oc=5"
-    ],
-    "model": "openai/gpt-oss-120b",
-    "decision": "BET",
-    "no_bet_reason": ""
-   }
-  }
- ]
+ "credits_remaining": 54,
+ "matches": []
 }
