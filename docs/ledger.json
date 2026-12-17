@@ -8065,9 +8065,79 @@
    "settled": null,
    "score": null,
    "pnl": null
+  },
+  {
+   "id": "B0187",
+   "match_id": "a59c135ff20f24b122d68dc19653f8b5",
+   "sport_key": "soccer_italy_serie_a",
+   "sport": "Football",
+   "league": "Serie A - Italy",
+   "match": "Frosinone vs Lazio",
+   "home": "Frosinone",
+   "away": "Lazio",
+   "commence_time": "2026-12-18T17:30:00Z",
+   "start": "2026-12-18 23:00",
+   "placed": "2026-12-17 17:23",
+   "pick": "Lazio",
+   "odds": 2.28,
+   "prob": 0.58,
+   "market_prob": 0.4316,
+   "edge": 0.3224,
+   "analysis": {
+    "pick": "Lazio",
+    "win_probability": 0.58,
+    "confidence": "Medium",
+    "summary": "Lazio are the clear favorites despite a few injury concerns and possible rotation of attacking players. Frosinone are missing striker Zaccagni with a knee issue and have no other clear advantage, while Lazio hold a superior head‑to‑head record and are expected to field a strong side.",
+    "factors": {
+     "recent_form": "not found",
+     "home_away": "not found",
+     "head_to_head": "Lazio have a better head‑to‑head record against Frosinone according to the BBC stats article.",
+     "injuries_suspensions": "Frosinone striker Zaccagni has knee swelling (Tu Futbolero). Lazio full‑back may miss the game (The Laziali).",
+     "expected_lineup": "Lazio likely to start their usual XI but Pinamonti and Pellegrini could be rested (The Laziali). Frosinone line‑up uncertain due to Zaccagni’s injury (Sports Mole, Yahoo Sports).",
+     "key_players": "not found",
+     "bench_rotation": "Lazio may rotate two attacking stars, Pinamonti and Pellegrini (The Laziali).",
+     "context": "not found"
+    },
+    "risks": [
+     "Lazio could rest key attackers Pinamonti and Pellegrini.",
+     "Lazio full‑back injury may weaken the defence.",
+     "Frosinone missing striker Zaccagni reduces their attacking threat."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ3g1TTVSQWFhZmVCdHNJeFZ4UXNQZjdEQWNCQTcxaDMxYklWTm1kMFJhSk9MUl96U1I0TVFtdXlHc0hSM1dmQU4zVy0zU0JoMVljUDEtdFFZODl2MkU1TUFlNW9SbEx3YUhKV3hNTk15UzdqMzNZTXVhQ1NNLVNZcjJhUlVtTVU4UWUxalgxNzZvLXZRTHF0dXNGLThZR0h5MXoxaVhCYmFSdjk1bEtqUg?oc=5",
+     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jTWJFanowWWJIN0VYYzk5aWZ3WHZJeHhxVHNfRkN3X21jcTFiNU0tWG9xYVhNZXRPZGZlSXBzMVlCOHhqR1Y4ZjlRWU1acHY3eHUzN2diQUVBblRxb2g0XzloMA?oc=5",
+     "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYlJoUm5KVHpnWDJQWWpHVlhjRk1ZcTZpYzNPOE9ad1FsSV9NMXIxaUsybmxXZGhaTEFaRnBzRmFyY2NCTFVvOHdXT0hBLWVHWUFzTzdyRGphUk1MeTAtQW1YbGVCTDdMaWF2cUxTQWJjcUJCVEJ5V2RPaUtQX1BPZzZsX3FndHV4QlhZWHJGS1M?oc=5",
+     "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdUtzQ1AzbExHaWs4ZG5SYlRod1A2d0dRR1FFcjhseVhEdC0xUUJiUEg4c3lHSFhtTGhVTW9aS0gxSlFqSFV1ZUpCcEVpNEtSclliV050Y0RRWFh0WlYyZXhXU2VUWEdMNEJ0OW9DRUt6LXdsdzJ0MWhOMVVzUkd3am5MNlQ0cVdTZ0piOWFuTVA4ZHF6T3ljSFRxZ9IBoAFBVV95cUxNN0ZNNzB1UnNVNEhZc0V6SXd6SlhRZktHRGdrSTR4Vk5LaDMzd2JsLW55UlZHclZacUpRUXhZSHpDeUJaYjdrb1lKcDdQV0RxdHhlejdFaXFSN2FfTWk0VUVDX3Y5QzlwS3pmTVIxcElYMkg2Vjc4cG9jSUdEblB0Y1J2VHFmQ1BtSWpfYzNHeS0yR0NDRXg2bXZpeVQyekdV?oc=5",
+     "https://news.google.com/rss/articles/CBMingFBVV95cUxQM2s2dW4yMmhPWG5GVUZhcmN2Z21OMmIycjVhRWNWOEI4MkJwaGZrUU13Q2w2V2NoQVBzZUFSZnhsQ0d2U3RjWkY5RFdqZVFNeEx6SzRlM2dtRGFnTmtsZE55UEx3OHBtV2RSOHpVek5KYm9iSnJPS3Vsc2k3d2F5U0lDNmZiTEdvd2pLYjlVNmRVeFV0b1FaZ0FqR1NXUQ?oc=5",
+     "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd016clR1bHhQUHJ3LTdfQVNyeURWbU1lQXZIY2I3eS1ILUhZQXBzYjNScGNrRTVQMDFBNnR2Tmxja09NbS01Q1lIN2t4QnN6TmRpVl95cXdIY0sycmNnclpQUW5CQVp3bVNlOW9ScGVDd1VNbGhUY2p1NjVlNnExLWE1akNWQdIBiwFBVV95cUxOTndrWGRDVFByVlh6emFYTU9XV1loX3NzQ0dReUVnYzZ3Z0lSSnVpYlg1VGJCd0R5UGVJUGhNdmV0N094RXJqV082RF9vU3lsVFdHR0lWOTU1LW56aklPVTJCSGY0VDZCOXpseTVqMFlObm9fX0FuaDJEcVRQMEwyNFZsbXpkM0NJbC00?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   },
+   "stake": 14.05,
+   "confidence": "Medium",
+   "reason": "Lazio are the clear favorites despite a few injury concerns and possible rotation of attacking players. Frosinone are missing striker Zaccagni with a knee issue and have no other clear advantage, while Lazio hold a superior head‑to‑head record and are expected to field a strong side.",
+   "model": "groq",
+   "status": "pending",
+   "settled": null,
+   "score": null,
+   "pnl": null
   }
  ],
  "runs": [
+  {
+   "time": "2026-12-17 17:23",
+   "kind": "picks",
+   "settled": 0,
+   "new_bets": 1,
+   "balance": 751.0,
+   "matches_seen": 1,
+   "analysed": 1,
+   "credits_remaining": 38,
+   "picker": "groq",
+   "note": ""
+  },
   {
    "time": "2026-12-17 05:35",
    "kind": "results",
