@@ -7422,10 +7422,10 @@
    "confidence": "Medium",
    "reason": "South Africa enter the 2nd T20I on a winning streak, having swept the Tests and ODI series at home. Home conditions at Diamond Oval and recent all‑round performances from players like Stubbs and Qeshile give them a clear edge, while Bangladesh are looking for momentum but have struggled in the series so far.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-18 22:25",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0170",
@@ -9478,6 +9478,15 @@
   }
  ],
  "runs": [
+  {
+   "time": "2026-12-18 22:25",
+   "kind": "results",
+   "settled": 1,
+   "new_bets": 0,
+   "balance": 751.0,
+   "credits_remaining": 20,
+   "note": ""
+  },
   {
    "time": "2026-12-18 17:05",
    "kind": "picks",
