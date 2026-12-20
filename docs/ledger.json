@@ -8003,10 +8003,10 @@
    "confidence": "Low",
    "reason": "Bhutan are the home side and have a recent advantage, while Maldives suffered a heavy defeat to Nepal A in the same T20 series in Bhutan. With no injury news and limited data, Bhutan looks the more likely winner.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-20 16:36",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0186",
@@ -9478,6 +9478,18 @@
   }
  ],
  "runs": [
+  {
+   "time": "2026-12-20 16:36",
+   "kind": "picks",
+   "settled": 1,
+   "new_bets": 0,
+   "balance": 751.0,
+   "matches_seen": 0,
+   "analysed": 0,
+   "credits_remaining": 20,
+   "picker": "groq",
+   "note": "low API credits, settlement postponed; low API credits, odds skipped"
+  },
   {
    "time": "2026-12-20 02:49",
    "kind": "results",
