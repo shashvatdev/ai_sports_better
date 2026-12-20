@@ -9479,6 +9479,15 @@
  ],
  "runs": [
   {
+   "time": "2026-12-21 03:07",
+   "kind": "results",
+   "settled": 0,
+   "new_bets": 0,
+   "balance": 751.0,
+   "credits_remaining": 20,
+   "note": "low API credits, settlement postponed"
+  },
+  {
    "time": "2026-12-20 21:50",
    "kind": "results",
    "settled": 0,
