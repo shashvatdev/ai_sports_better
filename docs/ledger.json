@@ -8061,10 +8061,10 @@
    "confidence": "Medium",
    "reason": "India are heavy favourites at home and have a stronger overall record, but Sri Lanka showed they can chase big totals recently. The balance of evidence still points to an Indian win.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-21 18:59",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0187",
@@ -9478,6 +9478,18 @@
   }
  ],
  "runs": [
+  {
+   "time": "2026-12-21 18:59",
+   "kind": "picks",
+   "settled": 1,
+   "new_bets": 0,
+   "balance": 751.0,
+   "matches_seen": 0,
+   "analysed": 0,
+   "credits_remaining": 20,
+   "picker": "groq",
+   "note": "low API credits, settlement postponed; low API credits, odds skipped"
+  },
   {
    "time": "2026-12-21 03:07",
    "kind": "results",
