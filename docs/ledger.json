@@ -9479,6 +9479,18 @@
  ],
  "runs": [
   {
+   "time": "2026-12-22 18:26",
+   "kind": "picks",
+   "settled": 0,
+   "new_bets": 0,
+   "balance": 751.0,
+   "matches_seen": 0,
+   "analysed": 0,
+   "credits_remaining": 20,
+   "picker": "groq",
+   "note": "low API credits, settlement postponed; low API credits, odds skipped"
+  },
+  {
    "time": "2026-12-22 06:07",
    "kind": "results",
    "settled": 0,
