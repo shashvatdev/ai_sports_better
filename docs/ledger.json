@@ -8174,10 +8174,10 @@
    "confidence": "Medium",
    "reason": "Both clubs are fighting relegation, but Telstar have home advantage and Willem II are missing six players. The limited evidence points to Telstar being the slightly more likely winner.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 04:27",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0189",
@@ -8235,10 +8235,10 @@
    "confidence": "High",
    "reason": "Bayern Munich are dominant at home, in good recent form and enjoy a strong head‑to‑head record against Werder Bremen. Despite a few injury concerns, their key attackers are fit and the club needs the points for the title race, making a Bayern win the most probable outcome.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 04:27",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0190",
@@ -8294,10 +8294,10 @@
    "confidence": "Medium",
    "reason": "Inter are historically dominant over Lecce, have a strong predicted lineup with returning defenders, and are motivated to end a winless run, making them the most likely winner despite a leaky defence.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 04:27",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0191",
@@ -8352,10 +8352,10 @@
    "confidence": "Medium",
    "reason": "All available headlines point to West Brom being favoured, especially the Squawka tip that they should break Sheffield United's draw habit. No concrete data on form, injuries or line‑ups was found, so the estimate relies on the general consensus rather than hard stats.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 04:27",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0192",
@@ -9478,6 +9478,15 @@
   }
  ],
  "runs": [
+  {
+   "time": "2026-12-24 04:27",
+   "kind": "results",
+   "settled": 4,
+   "new_bets": 0,
+   "balance": 751.0,
+   "credits_remaining": 20,
+   "note": "low API credits, settlement postponed"
+  },
   {
    "time": "2026-12-23 23:43",
    "kind": "results",
