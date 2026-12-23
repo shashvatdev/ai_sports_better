@@ -8119,10 +8119,10 @@
    "confidence": "Medium",
    "reason": "Lazio are the clear favorites despite a few injury concerns and possible rotation of attacking players. Frosinone are missing striker Zaccagni with a knee issue and have no other clear advantage, while Lazio hold a superior head‑to‑head record and are expected to field a strong side.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-23 23:43",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0188",
@@ -9478,6 +9478,15 @@
   }
  ],
  "runs": [
+  {
+   "time": "2026-12-23 23:43",
+   "kind": "results",
+   "settled": 1,
+   "new_bets": 0,
+   "balance": 751.0,
+   "credits_remaining": 20,
+   "note": "low API credits, settlement postponed"
+  },
   {
    "time": "2026-12-23 18:09",
    "kind": "picks",
