@@ -8829,10 +8829,10 @@
    "confidence": "Medium",
    "reason": "Sevilla are strong favorites at home against a lower-tier opponent (Racing Santander), despite missing key players Peque and Isaac Romero. The bookmaker consensus of 62% aligns with a high probability of a home win, though the absence of midfielders slightly reduces the margin of safety.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 23:25",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0200",
@@ -8891,10 +8891,10 @@
    "confidence": "Medium",
    "reason": "Sassuolo are strong at home in the Emilian derby, while Parma's recent away form is poor. Sassuolo's home advantage and superior squad depth make them the clear favorites to take the three points.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 23:25",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0201",
@@ -8951,10 +8951,10 @@
    "confidence": "Medium",
    "reason": "Mainz are in poor form (1-4 loss to Freiburg) but hold a significant home advantage against a Köln side missing key players. Köln's recent 4-1 win over Leipzig was boosted by Mikey Moore, who is now doubtful due to a thigh injury, and captain Marvin Schwäbe is out with a fractured spine. Mainz's home record and Köln's defensive vulnerabilities suggest a home win is the most probable outcome despite Mainz's current slump.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 23:25",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0202",
@@ -9012,10 +9012,10 @@
    "confidence": "Medium",
    "reason": "Augsburg are strong favorites at home against a struggling Paderborn side. Despite missing key players like Hansen and Gouweleeuw, Augsburg's squad depth and home advantage give them a clear edge over a Paderborn team that has shown vulnerability on the road.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 23:25",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0203",
@@ -9039,10 +9039,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 23 bookmakers gives Bayer Leverkusen a 65% chance, the most likely result. Odds 1.50 (1xBet).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 23:25",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0204",
@@ -9066,10 +9066,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 23 bookmakers gives Elversberg a 54% chance, the most likely result. Odds 1.82 (GTbets).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 23:25",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0205",
@@ -9093,10 +9093,10 @@
    "confidence": "High",
    "reason": "Bookmakers' favourite: a consensus of 25 bookmakers gives Bournemouth a 69% chance, the most likely result. Odds 1.43 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 23:25",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0206",
@@ -9120,10 +9120,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 25 bookmakers gives Leeds United a 53% chance, the most likely result. Odds 1.87 (1xBet).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 23:25",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0207",
@@ -9147,10 +9147,10 @@
    "confidence": "High",
    "reason": "Bookmakers' favourite: a consensus of 25 bookmakers gives Manchester City a 77% chance, the most likely result. Odds 1.27 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 23:25",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0208",
@@ -9174,10 +9174,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 22 bookmakers gives Southampton a 58% chance, the most likely result. Odds 1.68 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 23:25",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0209",
@@ -9201,10 +9201,10 @@
    "confidence": "Low",
    "reason": "Bookmakers' favourite: a consensus of 22 bookmakers gives Burnley a 37% chance, the most likely result. Odds 2.74 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 23:25",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0210",
@@ -9228,10 +9228,10 @@
    "confidence": "Low",
    "reason": "Bookmakers' favourite: a consensus of 22 bookmakers gives Derby County a 41% chance, the most likely result. Odds 2.42 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 23:25",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0211",
@@ -9255,10 +9255,10 @@
    "confidence": "High",
    "reason": "Bookmakers' favourite: a consensus of 22 bookmakers gives Middlesbrough a 66% chance, the most likely result. Odds 1.46 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 23:25",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0212",
@@ -9282,10 +9282,10 @@
    "confidence": "Low",
    "reason": "Bookmakers' favourite: a consensus of 22 bookmakers gives Wolverhampton Wanderers a 43% chance, the most likely result. Odds 2.32 (Matchbook).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 23:25",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0213",
@@ -9309,10 +9309,10 @@
    "confidence": "Low",
    "reason": "Bookmakers' favourite: a consensus of 22 bookmakers gives Wrexham AFC a 41% chance, the most likely result. Odds 2.38 (LeoVegas (SE)).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 23:25",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0214",
@@ -9336,10 +9336,10 @@
    "confidence": "Low",
    "reason": "Bookmakers' favourite: a consensus of 21 bookmakers gives Valencia a 44% chance, the most likely result. Odds 2.28 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 23:25",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0215",
@@ -9363,10 +9363,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 21 bookmakers gives AZ Alkmaar a 53% chance, the most likely result. Odds 1.80 (Unibet (NL)).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 23:25",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0216",
@@ -9390,10 +9390,10 @@
    "confidence": "Low",
    "reason": "Bookmakers' favourite: a consensus of 25 bookmakers gives AC Milan a 37% chance, the most likely result. Odds 2.70 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 23:25",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0217",
@@ -9417,10 +9417,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 25 bookmakers gives Liverpool a 51% chance, the most likely result. Odds 1.92 (Matchbook).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 23:25",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0218",
@@ -9444,10 +9444,10 @@
    "confidence": "Low",
    "reason": "Bookmakers' favourite: a consensus of 21 bookmakers gives Villarreal a 43% chance, the most likely result. Odds 2.31 (Marathon Bet).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 23:25",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0219",
@@ -9471,13 +9471,22 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 23 bookmakers gives RB Leipzig a 47% chance, the most likely result. Odds 2.06 (Unibet (NL)).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 23:25",
+   "score": "no result found",
+   "pnl": 0.0
   }
  ],
  "runs": [
+  {
+   "time": "2026-12-24 23:25",
+   "kind": "results",
+   "settled": 21,
+   "new_bets": 0,
+   "balance": 751.0,
+   "credits_remaining": 18,
+   "note": "low API credits, settlement postponed"
+  },
   {
    "time": "2026-12-24 18:16",
    "kind": "picks",
