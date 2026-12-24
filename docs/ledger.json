@@ -8412,10 +8412,10 @@
    "confidence": "High",
    "reason": "India are the overwhelming favorites to win the 3rd ODI in Visakhapatnam, having already won the series 2-0. They are playing at home, where they have a strong record, and Sri Lanka are struggling to compete against India's depth and bowling attack.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 18:16",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0193",
@@ -8470,10 +8470,10 @@
    "confidence": "Medium",
    "reason": "Brentford are in strong form, aiming for a sixth consecutive unbeaten league match, while Newcastle United are struggling with injuries and a recent dip in form. The home advantage and Brentford's current momentum make them the slight favorites to secure a win.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 18:16",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0194",
@@ -8532,10 +8532,10 @@
    "confidence": "Medium",
    "reason": "West Ham are the stronger side on paper and have the division's top attack, but they are in a relegation battle and have struggled away recently. Birmingham are at home and motivated by their promotion push, but West Ham's superior squad depth and attacking threat give them the edge in a tight game.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 18:16",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0195",
@@ -8594,10 +8594,10 @@
    "confidence": "Medium",
    "reason": "Watford are at home and need a response after a recent 3-2 defeat, while Bolton are on a winning run but face a defensive shake-up. Watford's home advantage and need for points make them the slight favorites despite Bolton's current momentum.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 18:16",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0196",
@@ -8652,10 +8652,10 @@
    "confidence": "Low",
    "reason": "This is a tight, low-scoring Championship fixture between two mid-table sides. Recent form is mixed for both, with Bristol City struggling away from home and Cardiff City finding it hard to win on the road. The head-to-head record and the nature of the 'Severnside derby' suggest a cagey, defensive affair where a draw is highly probable.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 18:16",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0197",
@@ -8710,10 +8710,10 @@
    "confidence": "Medium",
    "reason": "Millwall are strong at home and have a significant psychological edge in this London derby, while Charlton are struggling with a poor away record and a long winless run against their neighbors.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 18:16",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0198",
@@ -8768,10 +8768,10 @@
    "confidence": "Medium",
    "reason": "Swansea City are strong favorites at home against a bottom-table Preston North End side that is struggling for form and likely facing a January transfer window overhaul. The bookmaker consensus heavily favors Swansea, and their home advantage combined with Preston's away struggles makes a home win the most probable outcome.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "void",
+   "settled": "2026-12-24 18:16",
+   "score": "no result found",
+   "pnl": 0.0
   },
   {
    "id": "B0199",
@@ -9478,6 +9478,18 @@
   }
  ],
  "runs": [
+  {
+   "time": "2026-12-24 18:16",
+   "kind": "picks",
+   "settled": 7,
+   "new_bets": 0,
+   "balance": 751.0,
+   "matches_seen": 0,
+   "analysed": 0,
+   "credits_remaining": 20,
+   "picker": "groq",
+   "note": "low API credits, settlement postponed; low API credits, odds skipped"
+  },
   {
    "time": "2026-12-24 04:27",
    "kind": "results",
