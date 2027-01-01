@@ -9530,10 +9530,10 @@
    "confidence": "Medium",
    "reason": "Birmingham City are slight favorites at home, despite recent confidence worries, while Portsmouth face a heavy injury list. The balance of home advantage and Portsmouth’s disrupted squad makes a Birmingham win the most likely single outcome.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2027-01-02 00:31",
+   "score": "Birmingham City 2 - 1 Portsmouth",
+   "pnl": 11.11
   },
   {
    "id": "B0221",
@@ -9588,10 +9588,10 @@
    "confidence": "Medium",
    "reason": "Derby are modest favorites at home, with better recent form and a solid home record, while Blackburn struggle away and have defensive issues. Injuries to both sides keep the match close, but Derby’s slight edge makes them the most likely winner.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2027-01-02 00:31",
+   "score": "Derby County 1 - 1 Blackburn Rovers",
+   "pnl": -14.72
   },
   {
    "id": "B0222",
@@ -9645,10 +9645,10 @@
    "confidence": "Medium",
    "reason": "Wrexham are the clear favorites. Bolton face injury problems (Luca Stephenson) and may be without their first‑choice goalkeeper, while Wrexham’s predicted XI looks intact despite recent goal‑scoring lapses. The balance of evidence points to a home win for Wrexham.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2027-01-02 00:31",
+   "score": "Wrexham AFC 1 - 2 Bolton Wanderers",
+   "pnl": -14.43
   },
   {
    "id": "B0223",
@@ -9706,10 +9706,10 @@
    "confidence": "Medium",
    "reason": "West Ham are in markedly better recent form, have a superior head‑to‑head record and are expected to field a strong XI, while Bristol City are missing key forward Bowen and have a modest home record. The balance of evidence points to West Ham as the most likely winner.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2027-01-02 00:31",
+   "score": "Bristol City 1 - 2 West Ham United",
+   "pnl": 9.19
   },
   {
    "id": "B0224",
@@ -9762,10 +9762,10 @@
    "confidence": "Medium",
    "reason": "Southampton are the clear favorites at home against a Cardiff side that has struggled away this season. While specific recent form and injury details are not available, the overall quality gap and home advantage suggest Southampton have the highest chance of winning.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2027-01-02 00:31",
+   "score": "Southampton 2 - 1 Cardiff City",
+   "pnl": 13.3
   },
   {
    "id": "B0225",
@@ -9821,10 +9821,10 @@
    "confidence": "Medium",
    "reason": "Swansea have the stronger home record, better recent form and a favourable head‑to‑head history against Charlton, making them the most likely winner.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2027-01-02 00:31",
+   "score": "Swansea City 3 - 1 Charlton Athletic",
+   "pnl": 10.32
   },
   {
    "id": "B0226",
@@ -9878,10 +9878,10 @@
    "confidence": "Medium",
    "reason": "Norwich are strong at home and have the edge in recent form and head‑to‑head, plus a key attacker (Gibbs) returns, making them the most likely winners.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2027-01-02 00:31",
+   "score": "Norwich City 3 - 0 Lincoln City",
+   "pnl": 9.18
   },
   {
    "id": "B0227",
@@ -9936,10 +9936,10 @@
    "confidence": "Medium",
    "reason": "Middlesbrough are clear favourites at home, with a stronger recent record and head‑to‑head advantage. Preston have shown a spark with a 6‑0 win over West Brom, but overall their form and away stats are weaker, making a Middlesbrough win the most likely outcome.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2027-01-02 00:31",
+   "score": "Middlesbrough 7 - 1 Preston North End",
+   "pnl": 4.82
   },
   {
    "id": "B0228",
@@ -9993,10 +9993,10 @@
    "confidence": "Medium",
    "reason": "The limited data available suggests Watford's games have been high-scoring recently, but there is no clear evidence of strong recent form for either side. Head‑to‑head and team news details are not available, while a Squawka preview (headline 18) explicitly predicts a QPR win. Given the bookmaker consensus favoring QPR (42%) and the specific prediction from a reputable analysis source, QPR appears the most likely outcome.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2027-01-02 00:31",
+   "score": "Watford 0 - 1 Queens Park Rangers",
+   "pnl": 16.36
   },
   {
    "id": "B0229",
@@ -10047,10 +10047,10 @@
    "confidence": "Medium",
    "reason": "West Brom are home but come off a 6-0 loss to Preston and have been described as 'battered', suggesting shaky form; however, as the higher‑rated side at home they remain the most likely to win despite the recent setback.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2027-01-02 00:31",
+   "score": "West Bromwich Albion 1 - 0 Stoke City",
+   "pnl": 15.02
   },
   {
    "id": "B0230",
@@ -10697,6 +10697,15 @@
   }
  ],
  "runs": [
+  {
+   "time": "2027-01-02 00:31",
+   "kind": "results",
+   "settled": 10,
+   "new_bets": 0,
+   "balance": 811.15,
+   "credits_remaining": 488,
+   "note": ""
+  },
   {
    "time": "2027-01-01 19:25",
    "kind": "picks",
