@@ -10101,10 +10101,10 @@
    "confidence": "Medium",
    "reason": "Sheffield United are clearly ahead in the league with a much better record (9‑9‑6) than Burnley (3‑11‑10). Burnley also face a massive injury list (16 out, 6 doubts) and are missing midfielder Josh Cullen, weakening their side at home. These factors make a Sheffield United win the most likely outcome.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2027-01-02 05:08",
+   "score": "Burnley 4 - 2 Sheffield United",
+   "pnl": -12.27
   },
   {
    "id": "B0231",
@@ -10161,10 +10161,10 @@
    "confidence": "Medium",
    "reason": "Leeds come into the match after a dominant 5‑0 win over Hull, while Everton were held to a goalless draw by Manchester City. Preview sources suggest Leeds will field a strong XI at home and Everton’s key striker is in good form, making a Leeds win the most probable single outcome.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2027-01-02 05:08",
+   "score": "Leeds United 3 - 1 Everton",
+   "pnl": 10.71
   },
   {
    "id": "B0232",
@@ -10697,6 +10697,15 @@
   }
  ],
  "runs": [
+  {
+   "time": "2027-01-02 05:08",
+   "kind": "results",
+   "settled": 2,
+   "new_bets": 0,
+   "balance": 809.59,
+   "credits_remaining": 484,
+   "note": ""
+  },
   {
    "time": "2027-01-02 00:31",
    "kind": "results",
