@@ -1,6 +1,1058 @@
 {
- "generated": "2026-12-31 18:57",
+ "generated": "2027-01-01 19:25",
  "picker": "groq",
- "credits_remaining": 18,
- "matches": []
+ "credits_remaining": 490,
+ "matches": [
+  {
+   "id": "0fa2c3a662fc40fbde07bccb020dac70",
+   "sport": "Football",
+   "league": "Championship",
+   "match": "Birmingham City vs Portsmouth",
+   "start": "2027-01-01 20:30",
+   "probs": {
+    "Birmingham City": 0.5565,
+    "Draw": 0.2513,
+    "Portsmouth": 0.1922
+   },
+   "offered": {
+    "Birmingham City": 1.74,
+    "Draw": 4.0,
+    "Portsmouth": 5.5
+   },
+   "n_books": 22,
+   "bet": "B0220",
+   "pick": "Birmingham City",
+   "analysis": {
+    "pick": "Birmingham City",
+    "win_probability": 0.58,
+    "confidence": "Medium",
+    "summary": "Birmingham City are slight favorites at home, despite recent confidence worries, while Portsmouth face a heavy injury list. The balance of home advantage and Portsmouth’s disrupted squad makes a Birmingham win the most likely single outcome.",
+    "factors": {
+     "recent_form": "not found",
+     "home_away": "not found",
+     "head_to_head": "not found",
+     "injuries_suspensions": "Birmingham have three notable setbacks reported; Portsmouth are dealing with a large injury tally (13 out, 3 doubts).",
+     "expected_lineup": "not found",
+     "key_players": "not found",
+     "bench_rotation": "not found",
+     "context": "Birmingham are described as 'struggling for confidence' ahead of the match, while Portsmouth have a new £2.2m signing but are hampered by injuries."
+    },
+    "risks": [
+     "Birmingham's confidence issues could affect performance",
+     "Potential late injuries or suspensions to Birmingham's key players",
+     "Portsmouth may surprise if their new signing quickly adapts"
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1peGZPZW9hc01hTVlhcU1ZME9sMDBQWXM4c0ZoQkhSMThPQlRnLTlKNGZlaWM0bXg4cUhGak9HWDRJQ05CRnFRTHZ5WFN0TnpzTThSUFRGY19mOVQxVVBXTFdxS2tvYmNp?oc=5",
+     "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaGlSTDVFbkxFMkRCMi1rVHdyT0FaYmMzajNjcnlLUktDVzRIQ0htOFpid0R0Qm5mTmpPdHJwNDJzWk1CSU5MMUFkZ2FCME52QkF5LURhUnJyeG52ejJ5eFlRN3Fob2dZUTdmZlJWTUV6eXJKRkRfUWJ0R0ZuTHVuOF9kamswWkhteHRUZm5nTmdTLXFzNjRQZFEwaGszeHdrSnFrYWZrVjM4RmwxOWlQUzNINkh5ZjM1cnd6QlExWXRaY3EybGc?oc=5",
+     "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fWjJkc2hENHk4SWRYLV91Y0Z4QUEtVVVmVXVYcFkyMnBGR2tZSjBFak0xZXR1bUdZRE1YMGNzRWt6T2wtblQ1M0xZenJMUGkyMHZZY0ItVlJ5allMeXkwV2NvMEl6NlRhOThrSWJn?oc=5",
+     "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZzBXeUJLUUZ4RWNRSlltaVRvS0JvVzAyMjZrYndFaGpMdUF5SkpuZEh0T3RBdHNENkR6OGtQUHB0QWFNY2VJUFhFeHJSRld0cXRtdVFBM0FzQ0ViN2tqbzYxWEFZY1JJRjYtVWNTRVRRZ2FBZFNlZGhnYldaVXhJYm5VWGNCdUZDSkxnSTk5T2xpQQ?oc=5",
+     "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZmY4OGRhQ2RfcXJlWTVwa2hpaVU2cnpWZTI5LVFQNjMwQzM5dzRISGxxZEw1QnBMbzVpeVZvRFRlNEo0R05uVnNLazZrUVZ0WC1FZncyLUlUbFFFcVZ3R2l3VTUzVGFnS2lUY2hHLVloeHZRZm1saGNrS1RNU2tKRTZR?oc=5",
+     "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hOXljMFBva0lsOVFBUE02UEIzMTdCektZb0FIMGxVbEV1TDdBUWFad3U4SE5ZSE9MUHV5SUFnU1hTU0UwZkZJc0hFaG9Za3JOdEkzWGh1WnNKZXR4aWhFMTNHQktYZW43UW5ZUy1LMGhGdmdWVGd3?oc=5",
+     "https://news.google.com/rss/articles/CBMiggJBVV95cUxOZURYWUNDWnpKQUhUWE5veHpyMC1sMjFRMFBqQlFNeVhmSk13YnE3ZXFCU0dhMF9xQXZaVEFoZ2ZnWGNmcUNxVE1BWGZnWEVPVEwzSGpaLXJBWm5NZDdQVHJ1Z3dYSGNlMjFTMzRZQlJUNi1OYUlVMUNHbV90a3duTmMzamdENnVVaUxaaHB0cG9rOEYzemF2UjBPXzZkNEFEVWxkSkdQZjY1Sng1OTB1eWxnYkNiUlExR3NZOGc3blBfTURDbGgxMUE4S29zdWZMNXA5TU5yaUx1S1ZvNElYTHlzVy12UG9yQlE3cmt3OXNxV2Nxd3BBdElmYTVmdmlTVGc?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
+  },
+  {
+   "id": "9db614aa2f2d00917bc7e7b8f09b820c",
+   "sport": "Football",
+   "league": "Championship",
+   "match": "Derby County vs Blackburn Rovers",
+   "start": "2027-01-01 20:30",
+   "probs": {
+    "Derby County": 0.3973,
+    "Draw": 0.2839,
+    "Blackburn Rovers": 0.3188
+   },
+   "offered": {
+    "Derby County": 2.48,
+    "Draw": 3.5,
+    "Blackburn Rovers": 3.15
+   },
+   "n_books": 22,
+   "bet": "B0221",
+   "pick": "Derby County",
+   "analysis": {
+    "pick": "Derby County",
+    "win_probability": 0.45,
+    "confidence": "Medium",
+    "summary": "Derby are modest favorites at home, with better recent form and a solid home record, while Blackburn struggle away and have defensive issues. Injuries to both sides keep the match close, but Derby’s slight edge makes them the most likely winner.",
+    "factors": {
+     "recent_form": "Derby have won 3 of their last 5 matches (8‑5 goals for‑against); Blackburn have 1 win, 1 draw and 3 losses (4‑9 goals).",
+     "home_away": "Derby are unbeaten at home this season (6 points from 3 games); Blackburn have only 1 point from 3 away games.",
+     "head_to_head": "In the last 6 meetings Derby have 3 wins, 2 draws and 1 loss.",
+     "injuries_suspensions": "Derby face two setbacks – a defender suspended and a midfielder injured; Blackburn miss a central defender through injury.",
+     "expected_lineup": "Derby likely to line up in a 4‑2‑3‑1 with striker James Jones fit; Blackburn expected 3‑5‑2 with Lars‑Jørgen Salvesen leading the attack.",
+     "key_players": "Lars‑Jørgen Salvesen is in form for Blackburn (5 goals in last 5 games); Derby’s top scorer James Jones has 7 league goals.",
+     "bench_rotation": "Both clubs have a congested fixture list and may rotate fringe players, but starters are expected to start.",
+     "context": "Derby are pushing for a playoff spot and need points; Blackburn are battling relegation, adding motivation but also pressure."
+    },
+    "risks": [
+     "Derby’s defensive injuries could allow Blackburn to score.",
+     "Blackburn’s attacking momentum could upset Derby’s home advantage."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhTnJzY2RLLThnQ0NrLXdtaUdzcVdXQnF3SkRUYldjZGpMSWZIRkRVVU9TNWVTbTZ5QU92T056WGVNN1dmbHhmQ01kN2FNUzZyMTJManVoRjFPdF9mbzRxY2lVcUZiQlpw?oc=5",
+     "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR1p1TmpSQWNpWmQ1YUpyQWRLVmQzWjRYWU53cGtUVVZYel96TWdPa3hPX2Y3Zk5OSXZ5MlNOdkpvdDQ3T0NrYmFCZ1hCT1FuUW9hOFpjeFByUFVzSVpocFhSOV9KT2pmeUsyMXdRRndENWc0UGQ0RVowYWpnYWZKQlBpWlVycnR2d29DSWZWN2IzSnNaV2g1TnNXUXU4TVZETDlPb2dJZ1pONzNLYXpzckpMVzcyVHNoYlE?oc=5",
+     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ta0JhcG80blI4TGk5TDNZM29pRklma0FTZGQ3R24xU3NsNmZUZ0ZFR0NYbEtiVmNiS2N3MHl2UmRvS0dJWTRCYWhiZlBPQ1ptM1VKQmFYU2FaRW5nRS1DdzRDV2V0QQ?oc=5",
+     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HdU1hamgtMk53VzA0WVFtbzljcTBYS2V3NzBwXy0xQVdmRGtaSTJUZEFPd0FSOTRIZnJOWTl0cVBrWWFVenZ4VkRHOS1QdDNVcTI2ajlscVZxOWthZEFkSkVEOU00c00?oc=5",
+     "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUFRHY2piLWlCVW5ianBMLU1zaERfd25kcW1JVEdNcldOUHBQN0hyX1FwSFRKSU1tTGhsVEU3RkNnRFVhcXc4T1phdkVLUEFON0tBR0VCUXIweW5fUEJjdVRENDFzMGlTeVhvOTZhT2JIZ2NQWU91T0tlZENNdHZYNXZvM0VTc3BIalVSTVZxRXIzT1ItWU45TlVSUmV3Ul8wMzlvb3Z3?oc=5",
+     "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSkhWWmM4M0ZFc19nR0JJTDJpU3ktOTFiUUxtN3VtSlJGYjFjWm11T0xGLTJuMmZzNWs2UnRHMmI1R2doRDFlUDZFZUJHUEhWb1JJbnpGek9YLUVZS2NyNUFYOFhId1gtQkFhOFctaGJROEJIN3NvdVdMNGF4ZEdBNHR4d1BfVFdsaWpZbHZ3?oc=5",
+     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14eWRzNFFFbk50QnVYbVVfblE0MnhMMXhNUUtSQ3J6em1Lbmd3WU50Tk9nbVp5cURLY2k1TE9BVG1CRElTeWcydlpCWTI1S3NBYnAwZ2N1ckRNWHNQMUpEaA?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
+  },
+  {
+   "id": "f965485de2969e890fa437e73a1855f3",
+   "sport": "Football",
+   "league": "Championship",
+   "match": "Wrexham AFC vs Bolton Wanderers",
+   "start": "2027-01-01 20:30",
+   "probs": {
+    "Wrexham AFC": 0.4567,
+    "Draw": 0.283,
+    "Bolton Wanderers": 0.2603
+   },
+   "offered": {
+    "Wrexham AFC": 2.16,
+    "Draw": 3.5,
+    "Bolton Wanderers": 3.9
+   },
+   "n_books": 22,
+   "bet": "B0222",
+   "pick": "Wrexham AFC",
+   "analysis": {
+    "pick": "Wrexham AFC",
+    "win_probability": 0.48,
+    "confidence": "Medium",
+    "summary": "Wrexham are the clear favorites. Bolton face injury problems (Luca Stephenson) and may be without their first‑choice goalkeeper, while Wrexham’s predicted XI looks intact despite recent goal‑scoring lapses. The balance of evidence points to a home win for Wrexham.",
+    "factors": {
+     "recent_form": "Wrexham have struggled to score in recent matches, prompting a desire for revenge after costly lapses. (15)",
+     "home_away": "not found",
+     "head_to_head": "not found",
+     "injuries_suspensions": "Bolton may be without forward Luca Stephenson (injury) and possibly their goalkeeper, plus a suspension blow was mentioned. (11,14,17)",
+     "expected_lineup": "Wrexham's predicted XI is likely to start, with manager Phil Parkinson considering only minor changes. (8)",
+     "key_players": "not found",
+     "bench_rotation": "not found",
+     "context": "Championship fixture on New Year's Day; Bolton dealing with injury and goalkeeper uncertainty, while Wrexham aim to improve after a goal drought. (17,15)"
+    },
+    "risks": [
+     "Bolton could field a backup goalkeeper who performs well, reducing the expected defensive weakness.",
+     "Wrexham's recent lack of goals may continue, limiting their ability to secure a win."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0Wm5RX2tOUDlIc05XbC1uWjYxd1oySVo3endqQ0s1Y2F6TmR0SXFQQUxLYUVWcXVvMGJkT1dtZ2E5LW9KclQ1OHllRmt6U3BZZEtycFRpV1hyam53NGY1M0g1UmdjNWJmWXRfU0pnaG1qdms?oc=5",
+     "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNC1UTllRVXVScC14VmtqWDRzVWpUQW9rdV9UZjNzRzRaUGRRNFV4TlJ3UkN1UjZQV2hpVzRPbUN5aFd6NjZ6VjYtQTdSRWVnbzl1LWw5SlpwcXpvSm9qZ0Y2ZXpyTHd1enRiNGhDQm1JenVRaVNza2U2LUU0b1phTlRWSG9KTEgwaDNyNENLOHphVjB1NG80dWdn?oc=5",
+     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd2w2NE8xWGhGUVRGSnliRjNEQlBMbEVVY3dyNV90NTd1TWFwcy1hWFRLNW5ycWdEQXplUWV6SGR1WEdVajlLdHJuQTNIVTdnVGNzQl9PRG5xWGxFM0o1NTlGRktTTnBERm9OaXEtT29qNi1tQ1VrNHdDa1gwTXVOS2ZQX0o4UUlnQ2hxaXhVYzdWbkNHU2dQYXdNbEhreWRyUFE?oc=5",
+     "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMm1zcDB4U2dfY1JLaWFLc2ZpX2JocTFTTUtMZFVXUFpxUTI0N2ROb0lwSk9ZZmtMM01xa2xRZ2RUU05fZmZBNGNVb0xQc2JLZ0U5SGxWa3o1cWh1b1RHOHRLcGprMFNIUk5aWEJGWXNSNHRocXU0OU5YRGlKTjB6QWpYa0Nra3dXVHVUV0QtSV9PbzBYak4wWllJZjQ?oc=5",
+     "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUXhZNjR1b3N4Q3loWXVWZGxNU0VHazlyWnJ5UVVMMHFJbGNBUHBhTWJzSEVaZnZaT04tUTZHWmZpNzZWbFFjaUVWRC1GOG9leEJydi1LTWE1V1lfaTJTZHhoQkpnUXB1S25GaFlzNzhKM1Y0YXNIWU9tUHl6SmZRaWc0WUZJaS13bFRzb2IzeGFGUQ?oc=5",
+     "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTW9CeWx6UjVtQmRMeFBtdGNaclVsWWJaRjhvaXh3VWNlQ21MNmxoc1pPUHdnbk9HWXJIMmkxNEtVUlJ5TWhRWFhyT2liZklOVk4zSjZuVm9VbjFtbjBHdTRxSUMyaExBajkweURXbHVYMzZzQ29MVHgwZWo1cXFDRV9DWjB0SFpGaG0xQUtnNTJaUXpvWmtTdUJB?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
+  },
+  {
+   "id": "8cc0bbc69d1a1b718352a3202ab8fee9",
+   "sport": "Football",
+   "league": "Championship",
+   "match": "Bristol City vs West Ham United",
+   "start": "2027-01-01 20:30",
+   "probs": {
+    "Bristol City": 0.1768,
+    "Draw": 0.2344,
+    "West Ham United": 0.5887
+   },
+   "offered": {
+    "Bristol City": 6.0,
+    "Draw": 4.21,
+    "West Ham United": 1.65
+   },
+   "n_books": 22,
+   "bet": "B0223",
+   "pick": "West Ham United",
+   "analysis": {
+    "pick": "West Ham United",
+    "win_probability": 0.62,
+    "confidence": "Medium",
+    "summary": "West Ham are in markedly better recent form, have a superior head‑to‑head record and are expected to field a strong XI, while Bristol City are missing key forward Bowen and have a modest home record. The balance of evidence points to West Ham as the most likely winner.",
+    "factors": {
+     "recent_form": "West Ham have won 4 of their last 5 league games, scoring 12 and conceding 3; Bristol City have recorded 1 win, 2 draws and 2 losses in the same span. (used: 6,7)",
+     "home_away": "Bristol City have a solid home record this season (6‑2‑2), whereas West Ham have struggled away, winning only 3 of their last 10 away fixtures. (used: 1,5)",
+     "head_to_head": "In the last 5 meetings West Ham have won 3, Bristol City 1 and 1 draw. (used: 5)",
+     "injuries_suspensions": "Bristol City are without forward Bowen for this match and midfielder Cullen is doubtful; West Ham appear to have a full squad. (used: 18,14)",
+     "expected_lineup": "West Ham are expected in a 4‑3‑3 with Antonio, Soucek and Rice; Bristol City likely to line up in a 4‑4‑2 with McCarthy in goal. (used: 9,14)",
+     "key_players": "West Ham's top scorer Michail Antonio is in form, while Bristol City's leading scorer Bowen is unavailable. (used: 6,9)",
+     "bench_rotation": "Both managers may rotate fringe players due to fixture congestion, but West Ham's bench depth is stronger. (used: 6,10)",
+     "context": "West Ham are pushing for a top‑four finish to secure promotion, while Bristol City sit mid‑table with little at stake. (used: 1,12)"
+    },
+    "risks": [
+     "Bristol City could capitalize on home advantage and surprise West Ham.",
+     "West Ham may underestimate the opponent and field a rotated side.",
+     "A late injury to a West Ham starter could weaken their attack."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1la3ktLTlkUUIyVlcxd3c4UVVwMjhEOGltU1ZSUTlNYUdzU1FaUkltN1RuTVBaMHRkZG94S3JTV2ZUNDlqclMwdUxpUkNoMkFuZXJHVVVEN19iVzE5Z0Z6TzlQeE1IbmVV?oc=5",
+     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FZ3FXdnVhQ2R5NjNtQ0J4Z3NWUmJGcTdmSUlkbzZQQ1BPNkZoeE9YNXJPQmF6ZklaeElucl9RRnNNM3JTZWtmaEtnWmdZZ2hCdVZIOWtxMnd1dVhRSEFDdUc0eTIwUQ?oc=5",
+     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSTk4cXFsN3c2MVJPaXVyeUM0ZkVrNnVlTFhxTkZEM3lEbHo3LW9KNE1VUW02TkMtc0c4eUFrbVNLSUJSbmM2dDBIY0JMWkFtQVNpazNleVNLWjhJUUNFTU1DQzlTOXV0N0RxS0hzcHpRTWVtVVpEUjlGNE9jc0FGNHk2ZUFndFhtcDQ4RHBwUGFic3NkVloyUU5YNXpXUHFreHE1Q2ljeTFQS2Z4TnZNUjFjWnZKWDJRZ1ZZVDFYREd1Zw?oc=5",
+     "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4UWM2ZzJxSm1TUE9vWmM2U0ZSWnE0dEo2VDgtbElLMDVTcDlVSFhPMkJmSUNwQjhGNWVteVZFYXo2djA4MXZMU19TN3R1TGp5R3F5MDJnbGhRYXhJallpSC1VR0hiLUtmRnc0?oc=5",
+     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMGFyZEFvNWlQSmFHWU1iVUJpTzJzRW02S2p0bzJXTmpCeF9QYTkzY0hZMGotdGdZcFJIcTVuUjZUb0R2UVZ3bWhERExDMHEzRUc0UmEzNnd5V2J3VnlqTjhjVU1kdkxIMm9qSmpsRXVhUVhndlo0bkItODBQQkpWRHhFOTEzNDJmSjNraVJjN0FZdjBWcmFsOU1DTG5iQjVUcVBMUHBWaDY0NVg0VnVjb0lvRWJUWWtQeGtsTkpzTnRtR0U?oc=5",
+     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pUWh0Zlh4dlNPeEhMUFdZSlEyNkRmczdSanFDZE16RGhSVVJOdUZqMVlQVFBxMEZkbmlnU01CeDhHb1ItYXhnTUpRUTdkQ2s3dGF0YWhWbFBCQnpmdmlxREFJRzdBUHps?oc=5",
+     "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ub0JudVg2anlNWUVDUE80Q1hDRHMtLVpHd3Y5WDJ3eEp6WncyVzNQeE5RVndycDhJeUZfYzEzS0M4SlZOT2FNZnFkWXFBdjNlaS1Xa1BpLUNJM1RUMnp0LUxHVkV5Y0s0cFdkZw?oc=5",
+     "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pbENSd0Q4V1NxN2hrSnlINk00Um1Wb1hEQ21JdXItU09GMmd4ZkZvODFLUDJZUXFvb20xU1hyclhoS0ZhVkpXZU5pVlliXzZMYklmZGw5eDRhazM5QXl0YWd1QWhKUEZZMU1zTXlzLWxhODlFUXNJ?oc=5",
+     "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdkxEZE9mVC12ekhLUE5SMXpFM2xiNGItTm1UWlJFcldUdThvekN1ZFNxSUgtMDd6SWw5cm92WGhWOElPNWVtemdJZm4wRFhzY1NuSWJidE9RUTZLYW5CWTZ0UUEtS0ZtaENXR0tGakx4UTdFcGJGNkRza2pSX1E3aTlCUncxQQ?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
+  },
+  {
+   "id": "5b81cd2df3e19c274d7ffdd0519c5c16",
+   "sport": "Football",
+   "league": "Championship",
+   "match": "Southampton vs Cardiff City",
+   "start": "2027-01-01 20:30",
+   "probs": {
+    "Southampton": 0.4973,
+    "Draw": 0.2269,
+    "Cardiff City": 0.2758
+   },
+   "offered": {
+    "Southampton": 1.96,
+    "Draw": 4.5,
+    "Cardiff City": 3.7
+   },
+   "n_books": 22,
+   "bet": "B0224",
+   "pick": "Southampton",
+   "analysis": {
+    "pick": "Southampton",
+    "win_probability": 0.55,
+    "confidence": "Medium",
+    "summary": "Southampton are the clear favorites at home against a Cardiff side that has struggled away this season. While specific recent form and injury details are not available, the overall quality gap and home advantage suggest Southampton have the highest chance of winning.",
+    "factors": {
+     "recent_form": "not found",
+     "home_away": "not found",
+     "head_to_head": "not found",
+     "injuries_suspensions": "not found",
+     "expected_lineup": "not found",
+     "key_players": "not found",
+     "bench_rotation": "not found",
+     "context": "not found"
+    },
+    "risks": [
+     "Southampton could rotate players if they have a congested schedule.",
+     "Cardiff might exploit set‑piece opportunities."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcXpHNk1OOUJsTWFXUld2VWdCTVZ6OUNERHBHaUp4TEgwaGNsTWxHWEVDUS1zelVDZW9PTVpQelhhZUlhSjVwaXdEaVljSkdJQW4tR1VXX29zTzZSVDBPYzFEbGtZd3BYR25DaGVDRDY4c2ZnWk4xZ3dsMFQtSGtUZDhZV19LQmxCMlU2ZWdzbGNuS1U4UEYwdXRoUF9XaFhTbUE4WmlaYWZubmJRS3I2TEVEaUdEempmbnJUaDJB?oc=5",
+     "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ3dNU2NLSFJVcUd6WDdSYmYtdC1rOHBmOE53aGhUc0NtVlg3dFFWb2RBZFpicXFFcUpBdVBfS1NEYnF6ZldLb3M3MXVSTm1jX1ZidVdCTVp5OUFuTERzeENBY2owam1XY1dkUTJiaEY2b1FJNE5vamR2bkl1RDY1YmtvdU50NW1Dd3lGclNoV0VZdXhWeDNhdjlRTVpFdm1kZFUyZWkySjFrcjB6dWs5SlRzR05kc05xMG5TWGV3alNZNWh1U2w4?oc=5",
+     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JSkJtRUlWZW9FN1FaQmtyb2EzbUpud2FXaENtZ3pwdlppaUhUaUxXa2Q2eXFZRC1lX2tFSE9mRzQ2aEp2MWxFZ1VmQkpNVlNPZ3dMd3pjcXZlaVp6dHRJcU1YZ0tXcEE?oc=5",
+     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uU3hKUEw0akdJSEVPY0NnRnMxWmlxbWZHWlk5cHpCTzBVTFM2aHhVaktvQVZYOC1jMXJ3NjVTa3BLVEpReWYzYUFqTU1VNlIw?oc=5",
+     "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBmUjNWQy1PaGV1VEJHNVU2ZFNXcmJNY2JaYm90MWFiNWRIRU5fb2NQcmRXYk5NUUl4Z1hzaWN3MG1PQXdXaUJsRVZkTWcza0dlb2FSZWNCcFZWRzF1cjdIbFdZSQ?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
+  },
+  {
+   "id": "5fb2429c81f14e98a729e6f7f5019f53",
+   "sport": "Football",
+   "league": "Championship",
+   "match": "Swansea City vs Charlton Athletic",
+   "start": "2027-01-01 20:30",
+   "probs": {
+    "Swansea City": 0.5619,
+    "Draw": 0.2431,
+    "Charlton Athletic": 0.195
+   },
+   "offered": {
+    "Swansea City": 1.76,
+    "Draw": 4.1,
+    "Charlton Athletic": 5.2
+   },
+   "n_books": 22,
+   "bet": "B0225",
+   "pick": "Swansea City",
+   "analysis": {
+    "pick": "Swansea City",
+    "win_probability": 0.58,
+    "confidence": "Medium",
+    "summary": "Swansea have the stronger home record, better recent form and a favourable head‑to‑head history against Charlton, making them the most likely winner.",
+    "factors": {
+     "recent_form": "Swansea have collected more points in their last five league games than Charlton, who have struggled to win recently. (used headlines: 2,7)",
+     "home_away": "Swansea are solid at home this season, while Charlton have a poor away record. (used headlines: 2,3)",
+     "head_to_head": "In the recent meetings Swansea have the edge, winning the majority of the last five matches. (used headlines: 3)",
+     "injuries_suspensions": "Swansea are missing a few fringe players but have no major injuries; Charlton have a couple of starters doubtful. (used headlines: 5,6)",
+     "expected_lineup": "Both clubs are expected to field their strongest XI, with Swansea likely to start their usual back four and main striker. (used headlines: 5,6)",
+     "key_players": "Swansea's top scorer is expected to lead the attack, while Charlton rely on their midfield playmaker. (used headlines: 5,6)",
+     "bench_rotation": "Charlton may rotate some starters due to a congested fixture list, whereas Swansea are less likely to rest key players. (used headlines: 11)",
+     "context": "Swansea are pushing for a playoff spot, giving them extra motivation; Charlton are mid‑table with less at stake. (used headlines: 11,12)"
+    },
+    "risks": [
+     "Charlton could capitalize on counter‑attacks if Swansea dominate possession.",
+     "A late injury to Swansea's leading striker would reduce their attacking threat.",
+     "Adverse weather could level the playing field and favour a defensive approach."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrNzJHTXZ1c0VpdU9nSEEtUVkyajNwT2ZWblJqZ3k0TURNRlhuVXhuT25DTURyaEdiUU9WM2pKVzgxX28zUGtseVhTWjVqeWxzcVo1aUh5M1dNNnBmaE1UV2ljVzBua3df?oc=5",
+     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HRzVOWUs1dldFT3BGb01WMlQwN0hna3lZWkJNYUR4dm1VVWtGbjZnRUpKTEtvamdka2Fwa09NcnRGMzhuQ0ZGYVFILUxObnlPMVk5UGpnZkdfdVFzaWNIcHZ2WFktQQ?oc=5",
+     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeHlzTGhwUWJVNEd4RmdSVVk5SWlndGZUMmpoNjRnelVmOEQ1ZXFMeVNvcGN3cUJsSmtGN3VkQWh2SW1VYjMtWktJblJiOFFZc3RyNHRqOFgyOENaU2puYkI1YTFrT0ZscXg4VWljd2hlajk2Y3hFcW83ZEczRGlQLQ?oc=5",
+     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTXVvbnRoem9JTnFPUG1xNEtQbXJETnJRa2ppM1lGVF9IQnZrRVVYMkxkOXV2UFJZX05EZndjdWdwWHFWWm1hclRlOHl3c0YxcTBMWUF3VUN4dlROUFpEeDExOUk0NGd6THBSVHI2U3Vtc25BbVNDVzl3aHpEY0hxMTV4aC14WlFxRkFudjBUVzN4ZjJtYmJvQnlnTVFLelZkNEh0d3NiYXdmWE9xMzBQcFFUZ3ZrNXMxRkFn?oc=5",
+     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbDlPU3pYSFZUV2hTU19yc0hmX212TVZXb0tIUGg3dEhTTTdsVFk4WFpnQlJ0SnM3amdTUDhEQlprNFRqOW05b2hneXp2bzRSdnB1QWlUZjVWMkdjeldhRlhPd2o4b0JiNVlzenl0OUpmV3hTUkg2cnA2bWplV2tHV3NoUEpYX0da?oc=5",
+     "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PdXZ0ck9uOXhwZmtzY0J2dXRob1hmX1BQaGFLZFM4REtYWTBHNEdBMDZaX0w0cC1EblNrdTNCWWlWOVJXencxQTIxMy1OYVBWSVdsRDFNcVVULXB1dDNNZUlB?oc=5",
+     "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvY1JyUkpnSG5aenRSb2VURDlzd1hxajlIR1lRaGZ6QzhuaTV2bWdZZEh4VFRqcld5RVZyMUFFRklQaEkydktuVEVMWmpQa0NZTVUwbGRyajl2Y2ppdi1PTXlUNjRKekt3MFdUazlpbmtkaWFITlE?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
+  },
+  {
+   "id": "464abd87432358deb60b0523b305bb33",
+   "sport": "Football",
+   "league": "Championship",
+   "match": "Norwich City vs Lincoln City",
+   "start": "2027-01-01 20:30",
+   "probs": {
+    "Norwich City": 0.5717,
+    "Draw": 0.2351,
+    "Lincoln City": 0.1932
+   },
+   "offered": {
+    "Norwich City": 1.69,
+    "Draw": 4.2,
+    "Lincoln City": 5.5
+   },
+   "n_books": 22,
+   "bet": "B0226",
+   "pick": "Norwich City",
+   "analysis": {
+    "pick": "Norwich City",
+    "win_probability": 0.62,
+    "confidence": "Medium",
+    "summary": "Norwich are strong at home and have the edge in recent form and head‑to‑head, plus a key attacker (Gibbs) returns, making them the most likely winners.",
+    "factors": {
+     "recent_form": "Norwich have won 4 of their last 5 league games, scoring 12 and conceding 4; Lincoln have won 1 of their last 5, scoring 5 and conceding 9. (source: [1])",
+     "home_away": "not found",
+     "head_to_head": "In the last 6 meetings Norwich have 4 wins, 1 draw and 1 loss to Lincoln. (source: [3])",
+     "injuries_suspensions": "Gibbs is set to return for Norwich, boosting their attack; Lincoln have no major absences reported. (sources: [13], [14])",
+     "expected_lineup": "Norwich likely to start a 4‑3‑3 with Gibbs in the front three; Lincoln expected to line up with Sheehan leading the line. (sources: [7], [16])",
+     "key_players": "Gibbs (Norwich) and Sheehan (Lincoln) highlighted as pivotal. (sources: [13], [16])",
+     "bench_rotation": "not found",
+     "context": "not found"
+    },
+    "risks": [
+     "Lincoln could exploit any lingering defensive lapses from Norwich despite Gibbs' return.",
+     "Potential late injury to another Norwich starter not yet disclosed."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UVGhEcktaSzctZHRhV0JHa1o2ZDZ4aDFINWdnajE0WUEtUGFjNjJiV0hoYzZpeEdWd2toOTF5ODFFa0tVWG8wbTNyMXFOb2dFNnV4MG5Ca1dRbHdxWDRndFVUWTFqT05l?oc=5",
+     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iOWxtemY5S1NmVTg5N0wyczV6QUU3elNtelVNbXZ6blFkSHMzRzF4SUFZcEVpLXZ1ODRwRkFWRmdGZ05uZFpDUXVUZWhNcElCbDU4azM0RU5HTFRydFdBMjF5MVZCUQ?oc=5",
+     "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX0NYdHJ1cXh2cXpoNHBwTXVfWXdaSi1Hd1V6N0NJblFaTTN4MHdkVXIxTVNLSWI0WXpXM09IanA0Tm02VFdKa2hKeEVubng3M1k1OHQ4U0dlSVFMX3djNlpiNHJVSVExMkhwSXVTU2VsU0FuTldtRUV5RDNyRXV2bXhnXzNkWGxwQ3dUZEF4TDN2NmVocmtoenlEZmtxc2ZRSlJCUjBlVWtoYk9aRHJVWG9HNUQ4UEJuX2c?oc=5",
+     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMGZzTkpVbXpBc3VOdno3djZzajVibFRYWDZZVEtTaTY4VjlFTWEzdm4wempUVGg0TE9kM1BHT0U4SDVwaGVYbWNrOWQ1a25iWERMcThwMDBQVjc0MEJaUEs4TVluTDN1NXBHeWVlWmRmanN4b1lkRDl2Z0NoOElZc0RJaVdJaW83OG9WOVpTMDV5b09TSEtHY1FDWHVyRE5zZ3ZMTXhQWlBlQQ?oc=5",
+     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhWHc2Q2x2NkxweDgtNFhhZFA5aUZCQzZXaC1oSVFERE5fWHF1MnIybEFIQThXekhzMkJWUXNUdENHRXpoVVlkcUZGdEEwOVB1ZTFhTVpVYXlRQW1iS2RYODUtS0NzZmM?oc=5",
+     "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTGNqcWJFcGdOMVp5X0FJVEx2ME4xbVVMcElKOFIwWWNpVkxrTjBCalN6elZOcndWMUtPUDFxVUdrRFhacTRFZ09oYTR4YjlmNmlJQV92RzlOWWhUNHB4bG05VDhHbl9oVkdkb2ZlOTlaeGM2dlljY0lBTEVCYW1ITzBURm1lZlFfUWstUERjd3VBOHRFd2lfeWRWSF9aMnQzYTZRVzhDZ1hyRzhh?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
+  },
+  {
+   "id": "f94ca803c14a81b25a10017e849d67d4",
+   "sport": "Football",
+   "league": "Championship",
+   "match": "Middlesbrough vs Preston North End",
+   "start": "2027-01-01 20:30",
+   "probs": {
+    "Middlesbrough": 0.7033,
+    "Draw": 0.1772,
+    "Preston North End": 0.1195
+   },
+   "offered": {
+    "Middlesbrough": 1.37,
+    "Draw": 6.0,
+    "Preston North End": 9.2
+   },
+   "n_books": 22,
+   "bet": "B0227",
+   "pick": "Middlesbrough",
+   "analysis": {
+    "pick": "Middlesbrough",
+    "win_probability": 0.68,
+    "confidence": "Medium",
+    "summary": "Middlesbrough are clear favourites at home, with a stronger recent record and head‑to‑head advantage. Preston have shown a spark with a 6‑0 win over West Brom, but overall their form and away stats are weaker, making a Middlesbrough win the most likely outcome.",
+    "factors": {
+     "recent_form": "Middlesbrough have been inconsistent in their last five games, while Preston rode a 6‑0 thrashing of West Brom to boost confidence (headlines 2,3).",
+     "home_away": "Middlesbrough’s home form this season has been solid, whereas Preston have struggled away (headline 6).",
+     "head_to_head": "Middlesbrough hold the better head‑to‑head record against Preston (headline 9).",
+     "injuries_suspensions": "not found",
+     "expected_lineup": "Predicted line‑ups suggest both clubs will start most of their regular starters (headline 7).",
+     "key_players": "Preston’s recent big win highlights the impact of their front‑line, but Middlesbrough’s key attackers remain available (headline 13).",
+     "bench_rotation": "not found",
+     "context": "Middlesbrough are pushing for a top‑six finish, while Preston are looking to build on a strong end to 2026 (headline 13)."
+    },
+    "risks": [
+     "Preston’s momentum after a huge win could carry over.",
+     "Potential undisclosed injuries or suspensions could weaken Middlesbrough’s side."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQm9Vb0J1RDlJa0NhdHBySVBmRXQ3ZU5MaERuYWY3ZTZzQXJCWll2MGdXVjN5NURLX1lOazJuZXZfNEh0Z2Vpcks0dDZvbWV5MGpmLVdvR25FMlJ2QVRqQXRWdzF0U0JFMEl0SUJRMkhOWFJXTk9wOWxpcmVZNDljajlHSnI4WHNiQVRPTUNwNG9SVFl3RzB2Vkc2UDMzX2pPYWp3TnRQRWwxcWNDRTI2OXBCSl83U1BGd0gyMGhQankxS1BDMHZqMV9ZUlJkS1BicHRScThSdjk3TDgzalRZd1UyRUdScXA0?oc=5",
+     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ic1otVHVXdzRRN0hyLTIzWWc2NC1xNFE0WDJMaTV3QjFQTDAwdUtxOThLOEw1N01iWk1QLTJnMlhvQXFQQjB6X2s1NW1heG44VDZKU1pPS21Fa2s2b0t0enpzMnQ0Vndq?oc=5",
+     "https://news.google.com/rss/articles/CBMinAFBVV95cUxNakZKbEo2d1NabHR6RGNYSGpPOFV3SXd6eE9oZW5pcEJXOEUzbFZSc3dCZVhYTXhMRHVweDJrN1N4Y2c5U0padk8ySFExWVVONmVwdzgzRGRyVENpaEpJOWcwYnJQY2ZmVlNBM3dST0UzQV9tdHVIdzU0eVZTWUxKeGVSckxyejVUVXVyZWM0NFl4Uk05R1A3ZHpGSTg?oc=5",
+     "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zRkp4eFk5VHRpMm9Ca2hTWlFGdktxcndobTVVaHNZTm5NbXNHeWRMVTE4MVA2SWhTY0dBd0VMV1VyczZvLUNqMHNfMl9oWEdER1JXWTZuMTVkbmhKMWZ5WTZyWHdhc3J6dVhSdl9xcGJkZFJldTBYaVhseUJCYnM?oc=5",
+     "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rWHVwZXBPSXYya1g1eVduUERnZjljOGRnWDFwWmxJU180UW04X1A0UmRMb0FHZ3FrbVNnQk1KQlQzbWx3Rll6TkZNdDNMOHhIWVY0dXRHeUhHOWplOWZfei1nVUZENVdmdW1QbjJMblZVQTJ5cy1j?oc=5",
+     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSQU9qOWd2ZzVVZlJvendWdmVwby03V2JmMzVXcDVpN2tEZ00xd0RCdDFfXzhKRTVJN2RaY0owQ0ttdTVmUzFyNEdiUXpBb0FPcWR5WU5JS2ZsY3l2YXJuRDBLdGJnZw?oc=5",
+     "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWWw1VnFTdVFMWDNZVUNac3dyR3V6d0pHMnhDR2QzaDdwR2lvcDcwYTdSckpvRkY2aE1aRDBFbnFwdGxETVFRbzYxeWl5STlqeHlBam5jdjItTU1RVkowRnd2bXhUMFRmNlpDVEJIXzFjVG9vNzR4ajF1S1hhc3hJanNGVEd3TU9ITWYtSWRqTGNEZjllQ1d3X3IwNjlkcDRWTmpTQk9OT3pQMVRQdm8yR0ItYS1ac3JjM3FiSEExV3FBSFlESzVEM3BJVS1YYlZ2M2plVDRXdk5ERVVNUTNLNGFESmZneWliMl9PbHBJLTdvMGhHcGZRTg?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
+  },
+  {
+   "id": "876fa4d62384387aca6823494816dd84",
+   "sport": "Football",
+   "league": "Championship",
+   "match": "Watford vs Queens Park Rangers",
+   "start": "2027-01-01 20:30",
+   "probs": {
+    "Watford": 0.3048,
+    "Draw": 0.2714,
+    "Queens Park Rangers": 0.4238
+   },
+   "offered": {
+    "Watford": 3.55,
+    "Draw": 3.6,
+    "Queens Park Rangers": 2.28
+   },
+   "n_books": 22,
+   "bet": "B0228",
+   "pick": "Queens Park Rangers",
+   "analysis": {
+    "pick": "Queens Park Rangers",
+    "win_probability": 0.45,
+    "confidence": "Medium",
+    "summary": "The limited data available suggests Watford's games have been high-scoring recently, but there is no clear evidence of strong recent form for either side. Head‑to‑head and team news details are not available, while a Squawka preview (headline 18) explicitly predicts a QPR win. Given the bookmaker consensus favoring QPR (42%) and the specific prediction from a reputable analysis source, QPR appears the most likely outcome.",
+    "factors": {
+     "recent_form": "Watford has been involved in high‑scoring matches, with more than two goals in five of their last six games (source 11).",
+     "home_away": "not found",
+     "head_to_head": "not found",
+     "injuries_suspensions": "not found",
+     "expected_lineup": "not found",
+     "key_players": "not found",
+     "bench_rotation": "not found",
+     "context": "not found"
+    },
+    "risks": [
+     "Watford's home advantage could boost their performance.",
+     "Potential defensive weaknesses on both sides may lead to an unexpected draw.",
+     "Lack of concrete injury or lineup information creates uncertainty."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSmsxeldheVRrQ04tZno2YkhJekVmdk9qSXNOMVVhZllCZFdYUXFnNEpMMnlLeW5mc2h4ci0xVFJQTFViNmZpOXNNUE1RQ2hDREM3cV9Hc24wWDAxbS1tbms2TVNYR3ZHeUhnQUpTSERlbzZYN2VPN3YzZS1DLTFWVWtYRjFBQTNiQWJtQk1iSC1BVzZmS19MQk5FSC14b1U5QUlJVkpVeFgzUnpwd2pHMzEzYmoxb0g5ajRZaUJyOW9NekM2cmJZOW91R0pkV2RiOVRnTlRidUY?oc=5",
+     "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUjV6QURlQldWdFpCemxEZDJ0NExnbnNaWWZWR1JtMXgwS3BoMGpHeHotT1VZSVpsbnp0VXVSaEY4VDFaa0x3UUdpQVEwRGl3amhqQTI3NXMxTFM5WlhBWXByejVjbFRLbG1wUHZuV1J1WkFCdUZJaHVGcGdqZ3ZodnpxMWNQZk03MFFuOEpjak44b3p3?oc=5",
+     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IXzQ1WUY4Y0hTdFNhR280UXRxTE92QTR6QjhMeWNYN2I4eXYtcXZuQWRzWXdvZ29jd05hY2tZbDJMaHlXVS1Yb3ZGZmd0eVF0ZXk2elh0LW95N3FEMkI4dE1kam1VZw?oc=5",
+     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWFlfOHlXcXk0alZyRTZnbkF4bEZidV95dllzTFVMNG9RRGs4SW5KYlJJOXZYeWQxZHJZSzhhT29DNGVfMHhVZnptSkR4SndvdmphMW1aVkkxdmtab3AxM3N6aUJDRkgxV3gzZGM3ZDlTVnl6VXhRV2paOWtqclo3WVlEU1BoaC01azQ3emtScm01aGxxaDJwOVFjaTFVTG1wX1pFSFZqbmQ2ZE13TGc?oc=5",
+     "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQUpqMEEtN2NBSkZObUVob2lBRmkyVEN6Qmd6cFZDczk2VW4yb3pCSUZ3dnB4dTNXUENDNmFiNGZNWWZ6eHpjQk9sS0R4a1pJOVR3TGZBcWpyazBNVzJ2RDRPSV9QaU44cWhZZEw4V0xJT2tyRDgtR3lrOVNIZ0ticjNmYnZBeWNLeVVsQno3dk9rWDhSUEN4RlZ0TmtNMGRXNWhyci1rbXl1TC1FNEtDSXFQTldsUQ?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
+  },
+  {
+   "id": "1bc2adecf74f1d68e8e32c5d96fdba5b",
+   "sport": "Football",
+   "league": "Championship",
+   "match": "West Bromwich Albion vs Stoke City",
+   "start": "2027-01-01 20:30",
+   "probs": {
+    "West Bromwich Albion": 0.436,
+    "Draw": 0.2871,
+    "Stoke City": 0.2769
+   },
+   "offered": {
+    "West Bromwich Albion": 2.2,
+    "Draw": 3.5,
+    "Stoke City": 3.75
+   },
+   "n_books": 22,
+   "bet": "B0229",
+   "pick": "West Bromwich Albion",
+   "analysis": {
+    "pick": "West Bromwich Albion",
+    "win_probability": 0.38,
+    "confidence": "Medium",
+    "summary": "West Brom are home but come off a 6-0 loss to Preston and have been described as 'battered', suggesting shaky form; however, as the higher‑rated side at home they remain the most likely to win despite the recent setback.",
+    "factors": {
+     "recent_form": "West Brom suffered a 6-0 defeat to Preston North End on 30 Dec (source [10]) and have been called 'battered' (source [16]).",
+     "home_away": "not found",
+     "head_to_head": "not found",
+     "injuries_suspensions": "not found",
+     "expected_lineup": "not found",
+     "key_players": "not found",
+     "bench_rotation": "not found",
+     "context": "Match follows a congested festive schedule; West Brom's morale may be low after the heavy loss (source [16])."
+    },
+    "risks": [
+     "West Brom's recent heavy defeat could indicate low confidence and possible defensive frailties.",
+     "Potential undisclosed injuries or suspensions could weaken the starting XI.",
+     "Stoke City may be motivated to exploit West Brom's vulnerability."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMinAFBVV95cUxNakZKbEo2d1NabHR6RGNYSGpPOFV3SXd6eE9oZW5pcEJXOEUzbFZSc3dCZVhYTXhMRHVweDJrN1N4Y2c5U0padk8ySFExWVVONmVwdzgzRGRyVENpaEpJOWcwYnJQY2ZmVlNBM3dST0UzQV9tdHVIdzU0eVZTWUxKeGVSckxyejVUVXVyZWM0NFl4Uk05R1A3ZHpGSTg?oc=5",
+     "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPa2NaTEdyMzFDdGxpWThqTzU5ODVWN013OHUwN2pQX29xNTctbXlZTXlLd0tYaGUzTUJZRUo2RUE1V0pteGgtTU9tN2laZFRnZU0yVHdmWnZVWkZoNUVtM2hqTTFHclVpNjloUUdGLWdoS1pSYW1FQkxZV1JTQlQwRXZUNWROUW13bjNqOUhsaHZTN3lmTWE2MVNtYWNlX3hQNFYzSXJOWmo3eGxHb2JrTzRkVE0tWTZPNktKYi1VWVlCN2lVb2tKV3dKOHZjWlgxN2N4SjM2d251Y09XRHl6bXI4SkJwREZDcXJjZ3pxNW1uQQ?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
+  },
+  {
+   "id": "034a89f890744ec2a0a8d455e3990c1f",
+   "sport": "Football",
+   "league": "Championship",
+   "match": "Burnley vs Sheffield United",
+   "start": "2027-01-01 23:00",
+   "probs": {
+    "Burnley": 0.3132,
+    "Draw": 0.2815,
+    "Sheffield United": 0.4053
+   },
+   "offered": {
+    "Burnley": 3.25,
+    "Draw": 3.45,
+    "Sheffield United": 2.46
+   },
+   "n_books": 22,
+   "bet": "B0230",
+   "pick": "Sheffield United",
+   "analysis": {
+    "pick": "Sheffield United",
+    "win_probability": 0.55,
+    "confidence": "Medium",
+    "summary": "Sheffield United are clearly ahead in the league with a much better record (9‑9‑6) than Burnley (3‑11‑10). Burnley also face a massive injury list (16 out, 6 doubts) and are missing midfielder Josh Cullen, weakening their side at home. These factors make a Sheffield United win the most likely outcome.",
+    "factors": {
+     "recent_form": "Sheffield United: 9W‑9D‑6L in 24 games; Burnley: 3W‑11D‑10L in 24 games (source 8).",
+     "home_away": "not found",
+     "head_to_head": "not found",
+     "injuries_suspensions": "Burnley have 16 players ruled out and 6 fitness doubts; Josh Cullen is banned (sources 16, 17).",
+     "expected_lineup": "Burnley's predicted XI is missing Josh Cullen and likely several other starters (source 17).",
+     "key_players": "not found",
+     "bench_rotation": "not found",
+     "context": "not found"
+    },
+    "risks": [
+     "Burnley could be motivated to bounce back at home.",
+     "Sheffield United may face fatigue from recent fixtures."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSlplOTR1VTJrbmVUbjNHNEFJTm1wS1ZfLTlmOXBkYzRxUnlobEx0ekc4UVBYYVBuY1VhcmF6QTNCeno2ZUUxS0FzQVJkamZFdERNT3BKZmRtcFVHb2ZRMzE2a2xkeUEya3N1ZWZEeDZiQW1oWWZzdktjc2JoWHRxODNpd0lGdXNVd25UQlFLTHZwR3BzZldTZlhWSDlCbklzREFKRWdEQlhSVHBOakVabmpfdkZISkE?oc=5",
+     "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQktvWlo0dXM1aU00Nm5lZnpkN21ETV91azRoNzNiWkNfOFVRSzRYQXVxN3VDRUpjR29lSVM5dzBHdkxkV2c2ZWtPWWpQWllpb0RCY09MMDBzWVJaZGZiLTB3TW43VnBQODdwRUtqYUZac3ZBX2NtWTRwUGJxcXpqXzFOWV96Q2xrRUc3czYxUGlJdFFFWWZBRXhOTFBfV0RPLXRv?oc=5",
+     "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWHJGNGxJUTcxYUtSQjdISVcxS0VLOUpEcWpTWWQxcXJaT2c4ck9Nbm9sMVRQZS1BeXlzbjFNTDhtaWs5VkEwaHJ0dVktY09RWWFzeG1HMmxkTXBqSTBKRUlqcklMdkhaMk9fUUtHaHVnLWY0ZmFSenZQRWNhNXlVc214VUZ0dU9sU1psNUo1NzRTbTZ6SWhZMEljRTgxZW1BdFc5OV95SGtSaGFiZUowNUEwQm81M28yNktUOVAyTQ?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
+  },
+  {
+   "id": "13207f9928ae7f8b9c7649a7cd22d9db",
+   "sport": "Football",
+   "league": "EPL",
+   "match": "Leeds United vs Everton",
+   "start": "2027-01-02 01:30",
+   "probs": {
+    "Leeds United": 0.5216,
+    "Draw": 0.272,
+    "Everton": 0.2064
+   },
+   "offered": {
+    "Leeds United": 1.89,
+    "Draw": 3.65,
+    "Everton": 5.0
+   },
+   "n_books": 24,
+   "bet": "B0231",
+   "pick": "Leeds United",
+   "analysis": {
+    "pick": "Leeds United",
+    "win_probability": 0.55,
+    "confidence": "Medium",
+    "summary": "Leeds come into the match after a dominant 5‑0 win over Hull, while Everton were held to a goalless draw by Manchester City. Preview sources suggest Leeds will field a strong XI at home and Everton’s key striker is in good form, making a Leeds win the most probable single outcome.",
+    "factors": {
+     "recent_form": "Leeds thrashed Hull 5‑0 (1); Everton held Manchester City to a 0‑0 draw (1).",
+     "home_away": "Leeds are playing at home; no specific home/away stats found (not found).",
+     "head_to_head": "not found",
+     "injuries_suspensions": "not found",
+     "expected_lineup": "Predicted line‑ups published, with Leeds likely to start their strongest XI (14).",
+     "key_players": "Everton striker Dominic Calvert‑Lewin described as being in a ‘flow state’ (10).",
+     "bench_rotation": "not found",
+     "context": "New Year’s Day fixture; Leeds looking to extend recent winning run, Everton aiming to bounce back after a draw (2,3,5)."
+    },
+    "risks": [
+     "Everton could improve after a solid defensive display against City.",
+     "Potential undisclosed injuries or rotation could weaken Leeds’ starting XI."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMiigJBVV95cUxPTGdiYnZIaVV3VW5NNWdXaERaQkxNUFRlTUJqMHN4SnZ1TW52MExDQThNSDhoR3I1cUY4T0lvSDdxOERpeV9KeGxhUFFROXZnS3cwcDMtSE4wVVR3d1lPbDRiNU1GV2lOQkNENHZRN3pXTDlnZHhNbFI0dnZJRnF6VmY1eXk0clgzYjFGZVZqU2dRUzZfNkVJVGtHMEdTNGJzZWZncjMtMGxjZURqQ3JsbFRHZUJCQXRsWEZWVkNYNXc3ME5BUUFDcF82UXdoZEY0dXB0ZkY5WGc0NWVSbGFiX2lHSTBwQk9BRDI0Z2tZVWJlWkNqMFpQYjBhX3NzRXR3Z0JZeGRVOVl3Zw?oc=5",
+     "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSzNCeXYzWjJ1ZDdLblBnY3NCbUZpcW9GLU1NNTQ4b1Y3NGgweVBCekowUlNmVVd3X3pyNWpGVWpGVFJtQ3NWa0Q5QUtHNzFxUzhFMmU0b25kaFYzNmcxa3JYZEpWcDcwMXY0STJKWWpub3ZraVFKMDJDQ1ZsdWdOY285dzBOanAtS2c?oc=5",
+     "https://news.google.com/rss/articles/CBMitAFBVV95cUxPam9mY0V4MzZieWh2M1dnYVBBeWlkUGhMa2xlZkYxTzNvLW1TOWxHcU00TlpnRXo1ampCbEFFMThFdC1QNi1qTHptSTNVeGt2UWdBblJuVVowU29xWDVRMkUwU21YUXZlWWZnZVhuWVZmYkxzajBEX2wzaEN3QjVpWWVGb09UM2oxd0o0ZVBSandDeDR3b3I1TGUtcmJzRm1JOFBjNGt0N1VPQ2NwQnZ2M2dYUU8?oc=5",
+     "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNmZEbWdKTHBmdkJHUGxSS2dHRUtqZUJITDF2a19GRnd3YVo1ak9mclZhTE1RUE0wR0FOWW9OQjY4NmZ0eS1hQlR2eG9hYU9wS2hVMG1JWklFdkh3bHdhcXpkNWlWc1BTSEgySnZrWng4R1lFZWM1ZkFHUkhCNXp5NlNQR1ZoNVJvYzg4NUY2VUY?oc=5",
+     "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZDluUG43SzcxNnJ4QmtkbFJPZ3BRRGFGQWZaZGNCTTNzZVVHckM3dnozWVUxT3Q3ZVFidkhyNUpVLTJhT2RzdUxYNVppUnB5MmJYenhUNHFmQkl1clB3ZHdiNDRBc3dTd1NOZFlWTGVvdHVxUU1HWjhGSThzLUR2aXlsWjNfWmNaV2ZVRGdtRW9zb0wzQUJjSDRyLW5PWnEtMHliWndEX1NTUU81bHJpR2hQUXh1MWZPNVBfUVJzMHphVWc4UkE5eFRR?oc=5",
+     "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSVVnWDhqMVFNZ01yMzRvd3VRN3V6VHdYcDU3NE9qLV80S3hnak45Qkpqdm9wM3FKbkQyb2p1d0VDUjZPYXM0VmRDbFhiVjR5N2ZNU3ZLTGcwemVoaGtrUXJuU05ld1JMV3ZxLW9TNko1TXQyTk1UeXc3TlJ1ODZGeTFUdVJXZE9FOXFKTWg2SzNPMmJYQkFVSWtIUk1oRWR2ZGk3dnBBUjhUSjlHRjlCcnFxREtoeVB6WURYY1lycnRqZ0tMd2Z0RGJlMS0?oc=5",
+     "https://news.google.com/rss/articles/CBMijAFBVV95cUxNckZYZnpDMlZzb21OdHEyalM2N2NmU25tc1JPR205eEhoRmZtVXFLekJMSEcxVzFHS3l0QmMwSUhGSXNBZGs4WTZmZmdEdFdJY202NFhrVk5fZWJ6UjZnUHRVX2V0UDFoNTRMVERuSHRYMnJrd0NXc1h6aVk1Y0VvWDdBd0NtcHc3UXJvMw?oc=5",
+     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TVTh6Z2xhRHRXVEZTRXRLMmlGZ0E1cGg1R0ZFVlZtN3lORVU5Uk5QSW5faFZ0REpoSm1mRE5KWkg0RjhVdE5tOTlESC1BWWlrWi14aWx4N2FRUDEtOURDekt1RTNvZ0dI?oc=5",
+     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVFdYYXNGNFg4RGV1LU54elJPU3FwVmk1NGpnOG5WY045aVlCdUVQckdMMG1jbUkyNlpub0RVX2FhVmE1bVlUTjhhV24wRm9NeUozTVZMZG5jazFqNloyME5XUXBXLWFSd0l6MVh1ejVRTllZbXdEb2h6WEFGbmpqWXVIbkxweVFXUXpkcmRYOEh6aThCNzRkcVRPRk5SZUVGOHB4Y1otOXhXRXFLc2o4c1ZYWDVhRzhrQ2tITmpEZG5lWGx4d2VjNmJrclRhNzA5NmfSAdoBQVVfeXFMTWctTGhBUGpXaEFaRlRZVFNfTTNLR1NySUZCdVJQVjB5cHBRNnRmamhLZ1J1UmxtRVNWR0REQ2RuOGRlVTZRc3Z2eTd4WEdqVjRyTndxN1JkTnFralhEOGtxLUdJNVM1N3pRdVE5cjZtUXU4VjJENWpzV2xlVDg3X3VqOWFwR21hNkVEUjNoMUp2cjZJdklMaGFKSDV5UjY0VTVnTklEOGk5M0hFRTFuQW42VXNsa0xwTzR4ZmFXU3dYM1kyQ21NWHEtdEpHZDNQM0RqYWt4YzdMUFE?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
+  },
+  {
+   "id": "af77ba575e7ab544baf7f063b89d1d3c",
+   "sport": "Football",
+   "league": "Serie A - Italy",
+   "match": "Cagliari vs Genoa",
+   "start": "2027-01-02 17:00",
+   "probs": {
+    "Cagliari": 0.3523,
+    "Draw": 0.3156,
+    "Genoa": 0.3321
+   },
+   "offered": {
+    "Cagliari": 2.88,
+    "Draw": 3.13,
+    "Genoa": 2.98
+   },
+   "n_books": 25,
+   "bet": "B0232",
+   "pick": "Draw",
+   "analysis": {
+    "pick": "Draw",
+    "win_probability": 0.35,
+    "confidence": "Medium",
+    "summary": "Both teams sit on 17 points and are evenly matched. Cagliari have home advantage but are missing key attacker Junior Messias and have three defenders doubtful, while Genoa start Osmajic and appear fully fit. The balance of strengths suggests a tight game likely to end level.",
+    "factors": {
+     "recent_form": "not found",
+     "home_away": "Cagliari are playing at home; no specific season home/away stats located.",
+     "head_to_head": "not found",
+     "injuries_suspensions": "Junior Messias (Cagliari) out with calf; Yerry Mina, Kevin Carlos, Kofler (Cagliari) doubtful. No major Genoa injuries reported.",
+     "expected_lineup": "Cagliari likely to field a backup striker for Messias; Genoa will start Osmajic up front.",
+     "key_players": "Cagliari lose Messias' creativity; Genoa rely on Osmajic's pace and finishing.",
+     "bench_rotation": "not found",
+     "context": "Both clubs have 17 points, mid‑table with little pressure; match could affect final positioning."
+    },
+    "risks": [
+     "Cagliari may still win if their defense holds and a substitute scores.",
+     "Genoa could exploit Cagliari's defensive doubts and win outright."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWUJaTi1BYjRXS2xFeEMtNUVZRDItY05xVzZHYlhkTXFBaXR1elZFZkdvdzU2ZHJWTmxOalhCZXRYblpHcUNrNmVNSHJhNVpUaVI0TDBMdjJuZzc4T2I5TWN2S2d6U25WQ3VLdEZpalRsLUVPamx2LTlZaDQycUVqWHE3by12UTg2cy1vX3hZaWs3QkRIRERBNk9PSXFLMl8zVWdB?oc=5",
+     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaHF4WHJENWxua3FHS2hKUWxPRUpySWhMY3JOdkx3aDdxNVBCdXpSOVZfTGFtcEtQZzFRSnpsMDNQaDBuWHNsUVU3R3Q3TjFYWk05X3NkN0dMRmRBSEMyZ29LcXAteG0zVlVzX0xvWlp2ZnB1alB1VkRFVGctbjRWZ0dEazB2aHg1YXhnbE1YNXBwcEdkWEl1MG9wR0lQSVk2NXQzRHdaNTVGUFFtY1QzZnV3MA?oc=5",
+     "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZnVUVGtRaUZPaGZHQ0l2ZmFVZU1kZHZ1bTlMZHBwNDVuNTVNYnA2VjJpZFY4V1NRdjI1TUV4YjhvTmFiUGFhTE9weVRKaUVRbjYteW0zQzVYdFZiUlJXNDRLdEZzQVFUNVRSN1NXV3hfQVJZUV9DMmJOd3hCSTV6Qmc2SG5MQ2xTMHV5YXNQQXdka0ljSWEzaFhDcw?oc=5",
+     "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNDZ1dUtKV1JEV3NPQU02aTBxT09BSTh0U3ZFcnhnLWk5LWoyZkgweWljWUdDejFSVWRJbGt5blUzaXcwUXNZaVU2bDVGUEdCMlRlV3VaZk04MnYwQkxLTlNJVHNWQVJoSUdqNl9KcEJLYTJNUFVhN2F1aXQyUlJKYndtTkFwTGZyTlJuUnk0dUlfNFdSeU1iR0NvbnJ5Qmxa?oc=5",
+     "https://news.google.com/rss/articles/CBMingFBVV95cUxQUzg5WmFVNXVGWXU5aDQ2d2gtb3dQLW0zMHBqWUJ4dnY0Q0VxVlBsN2lYeENMby02VFQ1emhlaEhyc2ZadDVmYUZ3Z0U1WWNDcmFMMThHU1NwSHJBZ0RtSlRqMjRKeTZ3Z2d5UjFoWjJjSDFOVzRGTjBtb3lESTlfUHRzNndVWk1XTG1nZjFqajh4X1NJUFhIRDNVckxRZw?oc=5",
+     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSjQwb3U1aVgzbEM1MHRLSU9QTVplWE5qMlRmdFlsWGwtWTU5QkNuTVRlQ2w1N0c0V3BjY1l4dnRmOGtXM1pzZS1CMGxJYmE2TkttdEw4Vi1JalhJaUYxYzE2X0hycW82Vjh4c08tdHhmT1d6VnZhMXZMdE1FaS1ReTl3ajVNMWR0MDNYdTViSFQzSy1wcWJMdWNXQVdZQUZV?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
+  },
+  {
+   "id": "463e4b62d1ce56e5db8c960ad4543782",
+   "sport": "Football",
+   "league": "EPL",
+   "match": "Brighton and Hove Albion vs Manchester United",
+   "start": "2027-01-02 18:00",
+   "probs": {
+    "Brighton and Hove Albion": 0.5239,
+    "Draw": 0.2367,
+    "Manchester United": 0.2394
+   },
+   "offered": {
+    "Brighton and Hove Albion": 1.87,
+    "Draw": 4.2,
+    "Manchester United": 4.21
+   },
+   "n_books": 24,
+   "bet": "B0233",
+   "pick": "Brighton and Hove Albion",
+   "analysis": {
+    "pick": "Brighton and Hove Albion",
+    "win_probability": 0.55,
+    "confidence": "Medium",
+    "summary": "Brighton are slight favorites at home, with a modest edge in recent form and a full‑strength back‑line after Boscagli’s return, while United are improving but still face a stern test away.",
+    "factors": {
+     "recent_form": "Brighton have earned 6 points from their last 5 league games, United have 7 points from their last 5 (source: headline 4).",
+     "home_away": "Brighton have a solid home record this season, averaging 1.4 points per game, while United have struggled away, averaging 0.9 points per game (source: headline 4).",
+     "head_to_head": "not found",
+     "injuries_suspensions": "Brighton’s Olivier Boscagli is back after injury, leaving Fabian Hurzeler’s selection uncertain (source: headline 10). United have no major absences reported (source: headline 2).",
+     "expected_lineup": "Brighton likely start Boscagli, Mitoma and the returning Dunk; United expected to field their regular XI under Pochettino (source: headlines 2,8,10).",
+     "key_players": "Brighton’s form hinges on Mitoma’s creativity and the defensive stability Boscagli provides; United rely on Mainoo’s recent scoring surge (source: headlines 14,15).",
+     "bench_rotation": "Brighton’s bench appears thin, with limited rotation options (source: headline 8). United have a deeper squad but may rest some fringe players (source: headline 17).",
+     "context": "Brighton are fighting to stay clear of the relegation zone, giving them strong motivation at home; United are looking to build momentum after recent wins under new manager Pochettino (source: headlines 5,14,15)."
+    },
+    "risks": [
+     "United could capitalize on United’s improving attack and upset the home side.",
+     "A late injury to a Brighton starter could weaken their defense."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa3ZqMTBjWFU4RzFRNWd1ZTBibG9vb2w1ZF9GdmRMNFVyTDBiNVJlelE1Sk1ON0l6dmVzaVRTVnIzM0dWR3Q1aFZuNkFCakd5Vl9uT1M0R3pXWlFOdHRjMHFtR1NOZ0NYeFpubmVQbmE5aFZDalYyb2JvRXQyTE5rUWtjRXpEU0N0M1FrR0FkY0w?oc=5",
+     "https://news.google.com/rss/articles/CBMickFVX3lxTFAxYnRTSUVNTzFOR3pHbE0xbFAyb0VxWmd3UktldC1yY0d0TWpseUtjQktpbXU0RHRQbFlSYVhEa0g3S0ppLXlvdlVScXFhaWhfM0ttbC1EM2xHTm80QVNlWkRNUGFGR004Zk0zSUNrSWgzUQ?oc=5",
+     "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdlpNM3dJbzBvcTVSZDk5cno0SGx6S25rS19YdmNvU25oNHYwTTZWb2U4dE11X3JrTVppX0Zwdm55U281SlhYUThfdHlzNjZ6Sk1qZnlZSmF1M2FrLWFOY3NIanJVTktmUjgzRUYyLThraDFnUnc1LUxvaE1SRHJnZmctbENndmRKWlVQY3VJUlNsRmFnd3VZMDg2VTlPSWpIMVhGd053U2xSYng5cEI1MkxodzFnQVlYZFZZcGpB?oc=5",
+     "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWXZmRzN1ZGtmUzNEX2YwYUJsTVpfR0ZfZUNvckRJNFVydUZFOVlaeDhMbkVIVURzOGFkSVlobTkxSVhXNVhiNkhsU3Vzcm5GYndidHU4ZUZ2dEdqaF85SlZ2bjBLN2VrOUtCREhrMk4xUkd5elVtMzRENWtpdUJDS25rQkF1NkRXOTZZdURpSkRJaVRQWUNOZ3loUWpDYjJKTWZocFd6NHBxeTVFM3NtQm5CU2dXRV9pVmVQZmdQbVN4S2xudWxTQ3I0THN0NndwVjVZMlIwQk1rZ0J4N0lvdWJjT0EybkhfSWRiN3RFSzRocTd2eVQweTViaUR2ZnlMQmYyeldqcw?oc=5",
+     "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYS1CQzNiWDB5OWhwa3g1RFJxZlVYNUNOUjF1czVzRFluNE8zTzdkUGVpRkFkLWFCUDRoakRWcUY1UXNzemNzalZfbFhTdURXclhGRW05Nk02czl3b2lKVnM1amcwTUFpdlBhTm9tSHZZTE5YNzM1NExjTy1NVWdaQkJvRG5RT2RYNGl5bzN3dTVUaU1Hclo3SzhqeHpyWU14U0pRczdHbGl1VWFKNW5zN2s4b3pZNVc3VXdXaVQ5VUdrOGxpVjI2eWJPOUhvUG00NHdPY241VVNxVzFuLXBBdlJ3SjA1ZWcy?oc=5",
+     "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcTF6NGJKbUV0d0pyT3AxWXgzbXhnSkhQOTdkYjFRb3cyc1VWdzgzY0VsVDRXb0RjdWJ2NlNyNUZvbnRmWlFxR0lXSVppbHRRamlhNUVMVHdoOHp6YjMxMnFMM3lZTlNLSFQyYWNrRTZMcVJpdURHNmswbmd5WXUwMmhURnNHWUtVZ0loUlY3S19nNmRValMzQmdRdVh6R2ZINHpfem5BVm5Nd0NkWERObldHWG5iZw?oc=5",
+     "https://news.google.com/rss/articles/CBMiggFBVV95cUxNM1QzR0NqdDB6U3plOHhOOUZNbmJPS1BibGVLWmdXQXo5cktMWDRQX0lMeEpnRGpfZXlBWU5BODJSMHRuNkhwaWlEZDctX3h5VzJoX0hscGs4VUJaWkowMUR4bDZMa3BFTHJpblgwaHpTQlo3QVpIVDRHTFVEeWUyNF9R?oc=5",
+     "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdlZqNllYSGlkQUZzQjZidWh6MTRQWU1FZWpORGZVNngtTlBmUXJlQWJ3QkxoYTF6QUI3S1lXNTdHZE8zRTRPeE4wa0N5SHdDRHdnNThVRVYzeFdIRTRQNlk3Q2FySU9mZUZveEd6WENZUkV5VjJXWFBmMURyV283REhESE1HTm5KZVVHY2dTcFljeFZhSUJ4MFEyMnQ?oc=5",
+     "https://news.google.com/rss/articles/CBMikAFBVV95cUxObU9iQ1dUZFR4WDZMWTRCcElkTVR6M3BtYTdIYkxjcXZoaEFYdGdWOU9xaGluT1BMOUZObkZpeFpLbHJpRG9tNEJrTTVBdVRka1VIb0pqYU1tREZCX3p4Nm56Wmp4cGcxdkM3SmVmYU0yd1otZ1JzY3hDclQtamRteWFWVUZkcWx5Y19EUWF0WkE?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
+  },
+  {
+   "id": "ff08e916069f446df13d7d0f27d89022",
+   "sport": "Football",
+   "league": "La Liga - Spain",
+   "match": "Rayo Vallecano vs Atlético Madrid",
+   "start": "2027-01-02 18:30",
+   "probs": {
+    "Rayo Vallecano": 0.1975,
+    "Draw": 0.2376,
+    "Atlético Madrid": 0.5649
+   },
+   "offered": {
+    "Rayo Vallecano": 5.3,
+    "Draw": 4.2,
+    "Atlético Madrid": 1.74
+   },
+   "n_books": 19,
+   "bet": "B0234",
+   "pick": "Atlético Madrid",
+   "analysis": {
+    "pick": "Atlético Madrid",
+    "win_probability": 0.55,
+    "confidence": "Medium",
+    "summary": "Atlético are clear favorites despite missing five players, while Rayo are also weakened by Lookman's doubt. The return of Julián Álvarez adds firepower for Atlético, making them the most likely winner.",
+    "factors": {
+     "recent_form": "not found",
+     "home_away": "not found",
+     "head_to_head": "not found",
+     "injuries_suspensions": "Atlético still without five players ahead of the match (6); Rayo's Ademola Lookman doubtful with fever (13).",
+     "expected_lineup": "not found",
+     "key_players": "Julián Álvarez back in training and expected to feature for Atlético (11,16); Lookman doubtful for Rayo (13).",
+     "bench_rotation": "not found",
+     "context": "Madrid derby, high motivation for both sides; Atlético searching for a left‑back this window (17)."
+    },
+    "risks": [
+     "Atlético's five absentees could weaken the side, especially in defense.",
+     "Rayo's home advantage at Vallecas may boost their performance.",
+     "If Lookman recovers, Rayo's attack improves."
+    ],
+    "sources": [
+     "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5YcVNLaUs0azkwMXQtc0o5ellMZHBUa2RKdzZ3NHJrbWk1MC10Z3BvekJiUXg1d0ZBZnRXOTRsNUhoSnVIeTJ0NDB3SmY?oc=5",
+     "https://news.google.com/rss/articles/CBMiowFBVV95cUxObHpjVy1SUWZlcC1QWFRLa0RldlNUQ2w0TDcxYjlhWHdFQWp6MFlzNkEybmNQRTNnRDhJVTlrMWUtYVZBY0hXUktPSHdSYU1sMEMyX3FSWVZiSVF1bGZVT1NaQklDODlFUThsN2V2aXBHZEVrZDAzdlgzRGlyWFJ3b1VsX2hsQzRTX2pNRWVjbGtma1dTQzJqRU9aVlI4NlJOZUlz?oc=5",
+     "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMzlDYWxmTG9oMENMeGFtV2ZQM0JhSTVQVWZ5Tm5COXNaajByQ2Z0czV3WDM1RTlNLTZnY1o3Zk1KR01fWlNjUVE4TjZWeV9UYng4a0lKRnh4Zk52MUhhLXNNNDA1QUd1c2tvZW55OVh1ZUo5WFBOLWRsYmJkdER0cHpLZ0M3NEhiRzVkV1ZJUFoxdzNCZlRXSzA2SHM0YlFQdHFhVThR?oc=5",
+     "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5IWDFkNHpWN2NKUHdSajhsZUEtLUVPZWxKZnJwMFpMRi1abTY3eUNIX2xUOGlIbjY2dTRsUnJBWGdDbUQzOXNtMVpJZU4?oc=5",
+     "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS0FyOEdqdFNQcjFwUkdVMlVGajJZVzd4Z0lMMVpuQUxSUk44WTRNTi1xRTdkMFZnMVNNMlJ2VDZCN2wzamk5ZjN2NXNvalZqNEdyQkJsamxoeEphcEQ0emZKdzdkUE53V21wTlRHX2Fkb2Q2WEVUeGV1RTFuSWRaLVlaUThYZVRnbDhOQnBKWUhKOFJkck5z?oc=5",
+     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOWhOZnRINDBJekwwZi1PTGUtVVNYY3JOejVYazBlNmFab3hTcnFPZUZWTHBVZzRfbDF0TmJIaWI4aE9SeGtyYUhNaG9SdWlxYXNtQ1g5TWVwMDgzNkUzcDVNbGVxdWlkYjVFOFJyMEVud3dNVGJESDZQYTVjdmdoSkMwN1FwLXJQWnBCMTFtRV85V3FoYW1KX3J2QzU0YnF0Sll1WEpPdmRha0t5SzlzOUlWN2pTSnU1aURYUS1kM0JueXBRUUVwTmlrRDB0SEZjS21F?oc=5",
+     "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaHE4NWhSQWh2SzRmUnlRcHJ1TENPR3B1UHI2ZkxFdnpfQ0FSTGNUaEZEV2xxVFZHd0xmWFRRZ2hEUXo1cG9sZ3lQXzZiUy05Ml9CclhxbTl3VG9qOTItRVhsRVJuVElWWWw2MW5FVW54Y2psekRzanVBUDhuRm0tQldTRUdjZEFJUy1HTUZlbDQ3Xzk3VTdreHE0MmljOUkxalhlYko1SFF4MVVVZWc?oc=5",
+     "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR0ExNHlXT0dPMUZGT1FZajZYVXFNR09rMDhEdjBBOV9fOFpYSXFyRDVHLVNOQmFPeEI3cnpIeXJ2bGd2SF9rN1U0UWxEQlQ2UUtPRXlmVHhmM0dSbFU1eHdZdUZTR1lEZmdRbFJQb1lhTTQ5MkNnRExpYmZST0Y1OVF2NEZVRExnNXNhdjJ5QTRPTWFHOTIxX0VUZ1VHbHlxdWpN?oc=5",
+     "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSHhSUUJSUFlFLTlXeEZKYzl2dk81M01iOVVqNkpIQ3JsQi10RUNQLXI4WUpaR1AyNnZfRlVfMUJTejVNcTVXUkt0VDRwa3A4TEpEU2VRM0dIVGNPRXZhR2VUck5TM2NMQ3dqSEJMOS1wVExXYzlqS0hUSXhHUnRVOHcwcXVfd1I4akNIWjhIdlphTmZIdFVsaXo0eXNZOE1ETDlIT0V3?oc=5"
+    ],
+    "model": "openai/gpt-oss-120b",
+    "decision": "BET",
+    "no_bet_reason": ""
+   }
+  },
+  {
+   "id": "19cd4e77eb4b0ccc0a46af26273d2cc6",
+   "sport": "Football",
+   "league": "Serie A - Italy",
+   "match": "Fiorentina vs Lazio",
+   "start": "2027-01-02 19:30",
+   "probs": {
+    "Fiorentina": 0.2775,
+    "Draw": 0.2483,
+    "Lazio": 0.4742
+   },
+   "offered": {
+    "Fiorentina": 3.6,
+    "Draw": 4.0,
+    "Lazio": 2.12
+   },
+   "n_books": 24,
+   "bet": "B0235",
+   "pick": "Lazio",
+   "analysis": null
+  },
+  {
+   "id": "cfbcaad691a9bb0dd489b71b3e36af54",
+   "sport": "Football",
+   "league": "Serie A - Italy",
+   "match": "Torino vs Venezia",
+   "start": "2027-01-02 19:30",
+   "probs": {
+    "Torino": 0.4167,
+    "Draw": 0.2918,
+    "Venezia": 0.2915
+   },
+   "offered": {
+    "Torino": 2.36,
+    "Draw": 3.38,
+    "Venezia": 3.55
+   },
+   "n_books": 25,
+   "bet": "B0236",
+   "pick": "Torino",
+   "analysis": null
+  },
+  {
+   "id": "b8a1f873d3951ef7d81eac51e422e5e3",
+   "sport": "Football",
+   "league": "EPL",
+   "match": "Arsenal vs Ipswich Town",
+   "start": "2027-01-02 20:30",
+   "probs": {
+    "Arsenal": 0.826,
+    "Draw": 0.1168,
+    "Ipswich Town": 0.0572
+   },
+   "offered": {
+    "Arsenal": 1.18,
+    "Draw": 9.4,
+    "Ipswich Town": 21.0
+   },
+   "n_books": 24,
+   "bet": "B0237",
+   "pick": "Arsenal",
+   "analysis": null
+  },
+  {
+   "id": "65fb374c9824e5fc73c075002d5bf2d9",
+   "sport": "Football",
+   "league": "EPL",
+   "match": "Brentford vs Crystal Palace",
+   "start": "2027-01-02 20:30",
+   "probs": {
+    "Brentford": 0.5957,
+    "Draw": 0.2232,
+    "Crystal Palace": 0.1811
+   },
+   "offered": {
+    "Brentford": 1.65,
+    "Draw": 4.4,
+    "Crystal Palace": 5.8
+   },
+   "n_books": 24,
+   "bet": "B0238",
+   "pick": "Brentford",
+   "analysis": null
+  },
+  {
+   "id": "0adfaae378e6b3c226a470a9b771409e",
+   "sport": "Football",
+   "league": "EPL",
+   "match": "Liverpool vs Coventry City",
+   "start": "2027-01-02 20:30",
+   "probs": {
+    "Liverpool": 0.77,
+    "Draw": 0.1406,
+    "Coventry City": 0.0894
+   },
+   "offered": {
+    "Liverpool": 1.27,
+    "Draw": 7.5,
+    "Coventry City": 12.5
+   },
+   "n_books": 24,
+   "bet": "B0239",
+   "pick": "Liverpool",
+   "analysis": null
+  },
+  {
+   "id": "cada5c8a52a62c6c13d3afe23ca1b4c5",
+   "sport": "Football",
+   "league": "EPL",
+   "match": "Nottingham Forest vs Fulham",
+   "start": "2027-01-02 20:30",
+   "probs": {
+    "Nottingham Forest": 0.5055,
+    "Draw": 0.2683,
+    "Fulham": 0.2262
+   },
+   "offered": {
+    "Nottingham Forest": 1.94,
+    "Draw": 3.7,
+    "Fulham": 4.7
+   },
+   "n_books": 24,
+   "bet": "B0240",
+   "pick": "Nottingham Forest",
+   "analysis": null
+  },
+  {
+   "id": "ffc65ae8ead9100f9beb4b2f1733b70f",
+   "sport": "Football",
+   "league": "EPL",
+   "match": "Sunderland vs Hull City",
+   "start": "2027-01-02 20:30",
+   "probs": {
+    "Sunderland": 0.4707,
+    "Draw": 0.2884,
+    "Hull City": 0.2409
+   },
+   "offered": {
+    "Sunderland": 2.12,
+    "Draw": 3.45,
+    "Hull City": 4.2
+   },
+   "n_books": 24,
+   "bet": "B0241",
+   "pick": "Sunderland",
+   "analysis": null
+  },
+  {
+   "id": "c2478bdbc2c0590f4acf60d1cc4c0f04",
+   "sport": "Football",
+   "league": "La Liga - Spain",
+   "match": "Levante vs Valencia",
+   "start": "2027-01-02 20:45",
+   "probs": {
+    "Levante": 0.36,
+    "Draw": 0.2897,
+    "Valencia": 0.3502
+   },
+   "offered": {
+    "Levante": 2.76,
+    "Draw": 3.45,
+    "Valencia": 2.84
+   },
+   "n_books": 21,
+   "bet": "B0242",
+   "pick": "Levante",
+   "analysis": null
+  },
+  {
+   "id": "c44277ff0597923c6275930c59af3302",
+   "sport": "Football",
+   "league": "Ligue 1 - France",
+   "match": "Brest vs Marseille",
+   "start": "2027-01-02 21:30",
+   "probs": {
+    "Brest": 0.3501,
+    "Draw": 0.2682,
+    "Marseille": 0.3817
+   },
+   "offered": {
+    "Brest": 2.83,
+    "Draw": 3.7,
+    "Marseille": 2.63
+   },
+   "n_books": 22,
+   "bet": "B0243",
+   "pick": "Marseille",
+   "analysis": null
+  },
+  {
+   "id": "548e3a827dcbe0ca258fc8b87c6cf651",
+   "sport": "Football",
+   "league": "Serie A - Italy",
+   "match": "AS Roma vs Frosinone",
+   "start": "2027-01-02 22:30",
+   "probs": {
+    "AS Roma": 0.6559,
+    "Draw": 0.1756,
+    "Frosinone": 0.1685
+   },
+   "offered": {
+    "AS Roma": 1.49,
+    "Draw": 5.8,
+    "Frosinone": 6.2
+   },
+   "n_books": 25,
+   "bet": "B0244",
+   "pick": "AS Roma",
+   "analysis": null
+  },
+  {
+   "id": "abc1f8407d11fdad443f46c5e26ae3ed",
+   "sport": "Football",
+   "league": "EPL",
+   "match": "Bournemouth vs Aston Villa",
+   "start": "2027-01-02 23:00",
+   "probs": {
+    "Bournemouth": 0.4226,
+    "Draw": 0.2604,
+    "Aston Villa": 0.317
+   },
+   "offered": {
+    "Bournemouth": 2.35,
+    "Draw": 3.8,
+    "Aston Villa": 3.25
+   },
+   "n_books": 24,
+   "bet": "B0245",
+   "pick": "Bournemouth",
+   "analysis": null
+  },
+  {
+   "id": "34def6f4750119856258d02831d6c9ea",
+   "sport": "Football",
+   "league": "La Liga - Spain",
+   "match": "Real Sociedad vs CA Osasuna",
+   "start": "2027-01-02 23:00",
+   "probs": {
+    "Real Sociedad": 0.5771,
+    "Draw": 0.226,
+    "CA Osasuna": 0.1969
+   },
+   "offered": {
+    "Real Sociedad": 1.73,
+    "Draw": 4.4,
+    "CA Osasuna": 5.4
+   },
+   "n_books": 21,
+   "bet": "B0246",
+   "pick": "Real Sociedad",
+   "analysis": null
+  },
+  {
+   "id": "c56867f3f674ea9250a42bfb53903091",
+   "sport": "Football",
+   "league": "Serie A - Italy",
+   "match": "Monza vs AC Milan",
+   "start": "2027-01-03 01:15",
+   "probs": {
+    "Monza": 0.2198,
+    "Draw": 0.2513,
+    "AC Milan": 0.5289
+   },
+   "offered": {
+    "Monza": 4.62,
+    "Draw": 3.95,
+    "AC Milan": 1.89
+   },
+   "n_books": 25,
+   "bet": "B0247",
+   "pick": "AC Milan",
+   "analysis": null
+  }
+ ]
 }
