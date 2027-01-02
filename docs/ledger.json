@@ -10218,10 +10218,10 @@
    "confidence": "Medium",
    "reason": "Both teams sit on 17 points and are evenly matched. Cagliari have home advantage but are missing key attacker Junior Messias and have three defenders doubtful, while Genoa start Osmajic and appear fully fit. The balance of strengths suggests a tight game likely to end level.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2027-01-02 23:02",
+   "score": "Cagliari 2 - 1 Genoa",
+   "pnl": -11.79
   },
   {
    "id": "B0233",
@@ -10278,10 +10278,10 @@
    "confidence": "Medium",
    "reason": "Brighton are slight favorites at home, with a modest edge in recent form and a full‑strength back‑line after Boscagli’s return, while United are improving but still face a stern test away.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2027-01-02 23:02",
+   "score": "Brighton and Hove Albion 4 - 2 Manchester United",
+   "pnl": 10.05
   },
   {
    "id": "B0234",
@@ -10339,10 +10339,10 @@
    "confidence": "Medium",
    "reason": "Atlético are clear favorites despite missing five players, while Rayo are also weakened by Lookman's doubt. The return of Julián Álvarez adds firepower for Atlético, making them the most likely winner.",
    "model": "groq",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2027-01-02 23:02",
+   "score": "Rayo Vallecano 1 - 2 Atlético Madrid",
+   "pnl": 8.38
   },
   {
    "id": "B0235",
@@ -10366,10 +10366,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 24 bookmakers gives Lazio a 47% chance, the most likely result. Odds 2.12 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2027-01-02 23:02",
+   "score": "Fiorentina 5 - 2 Lazio",
+   "pnl": -11.09
   },
   {
    "id": "B0236",
@@ -10393,10 +10393,10 @@
    "confidence": "Low",
    "reason": "Bookmakers' favourite: a consensus of 25 bookmakers gives Torino a 42% chance, the most likely result. Odds 2.36 (Matchbook).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2027-01-02 23:02",
+   "score": "Torino 2 - 1 Venezia",
+   "pnl": 7.4
   },
   {
    "id": "B0237",
@@ -10420,10 +10420,10 @@
    "confidence": "High",
    "reason": "Bookmakers' favourite: a consensus of 24 bookmakers gives Arsenal a 83% chance, the most likely result. Odds 1.18 (Pinnacle).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2027-01-02 23:02",
+   "score": "Arsenal 2 - 0 Ipswich Town",
+   "pnl": 2.91
   },
   {
    "id": "B0238",
@@ -10447,10 +10447,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 24 bookmakers gives Brentford a 60% chance, the most likely result. Odds 1.65 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2027-01-02 23:02",
+   "score": "Brentford 4 - 4 Crystal Palace",
+   "pnl": -10.44
   },
   {
    "id": "B0239",
@@ -10474,10 +10474,10 @@
    "confidence": "High",
    "reason": "Bookmakers' favourite: a consensus of 24 bookmakers gives Liverpool a 77% chance, the most likely result. Odds 1.27 (Matchbook).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2027-01-02 23:02",
+   "score": "Liverpool 2 - 1 Coventry City",
+   "pnl": 4.14
   },
   {
    "id": "B0240",
@@ -10501,10 +10501,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 24 bookmakers gives Nottingham Forest a 51% chance, the most likely result. Odds 1.94 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "won",
+   "settled": "2027-01-02 23:02",
+   "score": "Nottingham Forest 1 - 0 Fulham",
+   "pnl": 9.32
   },
   {
    "id": "B0241",
@@ -10528,10 +10528,10 @@
    "confidence": "Medium",
    "reason": "Bookmakers' favourite: a consensus of 24 bookmakers gives Sunderland a 47% chance, the most likely result. Odds 2.12 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2027-01-02 23:02",
+   "score": "Sunderland 0 - 1 Hull City",
+   "pnl": -9.73
   },
   {
    "id": "B0242",
@@ -10555,10 +10555,10 @@
    "confidence": "Low",
    "reason": "Bookmakers' favourite: a consensus of 21 bookmakers gives Levante a 36% chance, the most likely result. Odds 2.76 (Betfair).",
    "model": "market",
-   "status": "pending",
-   "settled": null,
-   "score": null,
-   "pnl": null
+   "status": "lost",
+   "settled": "2027-01-02 23:02",
+   "score": "Levante 0 - 0 Valencia",
+   "pnl": -4.77
   },
   {
    "id": "B0243",
@@ -11706,6 +11706,15 @@
   }
  ],
  "runs": [
+  {
+   "time": "2027-01-02 23:02",
+   "kind": "results",
+   "settled": 11,
+   "new_bets": 0,
+   "balance": 803.97,
+   "credits_remaining": 468,
+   "note": ""
+  },
   {
    "time": "2027-01-02 18:06",
    "kind": "picks",
